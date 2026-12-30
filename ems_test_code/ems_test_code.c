@@ -49,7 +49,7 @@ extern uint8_t chip_id[6];
  * 3. Use one input gate for prompts, overlapping presses and sound.
  */
 #define EMS_VERSION "V1.0"
-#define EMS_CHECK_COUNT 6U
+#define EMS_TEST_COUNT 6U
 #define EMS_LINE_WIDTH 32U
 #define EMS_RULE "--------------------------------\r\n"
 #define EMS_BORDER "================================\r\n"
@@ -141,25 +141,32 @@ typedef enum
     BUZZER_LONG_BEEP
 } BuzzerPattern_t;
 
-static uint8_t s_testResults[EMS_CHECK_COUNT];
-static const char * const s_testNames[EMS_CHECK_COUNT] =
+static volatile enum
+{
+    EMS_FAULT_NONE = 0,
+    EMS_FAULT_STOPPED,
+    EMS_FAULT_RECOVERING
+} s_faultState = EMS_FAULT_NONE;
+
+
+static uint8_t s_testResults[EMS_TEST_COUNT];
+static const char * const s_testNames[EMS_TEST_COUNT] =
 {
     "K1 Button", "K2 Button", "LED ON", "LED OFF", "3 Short Beeps", "Long Beep"
 };
 
 static volatile Key_t s_keyK1;
 static volatile Key_t s_keyK2;
-static volatile uint8_t s_ems_enabled = 0U;
-static volatile uint8_t s_buttonInputEnabled = 0U;
-static volatile uint8_t s_powerOffRequested = 0U;
-static volatile uint8_t s_faultStopped = 0U;
-static uint8_t s_faultRecovering = 0U;
-static uint32_t s_faultRecoveryStartMs = 0U;
-static volatile uint8_t s_shutdownLatched = 0U;
+static volatile uint8_t s_buttonInputState = 0U;
+
+static volatile uint8_t s_ems_enabled_flag = 0U;
+static volatile uint8_t s_powerOffRequested_flag = 0U;
+static volatile uint8_t s_shutdownLatched_flag = 0U;
 
 static volatile uint32_t s_emsTimeMs = 0U;
 static volatile uint32_t s_buttonTestStartTimeMs = 0U;
 static volatile uint32_t s_buzzerStartTimeMs = 0U;
+static uint32_t s_faultRecoveryStartMs = 0U;
 
 static volatile EmsTestState_t s_currentTestState = EMS_TEST_INIT;
 static volatile BuzzerPattern_t s_buzzerPattern = BUZZER_OFF;
@@ -200,7 +207,7 @@ static void EMS_SetALL_LEDS(uint8_t l_on)
  * Input Parameters : BuzzerPattern_t l_pattern
  * Local Variables  : uint32_t l_mask
  * Global Variables : s_buzzerPattern, s_buzzerStartTimeMs, s_emsTimeMs,
- *                    s_buttonInputEnabled, PRINTER_PDL
+ *                    s_buttonInputState, PRINTER_PDL
  * Description      : Start or cancel sound atomically. Only a fresh prompt arms input.
  */
 static void EMS_Set_BuzzerPattern(BuzzerPattern_t l_pattern)
@@ -210,7 +217,7 @@ static void EMS_Set_BuzzerPattern(BuzzerPattern_t l_pattern)
     __SETPRIMASK();
     if (l_pattern != BUZZER_OFF)
     {
-        s_buttonInputEnabled = EMS_INPUT_OFF;
+        s_buttonInputState = EMS_INPUT_OFF;
     }
     s_buzzerStartTimeMs = s_emsTimeMs;
     s_buzzerPattern = l_pattern;
@@ -346,8 +353,8 @@ static void Key_Driver_Update(volatile Key_t *l_key, uint8_t l_pressed)
  * Return Value     : None
  * Input Parameters : None
  * Local Variables  : uint8_t l_k1, l_k2, l_pending, uint32_t l_elapsed
- * Global Variables : PRINTER_PDL, s_keyK1, s_keyK2, s_ems_enabled, s_emsTimeMs,
- *                    s_buttonInputEnabled, s_powerOffRequested, s_currentTestState,
+ * Global Variables : PRINTER_PDL, s_keyK1, s_keyK2, s_ems_enabled_flag, s_emsTimeMs,
+ *                    s_buttonInputState, s_powerOffRequested_flag, s_currentTestState,
  *                    s_buttonTestStartTimeMs, s_buzzerPattern, s_buzzerStartTimeMs
  * Description      : Sample inputs and drive outputs once per enabled millisecond.
  */
@@ -356,16 +363,17 @@ void EMS_Tick1ms(void)
     uint8_t l_k1, l_k2, l_pending;
     uint32_t l_elapsed;
 
-    if (!s_ems_enabled)
+    if (!s_ems_enabled_flag)
     {
-        return;
+        return;         // mukesh - early return if ems was not Initiated yet
     }
     ++s_emsTimeMs;
-    l_k1 = !PRINTER_PDL.SYS._GetKey_POW();
-    l_k2 = !PRINTER_PDL.SYS._GetKey_LF();
-    if (l_k1 && l_k2 && s_buttonInputEnabled == EMS_INPUT_READY)
+
+    l_k1 = !PRINTER_PDL.SYS._GetKey_POW();  // POWER_KEY
+    l_k2 = !PRINTER_PDL.SYS._GetKey_LF();   // FEED_KEY
+    if (l_k1 && l_k2 && s_buttonInputState == EMS_INPUT_READY)
     {
-        s_buttonInputEnabled = EMS_WAIT_RELEASE;
+        s_buttonInputState = EMS_WAIT_RELEASE;
     }
     l_pending = (s_currentTestState == EMS_TEST_K1) ?
                 s_keyK1.event != KEY_EVENT_NONE : s_keyK2.event != KEY_EVENT_NONE;
@@ -373,9 +381,9 @@ void EMS_Tick1ms(void)
     Key_Driver_Update(&s_keyK2, l_k2);
     if (s_keyK1.state == KEY_STATE_HOLD && s_keyK1.timer == EMS_POWER_OFF_HOLD_MS)
     {
-        s_powerOffRequested = 1U;
+        s_powerOffRequested_flag = 1U;         // mukesh - pressed and hold for 3 sec to turn OFF
     }
-    if (s_buttonInputEnabled != EMS_INPUT_READY || s_powerOffRequested)
+    if (s_buttonInputState != EMS_INPUT_READY || s_powerOffRequested_flag)
     {
         s_keyK1.event = KEY_EVENT_NONE;
         s_keyK2.event = KEY_EVENT_NONE;
@@ -418,7 +426,7 @@ void EMS_Tick1ms(void)
             PRINTER_PDL.SYS._BEEP_DIS();
         }
     }
-    if (!s_faultStopped && !s_shutdownLatched && s_currentTestState == EMS_TEST_FAILED && s_emsTimeMs % EMS_BLINK_MS == 0U)
+    if (s_faultState == EMS_FAULT_NONE && !s_shutdownLatched_flag && s_currentTestState == EMS_TEST_FAILED && s_emsTimeMs % EMS_BLINK_MS == 0U)
     {
         PRINTER_PDL.SYS._LED_Stauts_Trig();
     }
@@ -448,12 +456,11 @@ void EMS_Init(void)
     uint32_t l_mask = get_primask();
 
     __SETPRIMASK();
-    s_ems_enabled = 0U;
-    s_buttonInputEnabled = EMS_INPUT_OFF;
-    s_powerOffRequested = 0U;
-    s_shutdownLatched = 0U;
-    s_faultStopped = 0U;
-    s_faultRecovering = 0U;
+    s_ems_enabled_flag = 0U;
+    s_buttonInputState = EMS_INPUT_OFF;
+    s_powerOffRequested_flag = 0U;
+    s_shutdownLatched_flag = 0U;
+    s_faultState = EMS_FAULT_NONE;
     s_faultRecoveryStartMs = 0U;
     s_emsTimeMs = 0U;
     s_buttonTestStartTimeMs = 0U;
@@ -467,7 +474,7 @@ void EMS_Init(void)
     memset(s_testResults, EMS_NOT_TESTED, sizeof(s_testResults));
     EMS_SetALL_LEDS(0U);
     EMS_Set_BuzzerPattern(BUZZER_OFF);
-    s_ems_enabled = 1U;
+    s_ems_enabled_flag = 1U;
 }
 
 /*
@@ -475,7 +482,7 @@ void EMS_Init(void)
  * Return Value     : uint8_t | 1 if published, 0 if rejected
  * Input Parameters : const char *l_text
  * Local Variables  : uint16_t l_messageLength, uint8_t l_width, l_char, uint32_t l_mask
- * Global Variables : RAM printer job, s_buttonInputEnabled, s_powerOffRequested
+ * Global Variables : RAM printer job, s_buttonInputState, s_powerOffRequested_flag
  * Description      : Validate a literal or an in-place formatted job before publishing.
  */
 static uint8_t EMS_PrintMessage(const char *l_text)
@@ -484,7 +491,7 @@ static uint8_t EMS_PrintMessage(const char *l_text)
     uint8_t l_width = 0U, l_char;
     uint32_t l_mask;
 
-    if (s_powerOffRequested || !EMS_PRINTER_IDLE() || !l_text || !*l_text)
+    if (s_powerOffRequested_flag || !EMS_PRINTER_IDLE() || !l_text || !*l_text)
     {
         return 0U;
     }
@@ -513,13 +520,13 @@ static uint8_t EMS_PrintMessage(const char *l_text)
 
     l_mask = get_primask();
     __SETPRIMASK();
-    if (s_powerOffRequested || !EMS_PRINTER_IDLE())
+    if (s_powerOffRequested_flag || !EMS_PRINTER_IDLE())
     {
         l_messageLength = 0U;
     }
     else
     {
-        s_buttonInputEnabled = EMS_INPUT_OFF;
+        s_buttonInputState = EMS_INPUT_OFF;
         g_Order_count = 0U;
         g_Receive_count = (l_messageLength == BUFFERSIZE) ? 0U : l_messageLength;
         Receive_count = l_messageLength;
@@ -547,7 +554,7 @@ static uint8_t EMS_PrintTestResults(void)
     int l_length;
     uint8_t l_passCount = 0U, l_failCount = 0U, l_index;
 
-    if (s_powerOffRequested || !EMS_PRINTER_IDLE())
+    if (s_powerOffRequested_flag || !EMS_PRINTER_IDLE())
     {
         return 0U;
     }
@@ -561,7 +568,7 @@ static uint8_t EMS_PrintTestResults(void)
         return 0U;
     }
     l_messageLength = (uint16_t)l_length;
-    for (l_index = 0U; l_index < EMS_CHECK_COUNT; ++l_index)
+    for (l_index = 0U; l_index < EMS_TEST_COUNT; ++l_index)
     {
         if (s_testResults[l_index] == EMS_PASS)
         {
@@ -592,7 +599,7 @@ static uint8_t EMS_PrintTestResults(void)
                         "\r\n        RESULT : %s\r\n\r\n" EMS_BORDER
                         "       EMS TEST COMPLETE\r\n" EMS_BORDER,
                         (unsigned)l_passCount, (unsigned)l_failCount,
-                        l_passCount == EMS_CHECK_COUNT ? "PASSED" : "FAILED");
+                        l_passCount == EMS_TEST_COUNT ? "PASSED" : "FAILED");
     return l_length >= 0 && (unsigned)l_length < BUFFERSIZE - l_messageLength &&
            EMS_PrintMessage((const char *)receive_bufer);
 }
@@ -626,62 +633,59 @@ static uint8_t EMS_HandleFaults(void)
                              PRINTER_PDL.SYS._GetKey_LF();
     uint8_t l_fault = l_paperFault && s_currentTestState != EMS_TEST_INIT;
 
-    if (s_shutdownLatched)
+    if (s_shutdownLatched_flag)
     {
         return 1U;
     }
     g_PowerVol = PRINTER_PDL.ADC._GetDriveVoltage();
     l_lowBattery = g_PowerVol <= BATTERY_POWER_00 && !PRINTER_PDL.USB._GetUSBDet();
-    if (s_powerOffRequested)
+    if (s_powerOffRequested_flag)
     {
-        s_shutdownLatched = 1U;
-        s_buttonInputEnabled = EMS_INPUT_OFF;
+        s_shutdownLatched_flag = 1U;
+        s_buttonInputState = EMS_INPUT_OFF;
         EMS_Set_BuzzerPattern(BUZZER_OFF);
         EMS_SetALL_LEDS(0U);
-        if (!s_faultStopped)
+        if (s_faultState == EMS_FAULT_NONE)
         {
             EMS_StopPrinter();
-            s_faultStopped = 1U;
+            s_faultState = EMS_FAULT_STOPPED;
         }
         (void)Power_off();
         return 1U;
     }
     if (l_fault || l_lowBattery)
     {
-        s_faultRecovering = 0U;
-        s_buttonInputEnabled = EMS_INPUT_OFF;
+        s_buttonInputState = EMS_INPUT_OFF;
         s_keyK1.event = KEY_EVENT_NONE;
         s_keyK2.event = KEY_EVENT_NONE;
         EMS_Set_BuzzerPattern(BUZZER_OFF);
         EMS_SetALL_LEDS(0U);
-        if (!s_faultStopped)
+        if (s_faultState == EMS_FAULT_NONE)
         {
             EMS_StopPrinter();
-            s_faultStopped = 1U;
         }
+        s_faultState = EMS_FAULT_STOPPED;
         return 1U;
     }
-    if (!s_faultStopped)
+    if (s_faultState == EMS_FAULT_NONE)
     {
         return 0U;
     }
     if (!l_keysReleased || l_paperFault || l_lowBattery)
     {
-        s_faultRecovering = 0U;
+        s_faultState = EMS_FAULT_STOPPED;
         return 1U;
     }
-    if (!s_faultRecovering)
+    if (s_faultState == EMS_FAULT_STOPPED)
     {
-        s_faultRecovering = 1U;
         s_faultRecoveryStartMs = s_emsTimeMs;
+        s_faultState = EMS_FAULT_RECOVERING;
         return 1U;
     }
     if ((uint32_t)(s_emsTimeMs - s_faultRecoveryStartMs) < 20U || !EMS_PRINTER_IDLE())
     {
         return 1U;
     }
-    s_faultStopped = 0U;
-    s_faultRecovering = 0U;
     EMS_Init();
     return 0U;
 }
@@ -709,7 +713,7 @@ uint8_t EMS_RunTestSequence(void)
     {
         return 1U;
     }
-    if (!s_ems_enabled || !EMS_PRINTER_IDLE() || s_buzzerPattern != BUZZER_OFF ||
+    if (!s_ems_enabled_flag || !EMS_PRINTER_IDLE() || s_buzzerPattern != BUZZER_OFF ||
         s_currentTestState == EMS_TEST_PASSED || s_currentTestState == EMS_TEST_FAILED)
     {
         return 0U;
@@ -732,11 +736,11 @@ uint8_t EMS_RunTestSequence(void)
     l_held = (s_keyK1.state != KEY_STATE_IDLE && s_keyK1.state != KEY_STATE_WAIT_SECOND_TAP)
              || s_keyK1.debounceTimeMs;
     if (s_currentTestState != EMS_PRINT_RESULTS &&
-        (s_buttonInputEnabled == EMS_INPUT_OFF || s_buttonInputEnabled == EMS_WAIT_RELEASE))
+        (s_buttonInputState == EMS_INPUT_OFF || s_buttonInputState == EMS_WAIT_RELEASE))
     {
         l_k1 = KEY_EVENT_NONE;
         l_k2 = KEY_EVENT_NONE;
-        if (s_buttonInputEnabled == EMS_INPUT_OFF &&
+        if (s_buttonInputState == EMS_INPUT_OFF &&
             (s_currentTestState == EMS_TEST_K1 || s_currentTestState == EMS_TEST_K2))
         {
             s_buttonTestStartTimeMs = s_emsTimeMs;
@@ -744,13 +748,13 @@ uint8_t EMS_RunTestSequence(void)
         if (l_held || s_keyK2.debounceTimeMs ||
             (s_keyK2.state != KEY_STATE_IDLE && s_keyK2.state != KEY_STATE_WAIT_SECOND_TAP))
         {
-            s_buttonInputEnabled = EMS_WAIT_RELEASE;
+            s_buttonInputState = EMS_WAIT_RELEASE;
         }
         else
         {
             s_keyK1 = (Key_t){0};
             s_keyK2 = (Key_t){0};
-            s_buttonInputEnabled = EMS_INPUT_READY;
+            s_buttonInputState = EMS_INPUT_READY;
         }
     }
     l_elapsed = s_emsTimeMs - s_buttonTestStartTimeMs;
@@ -758,7 +762,7 @@ uint8_t EMS_RunTestSequence(void)
     {
         __RESETPRIMASK();
     }
-    if (s_powerOffRequested)
+    if (s_powerOffRequested_flag)
     {
         return 1U;
     }
@@ -766,7 +770,7 @@ uint8_t EMS_RunTestSequence(void)
     switch (s_currentTestState)
     {
         case EMS_TEST_INIT:
-            if (s_buttonInputEnabled != EMS_INPUT_READY)
+            if (s_buttonInputState != EMS_INPUT_READY)
             {
                 return 0U;
             }
@@ -837,14 +841,14 @@ uint8_t EMS_RunTestSequence(void)
                 EMS_Set_BuzzerPattern(BUZZER_LONG_BEEP);
                 s_currentTestState = EMS_CONFIRM_LONG_BEEP;
             }
-            s_buttonInputEnabled = EMS_WAIT_SOUND;
+            s_buttonInputState = EMS_WAIT_SOUND;
             return 0U;
 
         case EMS_CONFIRM_LED_ON:
         case EMS_CONFIRM_LED_OFF:
         case EMS_CONFIRM_SHORT_BEEP:
         case EMS_CONFIRM_LONG_BEEP:
-            if (s_buttonInputEnabled == EMS_WAIT_SOUND)
+            if (s_buttonInputState == EMS_WAIT_SOUND)
             {
                 l_text = s_currentTestState == EMS_CONFIRM_SHORT_BEEP ?
                          "\r\nDid you hear 3 short beeps?\r\n" EMS_ANSWER :
@@ -896,8 +900,8 @@ uint8_t EMS_RunTestSequence(void)
             break;
 
         case EMS_PRINT_RESULTS:
-            s_buttonInputEnabled = EMS_INPUT_OFF;
-            for (l_index = 0U; l_index < EMS_CHECK_COUNT; ++l_index)
+            s_buttonInputState = EMS_INPUT_OFF;
+            for (l_index = 0U; l_index < EMS_TEST_COUNT; ++l_index)
             {
                 if (s_testResults[l_index] != EMS_PASS)
                 {
@@ -928,7 +932,7 @@ uint8_t EMS_RunTestSequence(void)
     }
     if (!l_sent)
     {
-        s_buttonInputEnabled = EMS_INPUT_OFF;
+        s_buttonInputState = EMS_INPUT_OFF;
         EMS_SetALL_LEDS(0U);
         s_currentTestState = EMS_TEST_FAILED;
         return 1U;

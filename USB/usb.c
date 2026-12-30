@@ -1,3 +1,17 @@
+#include "macros.h"
+
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude the USB data implementation and interrupt root in guided EMS.
+ * 2. Keep the complete existing USB unit under the legacy branch.
+ * 3. Leave USB power detection in shared code outside this unit.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 #include "yc_sysctrl.h"
 #include "usb.h"
 #include "misc.h"
@@ -559,3 +573,5 @@ void TIMER0x_IRQHandler(void)
 {
     usb_last_packet();
 }
+
+#endif /* PSF20_EMS_TEST_CODE_V1_0 */

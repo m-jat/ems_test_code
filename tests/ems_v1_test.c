@@ -100,9 +100,10 @@ static void reset(void)
 {
     s_keyK1 = (Key_t){0};
     s_keyK2 = (Key_t){0};
-    s_shutdownLatched = s_faultStopped = 0;
-    s_ems_enabled = s_buttonInputEnabled = 1;
-    s_powerOffRequested = s_emsTimeMs = s_buttonTestStartTimeMs = 0;
+    s_shutdownLatched_flag = 0;
+    s_faultState = EMS_FAULT_NONE;
+    s_ems_enabled_flag = s_buttonInputState = 1;
+    s_powerOffRequested_flag = s_emsTimeMs = s_buttonTestStartTimeMs = 0;
     s_currentTestState = EMS_CONFIRM_LED_ON;
     s_buzzerPattern = BUZZER_OFF;
     mask = leds = sound = 0;
@@ -113,15 +114,15 @@ static void reset(void)
 static void TestKeys(void)
 {
     reset();
-    s_ems_enabled = 0;
+    s_ems_enabled_flag = 0;
     ticks(1, 3000);
-    assert(!s_emsTimeMs && !s_powerOffRequested);
-    s_ems_enabled = 1;
-    s_buttonInputEnabled = 0;
+    assert(!s_emsTimeMs && !s_powerOffRequested_flag);
+    s_ems_enabled_flag = 1;
+    s_buttonInputState = 0;
     ticks(1, 80);
     ticks(0, 330);
     assert(!s_keyK1.event);
-    s_buttonInputEnabled = 1;
+    s_buttonInputState = 1;
     ticks(1, 19);
     ticks(0, 320);
     assert(!s_keyK1.event);
@@ -165,32 +166,32 @@ static void TestAbort(void)
         assert(key->timer == 2500 && key->debounceTimeMs == 5);
         ticks(k, 494);
         assert(key->timer == 2999 && !key->debounceTimeMs);
-        assert(!s_powerOffRequested);
+        assert(!s_powerOffRequested_flag);
         ticks(k, 1);
-        assert(s_powerOffRequested == (k == 1));
+        assert(s_powerOffRequested_flag == (k == 1));
         ticks(k, 66000);
         assert(key->timer == 3000);
         ticks(0, 400);
         assert(!key->event);
     }
     reset();
-    s_buttonInputEnabled = 0;
+    s_buttonInputState = 0;
     ticks(1, 2000);
     EMS_Set_BuzzerPattern(BUZZER_LONG_BEEP);
     ticks(3, 1000);
-    assert(s_powerOffRequested && !sound);
+    assert(s_powerOffRequested_flag && !sound);
     reset();
     ticks(1, 2999);
     ticks(0, 20);
-    assert(!s_powerOffRequested);
+    assert(!s_powerOffRequested_flag);
     reset();
     s_currentTestState = EMS_TEST_K1;
     ticks(0, 500);
     ticks(1, 2500);
-    s_buttonInputEnabled = 0;
+    s_buttonInputState = 0;
     s_currentTestState = EMS_TEST_FAILED;
     ticks(1, 500);
-    assert(s_powerOffRequested && !s_keyK1.event);
+    assert(s_powerOffRequested_flag && !s_keyK1.event);
     reset();
     ticks(1, 490);
     ticks(0, 15);
@@ -269,7 +270,7 @@ static void TestTiming(void)
         mask = initial;
         s_emsTimeMs = UINT32_MAX - 250;
         EMS_Set_BuzzerPattern(BUZZER_THREE_SHORT_BEEPS);
-        assert(mask == initial && !s_buttonInputEnabled);
+        assert(mask == initial && !s_buttonInputState);
         for (unsigned ms = 0; ms < 500; ++ms) {
             assert(sound == (ms % 200 < 100));
             ticks(0, 1);
@@ -280,7 +281,7 @@ static void TestTiming(void)
         ticks(0, 999);
         assert(sound);
         ticks(0, 1);
-        assert(!sound && s_buzzerPattern == BUZZER_OFF && !s_buttonInputEnabled);
+        assert(!sound && s_buzzerPattern == BUZZER_OFF && !s_buttonInputState);
     }
     puts("TestTiming PASS");
 }
@@ -414,12 +415,12 @@ static void start(void)
     transcript[0] = 0;
     unsigned saved = mask;
     EMS_Init();
-    assert(mask == saved && !leds && !sound && !s_powerOffRequested);
+    assert(mask == saved && !leds && !sound && !s_powerOffRequested_flag);
     for (int i = 0; i < 6; ++i) assert(s_testResults[i] == EMS_NOT_TESTED);
     service();
-    assert(Receive_count && !s_buttonInputEnabled);
+    assert(Receive_count && !s_buttonInputState);
     drain();
-    assert(s_buttonInputEnabled && s_currentTestState == EMS_TEST_K1);
+    assert(s_buttonInputState && s_currentTestState == EMS_TEST_K1);
 }
 
 static void tap(unsigned key)
@@ -464,7 +465,7 @@ static void TestSession(void)
                 service();
                 assert(!sound);
             }
-            assert(!s_buttonInputEnabled);
+            assert(!s_buttonInputState);
             drain();
             ticks(0, 4000);
             service();
@@ -477,7 +478,7 @@ static void TestSession(void)
                 ticks(2, 20);
                 ticks(0, 40);
                 service();
-                assert(Receive_count && !s_buttonInputEnabled);
+                assert(Receive_count && !s_buttonInputState);
             }
             drain();
         }
@@ -527,7 +528,7 @@ static void TestSession(void)
     g_LPSStatus = 0;
     EMS_Init();
     service();
-    assert(!Receive_count && !s_buttonInputEnabled);
+    assert(!Receive_count && !s_buttonInputState);
     g_LPSStatus = 500;
     service();
     assert(Receive_count);
@@ -537,11 +538,11 @@ static void TestSession(void)
     s_PrinterMOTOPar.m_StopPrint = DISABLE_VAR;
     ticks(0, 3600);
     service();
-    assert(!Receive_count && !s_buttonInputEnabled);
+    assert(!Receive_count && !s_buttonInputState);
     s_PrinterMOTOPar.m_StopPrint = ENABLE_VAR;
     s_PrintOrderstr.m_GetdataPos = 1;
     service();
-    assert(!s_buttonInputEnabled);
+    assert(!s_buttonInputState);
     s_PrintOrderstr.m_GetdataPos = 0;
     service();
     assert(s_buttonTestStartTimeMs == s_emsTimeMs && !s_keyK1.event);
@@ -683,20 +684,20 @@ static void TestPrintDrain(void)
     s_PrinterMOTOPar.m_In_printing = ENABLE_VAR;
     ticks(0, 4000);
     service();
-    assert(!Receive_count && !s_buttonInputEnabled);
+    assert(!Receive_count && !s_buttonInputState);
     assert(s_currentTestState == EMS_TEST_K1 && s_testResults[0] == EMS_NOT_TESTED);
 
     s_PrinterMOTOPar.m_StopPrint = ENABLE_VAR;
     s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;
     s_PrinterMOTOPar.m_In_printing = DISABLE_VAR;
     service();
-    assert(!Receive_count && s_buttonInputEnabled);
+    assert(!Receive_count && s_buttonInputState);
     assert(s_buttonTestStartTimeMs == s_emsTimeMs);
 
     memset(s_testResults, EMS_PASS, 6);
     s_currentTestState = EMS_WAIT_DOUBLE_TAP_K2;
     s_keyK2.event = KEY_EVENT_DOUBLE_TAP;
-    s_buttonInputEnabled = 1;
+    s_buttonInputState = 1;
     s_PrinterMOTOPar.m_StopPrint = DISABLE_VAR;
     s_PrinterMOTOPar.m_PrintEnd = DISABLE_VAR;
     s_PrinterMOTOPar.m_In_printing = ENABLE_VAR;
@@ -749,7 +750,7 @@ static void TestRestart(void)
     g_LPSStatus = 0;
     EMS_Init();
     service();
-    assert(!Receive_count && !s_buttonInputEnabled);
+    assert(!Receive_count && !s_buttonInputState);
     g_LPSStatus = 500;
     ticks(0, 20);
     service();
@@ -768,7 +769,7 @@ static void TestRestart(void)
         g_LPSStatus = 0;
         assert(EMS_RunTestSequence() == 1);
         assert(stopCalls == 1 && !Receive_count && !g_Order_count && !g_Receive_count);
-        assert(!sound && !s_buttonInputEnabled);
+        assert(!sound && !s_buttonInputState);
 
         g_LPSStatus = 500;
         (void)EMS_RunTestSequence();
@@ -793,6 +794,24 @@ static void TestRestart(void)
     assert(EMS_RunTestSequence() == 1);
     ticks(0, 19);
     assert(EMS_RunTestSequence() == 1 && !Receive_count);
+    ticks(0, 1);
+    service();
+    assert(Receive_count && strstr((char *)receive_bufer, "EMS TEST STARTED"));
+    /* Paper loss during recovery restarts the full wait without another stop. */
+    reset();
+    EMS_Init();
+    s_currentTestState = EMS_TEST_K1;
+    g_LPSStatus = 0;
+    assert(EMS_RunTestSequence() == 1 && stopCalls == 1);
+    g_LPSStatus = 500;
+    assert(EMS_RunTestSequence() == 1);
+    ticks(0, 19);
+    g_LPSStatus = 0;
+    assert(EMS_RunTestSequence() == 1 && stopCalls == 1);
+    g_LPSStatus = 500;
+    assert(EMS_RunTestSequence() == 1);
+    ticks(0, 19);
+    assert(EMS_RunTestSequence() == 1 && !Receive_count && stopCalls == 1);
     ticks(0, 1);
     service();
     assert(Receive_count && strstr((char *)receive_bufer, "EMS TEST STARTED"));

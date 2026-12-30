@@ -23,6 +23,9 @@
 #include "RD_V2_DeviceBSP.h"
 #include "PrinterParType.h"
 #include "macros.h"
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+#include "yc_lpm.h"
+#endif
 
 #ifdef VALIDATION_TEST_CODE_CR1
 volatile uint8_t g_K2_Event = 0; 
@@ -39,7 +42,22 @@ typedef enum {
 
 extern const unsigned int PrintMotoHalfStep[8];
 unsigned short g_ADCValue[3];
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Provide chip ID storage in guided mode outside the BT source unit.
+ * 2. Keep the existing chip ID owner for legacy builds.
+ * 3. Preserve read_chipid() and its actual hardware ID contents.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+uint8_t chip_id[6] = {0};
+#else
 extern 	uint8_t chip_id[6];
+#endif
 void vcard_control(uint8_t state)
 {
     if (state == 1)
@@ -277,6 +295,18 @@ void UART1_Configuration(unsigned int mBaud)
   * @retval None
   */
 
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude the external serial interrupt root in guided EMS.
+ * 2. Preserve the UART1 handler exactly for legacy configurations.
+ * 3. Keep shared UART0 initialization separately controlled below.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 extern void RS23_IRQ_DataRecive(void);
 void UART1_IRQHandler(void)
 {
@@ -302,6 +332,8 @@ void UART1_IRQHandler(void)
 
 
 
+#endif
+
 /**
   * @brief  Serial port 0 initialization function.
   * @param  None
@@ -309,6 +341,20 @@ void UART1_IRQHandler(void)
   */
 void Debug_Configuration(void)
 {
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Keep the PDL debug setup entry point available.
+ * 2. Do not initialize UART0 debug output in guided EMS.
+ * 3. Preserve the original UART setup for legacy configurations.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+    /* Debug UART setup is not used in guided mode. */
+#else
 	UART_InitTypeDef UART_InitStruct;
 
 	/* Configure serial ports 0 RX and TX for IO. */
@@ -333,6 +379,7 @@ void Debug_Configuration(void)
 	UART_InitStruct.Mode = Mode_duplex;
 
 	UART_Init(UART0, &UART_InitStruct); //UART Initialize
+#endif
 }
 
 
@@ -569,6 +616,18 @@ void DisableTimer(TIM_NumTypeDef TIMx)
   */
 unsigned short g_ADContinueFlag;
 extern void Pro_SysTick_IrqHandler(void);
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Guard USB and BT state used only by the legacy Timer 0 path.
+ * 2. Keep shared printer and sensor state available in both modes.
+ * 3. Preserve legacy transport declarations unchanged.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 extern void BT_Progress();
 unsigned short g_BTCount;
 
@@ -580,6 +639,7 @@ extern unsigned short USB_IRQ_DataRecive(unsigned char *mbuff,unsigned short mle
 uint8_t buf[65] = {0};
 extern int buflen();
 unsigned short g_big_buffer_have_space = 0;
+#endif
 unsigned int g_totaldatanum;
 unsigned short g_ADValueCol[4];
 unsigned short g_ADValueCount;
@@ -601,6 +661,20 @@ Description:  called by the MCU hardware whenever Timer0 generates an interrupt.
 */
 void TIMER0_IRQHandler(void)
 {
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Keep the common system tick active in guided mode.
+ * 2. Exclude USB polling and BT flow control from the guided ISR.
+ * 3. Preserve the full original transport ISR in legacy builds.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	Pro_SysTick_IrqHandler();
+#else
 	//1mS采样一次
 	  uint8_t recvlen,i;   //Local variables (recvlen ? length of received USB data)
 	Pro_SysTick_IrqHandler(); //System tick processing (every 1ms)
@@ -641,6 +715,7 @@ void TIMER0_IRQHandler(void)
 		//------------------------------------------
 	}
 	//
+#endif
 }
 extern void PrintRun_IrqHandler(void);
 void TIMER1_IRQHandler(void)
@@ -719,6 +794,10 @@ void GPIO_ADC6_Configuration(void)
 	ADCInitStruct.ADC_Channel = ADC_CHANNEL_6;
 	ADCInitStruct.ADC_Mode = ADC_GPIO;
 	ADC_Init(&ADCInitStruct);
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	/* NO_BT IPC setup can disable PC0, the print-head SPI clock pin. */
+	enable_gpio_32();
+#endif
 }
 			
 

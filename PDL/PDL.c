@@ -54,10 +54,24 @@ _PDL		PRINTER_PDL =
 		PDL_SYS_LED_Charge_OFF , 
 		PDL_SYS_LED_Charge_Trig , 
 		PDL_SYS_GET_GET_Charge_LED1,
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ * Logic Explanation:
+ * 1. Exclude unused wireless status callbacks.
+ * 2. Retain physical control of the BT test LED.
+ * 3. Keep the original system driver offsets.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+		0, 0, 0, 0,
+#else
 		PDL_SYS_LED_WIFI_Link_ON , 
 		PDL_SYS_LED_WIFI_Link_OFF , 
 		PDL_SYS_LED_WIFI_Link_Trig , 
 		PDL_SYS_GET_LED_WIFI_Link,
+#endif
 		PDL_SYS_LED_BT_Link_ON ,
 		PDL_SYS_LED_BT_Link_OFF , 
 		PDL_SYS_LED_BT_Link_Trig ,
@@ -84,8 +98,22 @@ _PDL		PRINTER_PDL =
 		PDL_SYS_Charge_DIS,
 		PDL_SYS_GetCurVoltageLevel,
 		PDL_SYS_GetCurTemperatureLevel,
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ * Logic Explanation:
+ * 1. Leave configuration storage callbacks disconnected.
+ * 2. Keep both slots in the system table.
+ * 3. Retain the independent flash checksum and font access.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+		0, 0,
+#else
 		PDL_SYS_SavePrinterConfig,
 		PDL_SYS_ReadPrinterConfig,
+#endif
 		PDL_SYS_DelayNus,
 		PDL_SYS_PaperOutDet,
 		PDL_SYS_PaperGapDet				
@@ -98,6 +126,19 @@ _PDL		PRINTER_PDL =
 		PDL_MOTO_MotoRun_FX,
 		PDL_MOTO_MotoRun_RW
 	},
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ * Logic Explanation:
+ * 1. Disconnect parallel, TTL, RS232, Bluetooth and Wi-Fi.
+ * 2. Preserve the five driver table positions.
+ * 3. Retain ADC and head control below.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	{0}, {0}, {0}, {0}, {0},
+#else
 	{
 		PDL_PARAL_Init_Fun , 
 		PDL_PARAL_SetBusy , 
@@ -167,6 +208,7 @@ _PDL		PRINTER_PDL =
 		PDL_WIFI_RxInterruptStatus , 
 		PDL_WIFI_RxInterruptIRQHandler
 	},	
+#endif
 	{
 		PDL_ADC_Init_Fun , 
 		PDL_ADC_HVIN_Init_Fun	,	
@@ -185,6 +227,19 @@ _PDL		PRINTER_PDL =
 		PDL_SDTH_IS_Send_Empty ,
 		PDL_SDTH_DMA_SendToHead_u8
 	},	
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ * Logic Explanation:
+ * 1. Remove RFID and network hooks from the guided driver table.
+ * 2. Keep slot offsets and shared SPI functions unchanged.
+ * 3. Preserve all original callbacks in production.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	{0}, {0},
+#else
 	{
 		PDL_RFID_Init_Fun , 
 		PDL_RFID_VCC_EN , 
@@ -205,6 +260,7 @@ _PDL		PRINTER_PDL =
 		PDL_NET_WriteByte , 
 		PDL_NET_ReadByte  
 	},
+#endif
 	{
 		PDL_SPI_Init_Fun , 
 		PDL_SPI_CS_EN , 
@@ -218,6 +274,31 @@ _PDL		PRINTER_PDL =
 		PDL_SPI_SendBuff,
 		PDL_SPI_SendAndReceiveData
 	},
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Zero unused guided communication tables and callback roots.
+ * 2. Keep charger detection in the original sixth slot.
+ * 3. Preserve every original table for non-guided firmware.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	{
+		0,
+		0,
+		0,
+		0,
+		0,
+		PDL_USB_GetUSBDet ,
+		0,
+		0,
+		0,
+		0
+	},
+#else
 	{
 		PDL_USB_Init_Fun , 
 		PDL_USB_POWER_EN , 
@@ -230,6 +311,7 @@ _PDL		PRINTER_PDL =
 		PDL_USB_ReceiveEPValid , 
 		PDL_USB_Judge_EN_EPValid 
 	},
+#endif
 	{
 		PDL_SERVICE_Init_Fun,
 		PDL_SERVICE_ServiceIRQ_A_EN,
@@ -347,9 +429,23 @@ void Pro_SysTick_IrqHandler(void)
 {
 	//调用客户端定时器处理中断
 	PRINTER_PDL.SYS._SystemSysTickIRQHandler();
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Keep the common system tick callback active for guided EMS.
+ * 2. Exclude the validation-only K2 detector from guided timing.
+ * 3. Retain the original detector in every other build.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+#else
 	#ifdef VALIDATION_TEST_CODE_CR1
 	K2_Driver_Update();
 	#endif
+#endif
 }
 
 //==============打印运行核心中断==============================================
@@ -367,10 +463,24 @@ void Pro_LineData_IrqHandler(void)
 	PRINTER_PDL.SYS._SystemPrintLineDatIRQHandler();
 }
 //=============USB中断处理中调用=接收USB数据=======================================
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Deletion
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude unused USB data setup and receive callbacks in guided EMS.
+ * 2. Keep USB power and physical detection implementations available.
+ * 3. Preserve each original definition in non-guided firmware.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 unsigned short USB_IRQ_DataRecive(unsigned char *mbuff,unsigned short mlen)
 {
 	return PRINTER_PDL.USB._ReceiveNBytes(mbuff,mlen);
 }
+#endif
+
 
 //=============USB中断处理中调用=接收USB数据=======================================
 unsigned short BT_IRQ_ReceiveNBytes(unsigned char *mbuff,unsigned short mlen)
@@ -442,7 +552,22 @@ void Pro_ServiceIRQ_D_Handler(void)
 void PDL_SYS_SystemInit (void) 
 {
 	WDT_Configuration();
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Prevent guided EMS startup from enabling debug output.
+ * 2. Keep watchdog setup active in both configurations.
+ * 3. Preserve the original setup for non-guided builds.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	/* Guided EMS keeps the watchdog and omits debug initialization. */
+#else
 	Debug_Configuration();
+#endif
 }
 /****************************************************************************
 * 名称: PDL_SYS_SystemIOInit()
@@ -2929,6 +3054,18 @@ void PDL_SPI_SendAndReceiveData( unsigned char *TxBuff, unsigned short TxLen, un
 /*==================================================================
 													USB方法
 ==================================================================*/
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Deletion
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude unused USB data setup and receive callbacks in guided EMS.
+ * 2. Keep USB power and physical detection implementations available.
+ * 3. Preserve each original definition in non-guided firmware.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 /****************************************************************************
 * 名称: void PDL_USB_Init_Fun (void)
 * 功能: 初始化USB 模块功能
@@ -2940,6 +3077,7 @@ void PDL_USB_Init_Fun (void)
 {
 	usb_main();
 }
+#endif
 /****************************************************************************
 * 名称: void PDL_USB_POWER_EN (void)
 * 功能: 电源使能OTG HOST
@@ -2964,6 +3102,18 @@ void PDL_USB_POWER_DIS (void)
 {
 
 }
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Deletion
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude unused USB data setup and receive callbacks in guided EMS.
+ * 2. Keep USB power and physical detection implementations available.
+ * 3. Preserve each original definition in non-guided firmware.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 /****************************************************************************
 * 名称: void PDL_USB_Connect (void)
 * 功能: 连接使能
@@ -2988,6 +3138,7 @@ void PDL_USB_DisConnect (void)
 {
 
 }
+#endif
 /****************************************************************************
 * 名称: void PDL_USB_GetUSBDet (void)
 * 功能: 判断usb是否插入，是否连接
@@ -3004,6 +3155,18 @@ unsigned short PDL_USB_GetUSBDet (void)
 	}
 	return 1;
 }
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Deletion
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude unused USB data setup and receive callbacks in guided EMS.
+ * 2. Keep USB power and physical detection implementations available.
+ * 3. Preserve each original definition in non-guided firmware.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 /****************************************************************************
 * 名称: void PDL_USB_ReceiveNBytes (void)
 * 功能: 接收N字节数据到打印机缓冲区
@@ -3056,6 +3219,8 @@ void PDL_USB_Judge_EN_EPValid (void)
 {
 	g_big_buffer_have_space = 0;
 }
+#endif
+
 
 /****************************************************************************
 * 名称: void PDL_SERVICE_Init_Fun (void)

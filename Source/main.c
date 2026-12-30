@@ -6,6 +6,17 @@
 #include <stdio.h>
 #include "ReceiveBufferPro.h"
 #include "macros.h"
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Addition
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Include the EMS interface only for guided builds.
+ * 2. Keep production preprocessing independent of the module header.
+ * 3. Provide the startup integration API to the authorized caller.
+ */
 
 extern _PDL		PRINTER_PDL ;
 extern void ServiceIRQ_A_Handler(void);
@@ -13,10 +24,23 @@ extern int Handler_main(void);
 extern void ProcessMotoLineData(void);
 extern void OneLinePrintDataSend(void);
 extern void SysTickProFun(void);
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Declare external receiver callbacks only in legacy builds.
+ * 2. Avoid guided references to transport-only interfaces.
+ * 3. Preserve the existing declarations for production and vendor builds.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 extern unsigned short PUSB_ReceiveNBytes (unsigned char *dataBuffer,unsigned short len) ;
 extern unsigned short BT_ReceiveNBytes (unsigned char *dataBuffer,unsigned short len) ;
 extern void RS232_USART_Handler(void);
 extern void TTL_USART_Handler(void); 
+#endif
 extern unsigned short g_PowerFlag;
 
 extern unsigned int gPowerOFFCount;
@@ -43,6 +67,20 @@ int main (void)
 	PRINTER_PDL.SERVICE._ServiceIRQ_A_Handler = ServiceIRQ_A_Handler;	 //ProcessStbSingle() called from this function
 	
 	
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Keep external receive callbacks in legacy configurations.
+ * 2. Preserve the legacy assignment order and printer callbacks exactly.
+ * 3. Prevent serial, USB and BT input from entering the guided flow.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	g_PowerFlag = 0;
+#else
 	PRINTER_PDL.RS232._RxInterruptIRQHandler = RS232_USART_Handler;
 	PRINTER_PDL.TTL._RxInterruptIRQHandler = TTL_USART_Handler;
 	g_PowerFlag = 0;
@@ -51,6 +89,7 @@ int main (void)
 	#ifndef EMS_VENDOR_TEST_CODE   ////Modification for EMS vendor Test Code (Kajal: 06/12/2025)
      	PRINTER_PDL.BT._ReceiveNBytes = BT_ReceiveNBytes;   //This buffer is used to receive data from BT to print (Need to add above this for Regular code)
   #endif
+#endif
 		
 	
 	//初始化系统模块
@@ -67,8 +106,23 @@ int main (void)
 		__RESETPRIMASK();
 	//ADC功能模块初始化
 	//BT功能模块初始化
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Skip Bluetooth stack startup in guided EMS.
+ * 2. Preserve the original startup call for legacy builds.
+ * 3. Keep shared GPIO setup immediately after this branch.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	/* Guided EMS does not start the radio stack. */
+#else
 	PRINTER_PDL.BT._Init_Fun(0); 	
-		enable_gpio_32(); 
+		enable_gpio_32();
+#endif
 	
 //	PRINTER_PDL.ADC._GPIO_Init_Fun(4);	
 	//打印中断初始化
@@ -93,19 +147,52 @@ int main (void)
 	//初始化打印头数据发送
 
 
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 	PRINTER_PDL.SDTH._Init_Fun();
+#endif
 	
 	//RFID模块功能初始化
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ * Logic Explanation:
+ * 1. Skip RFID startup in guided mode.
+ * 2. Avoid calling the unused driver slot.
+ * 3. Retain print head and SPI setup.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 	PRINTER_PDL.RFID._Init_Fun();
+#endif
 
 	//flash spi读取功能初始化
 	PRINTER_PDL.SPI._Init_Fun();
 
 	//USB 功能模块
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Skip USB data initialization in guided EMS.
+ * 2. Preserve the original USB initialization for legacy builds.
+ * 3. Keep shared printer and power initialization active.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	/* USB data service is excluded in guided mode. */
+#else
 	PRINTER_PDL.USB._Init_Fun();	
+#endif
 
 //	PRINTER_PDL.SYS._POWER_EN();//开启电源
 	PRINTER_PDL.ADC._GPIO_Init_Fun(4);
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+	/* ADC setup enables GPIO32 before the head SPI clock is routed to it. */
+	PRINTER_PDL.SDTH._Init_Fun();
+#endif
 #ifdef VALIDATION_TEST_CODE_CR1	
 
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)

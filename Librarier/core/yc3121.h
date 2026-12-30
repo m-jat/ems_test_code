@@ -13,12 +13,28 @@ Description  : Register and hardware information.
 #include "system.h"
 #include <string.h>
 #include "rom_api.h"
+#include "macros.h"
 
 #define NO_BT           0
 #define EXIST_BT        1
 #define NO_XTAL         2
 
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Select the SDK no-BT version only for guided EMS builds.
+ * 2. Retain the existing VERSIONS definition for every other build.
+ * 3. Prevent ADC_Init from loading the Bluetooth IPC payload in guided mode.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+#define VERSIONS		NO_BT
+#else
 #define VERSIONS		EXIST_BT//NO_BT//
+#endif
 
 #define M0_FPGA     1
 #define POS_FPGA    2

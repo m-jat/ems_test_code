@@ -21,8 +21,35 @@
  
 #include "RD_BT_BSP.h"
 #include "macros.h"
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Addition
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Reference chip ID storage owned by the device BSP in guided builds.
+ * 2. Keep the BT unit from defining duplicate guided storage.
+ * 3. Preserve existing chip ID users in the retained BT code.
+ */
+#ifdef PSF20_EMS_TEST_CODE_V1_0
+extern uint8_t chip_id[6];
+#endif
 
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Keep the legacy BT unit as chip ID owner for non-guided builds.
+ * 2. Let the device BSP own chip ID storage in guided builds.
+ * 3. Preserve the public chip ID symbol used by existing BT code.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 uint8_t chip_id[6]={0};
+#endif
 
 unsigned short g_Bt_Connect;
 
@@ -172,6 +199,18 @@ uint8_t NvramData[NVRAM_LEN]={0};
 uint8_t   ReserveNV(uint8_t* nvram);
 extern tick SystickCount;
 
+/*
+ * Change Annotation
+ * Author       : jatmukesh
+ * Change Type  : Modification
+ * Date         : 30-12-2026
+ *
+ * Logic Explanation:
+ * 1. Exclude BT and radio SysTick vector roots in guided builds.
+ * 2. Keep both original handlers unchanged for legacy radio operation.
+ * 3. Leave unrelated device interrupt vectors available.
+ */
+#ifndef PSF20_EMS_TEST_CODE_V1_0
 void BT_IRQHandler()
 {
 	while(IPC_have_data())
@@ -188,6 +227,7 @@ void SYSTICK_IRQHandler()
 	if(SystickCount>=TICK_MAX_VALUE)	SystickCount=0;
 }
 
+#endif
 
 
 static uint8_t hex_lookup[16] = { '0', '1', '2', '3', '4', '5', '6', '7','8','9', 'a', 'b', 'c', 'd', 'e', 'f' };
