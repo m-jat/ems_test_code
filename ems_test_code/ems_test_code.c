@@ -81,15 +81,6 @@ extern uint8_t chip_id[6];
 #define EMS_LONG_ON_MS            1000U
 #define EMS_BLINK_MS               500U
 
-typedef enum
-{
-    KEY_STATE_IDLE = 0,
-    KEY_STATE_DEBOUNCE_PRESS,
-    KEY_STATE_WAIT_RELEASE,
-    KEY_STATE_DEBOUNCE_RELEASE,
-    KEY_STATE_WAIT_SECOND_TAP,
-    KEY_STATE_HOLD
-} KeyState_t;
 
 typedef enum
 {
@@ -101,10 +92,12 @@ typedef enum
 
 typedef struct
 {
-    KeyState_t state;
-    uint16_t timer;
-    uint8_t debounceTimeMs;
-    uint8_t secondTap;
+    uint8_t stablePressed;
+    uint8_t debounceCount;
+    uint16_t pressTimeMs;
+    uint16_t doubleTapTimeMs;
+    uint8_t tapPending;
+    uint8_t holdFired;
     KeyEvent_t event;
 } Key_t;
 
@@ -235,9 +228,6 @@ static void EMS_Set_BuzzerPattern(BuzzerPattern_t l_pattern)
     }
 }
 
-#if KEY_PRESS_DEBOUNCE_MS > 255U || KEY_RELEASE_DEBOUNCE_MS > 255U
-#error "Key debounce must fit in one byte"
-#endif
 
 /*
  * Change Annotation
@@ -260,114 +250,72 @@ static void EMS_Set_BuzzerPattern(BuzzerPattern_t l_pattern)
  */
 static void Key_Driver_Update(volatile Key_t *l_key, uint8_t l_pressed)
 {
-    switch (l_key->state)
+    if (!l_key->stablePressed)
     {
-        case KEY_STATE_IDLE:
-        case KEY_STATE_DEBOUNCE_PRESS:
-        case KEY_STATE_WAIT_SECOND_TAP:
-            l_key->debounceTimeMs = l_pressed ? l_key->debounceTimeMs + 1U : 0U;
-            if (l_key->debounceTimeMs >= KEY_PRESS_DEBOUNCE_MS)
+        l_key->debounceCount = l_pressed ? l_key->debounceCount + 1U : 0U;
+        if (l_key->debounceCount >= KEY_PRESS_DEBOUNCE_MS)
+        {
+            /* A stable second press at the deadline still qualifies. */
+            l_key->stablePressed = 1U;
+            l_key->pressTimeMs = KEY_PRESS_DEBOUNCE_MS;
+            l_key->debounceCount = 0U;
+            l_key->holdFired = 0U;
+        }
+        else if (l_key->tapPending && ++l_key->doubleTapTimeMs >= KEY_DOUBLE_TAP_MS)
+        {
+            if (l_key->event == KEY_EVENT_NONE)
             {
-                /* A stable second press at exactly 300 ms still qualifies. */
-                l_key->secondTap = (l_key->state == KEY_STATE_WAIT_SECOND_TAP);
-                l_key->timer = KEY_PRESS_DEBOUNCE_MS;
-                l_key->debounceTimeMs = 0U;
-                l_key->state = KEY_STATE_WAIT_RELEASE;
-                return;
+                l_key->event = KEY_EVENT_SINGLE_TAP;
             }
-            if (l_key->state == KEY_STATE_WAIT_SECOND_TAP)
-            {
-                if (++l_key->timer < KEY_DOUBLE_TAP_MS)
-                {
-                    return;
-                }
-                if (l_key->event == KEY_EVENT_NONE)
-                {
-                    l_key->event = KEY_EVENT_SINGLE_TAP;
-                }
-                l_key->timer = 0U;
-            }
-            /* Keep any partial press as the start of a new pair. */
-            l_key->state = l_pressed ? KEY_STATE_DEBOUNCE_PRESS : KEY_STATE_IDLE;
-            return;
-
-        case KEY_STATE_WAIT_RELEASE:
-        case KEY_STATE_DEBOUNCE_RELEASE:
-        case KEY_STATE_HOLD:
-            break;
-
-        default:
-            l_key->state = KEY_STATE_IDLE;
-            l_key->timer = 0U;
-            l_key->debounceTimeMs = 0U;
-            l_key->secondTap = 0U;
-            return;
-    }
-
-    if (!l_pressed)
-    {
-        if (l_key->state != KEY_STATE_HOLD)
-        {
-            l_key->state = KEY_STATE_DEBOUNCE_RELEASE;
+            l_key->tapPending = 0U;
+            l_key->doubleTapTimeMs = 0U;
         }
-        if (++l_key->debounceTimeMs < KEY_RELEASE_DEBOUNCE_MS)
-        {
-            return;
-        }
-        if (l_key->secondTap && l_key->event == KEY_EVENT_NONE)
-        {
-            l_key->event = KEY_EVENT_DOUBLE_TAP;
-        }
-        l_key->state = (l_key->state == KEY_STATE_HOLD || l_key->secondTap) ?
-                       KEY_STATE_IDLE : KEY_STATE_WAIT_SECOND_TAP;
-        l_key->timer = 0U;
-        l_key->debounceTimeMs = 0U;
-        l_key->secondTap = 0U;
         return;
     }
 
-    /* A brief opening belongs to the same hold. Count it only on reclosure. */
-    l_key->timer += l_key->debounceTimeMs + 1U;
-    l_key->debounceTimeMs = 0U;
-    if (l_key->timer >= EMS_POWER_OFF_HOLD_MS)
+    if (l_pressed)
     {
-        l_key->timer = EMS_POWER_OFF_HOLD_MS;
-    }
-    if (l_key->timer < KEY_HOLD_MS)
-    {
-        l_key->state = KEY_STATE_WAIT_RELEASE;
-    }
-    else if (l_key->state != KEY_STATE_HOLD)
-    {
-        l_key->state = KEY_STATE_HOLD;
-        l_key->secondTap = 0U;
-        if (l_key->event == KEY_EVENT_NONE)
+        /* Count a brief opening only once the key closes again. */
+        l_key->pressTimeMs += l_key->debounceCount + 1U;
+        l_key->debounceCount = 0U;
+        if (l_key->pressTimeMs > EMS_POWER_OFF_HOLD_MS)
         {
-            l_key->event = KEY_EVENT_HOLD;
+            l_key->pressTimeMs = EMS_POWER_OFF_HOLD_MS;
         }
+        if (l_key->pressTimeMs >= KEY_HOLD_MS &&
+            !l_key->holdFired)
+        {
+            l_key->holdFired = 1U;
+            l_key->tapPending = 0U;
+            l_key->doubleTapTimeMs = 0U;
+            if (l_key->event == KEY_EVENT_NONE)
+            {
+                l_key->event = KEY_EVENT_HOLD;
+            }
+        }
+        return;
     }
+
+    if (++l_key->debounceCount < KEY_RELEASE_DEBOUNCE_MS)
+    {
+        return;
+    }
+
+    l_key->stablePressed = 0U;
+    l_key->debounceCount = 0U;
+    l_key->pressTimeMs = 0U;
+    l_key->doubleTapTimeMs = 0U;
+    if (l_key->tapPending && l_key->event == KEY_EVENT_NONE)
+    {
+        l_key->event = KEY_EVENT_DOUBLE_TAP;
+    }
+    l_key->tapPending = !l_key->holdFired && !l_key->tapPending;
 }
 
-/*
- * Function name    : EMS_Tick1ms
- * Return Value     : None
- * Input Parameters : None
- * Local Variables  : uint8_t l_k1, l_k2, l_pending, uint32_t l_elapsed
- * Global Variables : PRINTER_PDL, s_keyK1, s_keyK2, s_ems_enabled_flag, s_emsTimeMs,
- *                    s_buttonInputState, s_powerOffRequested_flag, s_currentTestState,
- *                    s_buttonTestStartTimeMs, s_buzzerPattern, s_buzzerStartTimeMs
- * Description      : Sample inputs and drive outputs once per enabled millisecond.
- */
-void EMS_Tick1ms(void)
+static void EMS_UpdateKeyInputs(void)
 {
     uint8_t l_k1, l_k2, l_pending;
-    uint32_t l_elapsed;
-
-    if (!s_ems_enabled_flag)
-    {
-        return;         // mukesh - early return if ems was not Initiated yet
-    }
-    ++s_emsTimeMs;
+    volatile Key_t *l_activeKey = NULL;
 
     l_k1 = !PRINTER_PDL.SYS._GetKey_POW();  // POWER_KEY
     l_k2 = !PRINTER_PDL.SYS._GetKey_LF();   // FEED_KEY
@@ -375,61 +323,96 @@ void EMS_Tick1ms(void)
     {
         s_buttonInputState = EMS_WAIT_RELEASE;
     }
-    l_pending = (s_currentTestState == EMS_TEST_K1) ?
-                s_keyK1.event != KEY_EVENT_NONE : s_keyK2.event != KEY_EVENT_NONE;
+
+    if (s_currentTestState == EMS_TEST_K1)
+    {
+        l_activeKey = &s_keyK1;
+    }
+    else if (s_currentTestState == EMS_TEST_K2)
+    {
+        l_activeKey = &s_keyK2;
+    }
+
+    /* Preserve timely answers while the foreground is busy. */
+    l_pending = l_activeKey != NULL && l_activeKey->event != KEY_EVENT_NONE;
     Key_Driver_Update(&s_keyK1, l_k1);
     Key_Driver_Update(&s_keyK2, l_k2);
-    if (s_keyK1.state == KEY_STATE_HOLD && s_keyK1.timer == EMS_POWER_OFF_HOLD_MS)
+
+    if (s_keyK1.pressTimeMs >= EMS_POWER_OFF_HOLD_MS)
     {
-        s_powerOffRequested_flag = 1U;         // mukesh - pressed and hold for 3 sec to turn OFF
+        s_powerOffRequested_flag = 1U;
     }
     if (s_buttonInputState != EMS_INPUT_READY || s_powerOffRequested_flag)
     {
         s_keyK1.event = KEY_EVENT_NONE;
         s_keyK2.event = KEY_EVENT_NONE;
+        return;
     }
 
-    /* A pending timely answer remains valid if the foreground is delayed. */
-    if (!l_pending && s_emsTimeMs - s_buttonTestStartTimeMs >
-        EMS_RESPONSE_WINDOW_MS + KEY_DOUBLE_TAP_MS)
+    if (l_activeKey != NULL && !l_pending && l_activeKey->event == KEY_EVENT_SINGLE_TAP &&
+        s_emsTimeMs - s_buttonTestStartTimeMs > EMS_RESPONSE_WINDOW_MS + KEY_DOUBLE_TAP_MS)
     {
-        if (s_currentTestState == EMS_TEST_K1 && s_keyK1.event == KEY_EVENT_SINGLE_TAP)
-        {
-            s_keyK1.event = KEY_EVENT_NONE;
-        }
-        if (s_currentTestState == EMS_TEST_K2 && s_keyK2.event == KEY_EVENT_SINGLE_TAP)
-        {
-            s_keyK2.event = KEY_EVENT_NONE;
-        }
+        l_activeKey->event = KEY_EVENT_NONE;
+    }
+}
+
+static void EMS_UpdateBuzzer(void)
+{
+    uint32_t l_elapsed, l_phase;
+
+    if (s_buzzerPattern == BUZZER_OFF)
+    {
+        return;
     }
 
-    if (s_buzzerPattern != BUZZER_OFF)
+    l_elapsed = s_emsTimeMs - s_buzzerStartTimeMs;
+    if (s_buzzerPattern == BUZZER_LONG_BEEP)
     {
-        l_elapsed = s_emsTimeMs - s_buzzerStartTimeMs;
-        if (s_buzzerPattern == BUZZER_LONG_BEEP)
-        {
-            if (l_elapsed >= EMS_LONG_ON_MS)
-            {
-                EMS_Set_BuzzerPattern(BUZZER_OFF);
-            }
-        }
-        else if (l_elapsed >= 3U * EMS_SHORT_ON_MS + 2U * EMS_SHORT_GAP_MS)
+        if (l_elapsed >= EMS_LONG_ON_MS)
         {
             EMS_Set_BuzzerPattern(BUZZER_OFF);
         }
-        else if (l_elapsed % (EMS_SHORT_ON_MS + EMS_SHORT_GAP_MS) == 0U)
-        {
-            PRINTER_PDL.SYS._BEEP_EN();
-        }
-        else if (l_elapsed % (EMS_SHORT_ON_MS + EMS_SHORT_GAP_MS) == EMS_SHORT_ON_MS)
-        {
-            PRINTER_PDL.SYS._BEEP_DIS();
-        }
+        return;
     }
-    if (s_faultState == EMS_FAULT_NONE && !s_shutdownLatched_flag && s_currentTestState == EMS_TEST_FAILED && s_emsTimeMs % EMS_BLINK_MS == 0U)
+
+    if (l_elapsed >= 3U * EMS_SHORT_ON_MS + 2U * EMS_SHORT_GAP_MS)
+    {
+        EMS_Set_BuzzerPattern(BUZZER_OFF);
+        return;
+    }
+
+    l_phase = l_elapsed % (EMS_SHORT_ON_MS + EMS_SHORT_GAP_MS);
+    if (l_phase == 0U)
+    {
+        PRINTER_PDL.SYS._BEEP_EN();
+    }
+    else if (l_phase == EMS_SHORT_ON_MS)
+    {
+        PRINTER_PDL.SYS._BEEP_DIS();
+    }
+}
+
+static void EMS_UpdateFailureBlink(void)
+{
+    if (s_faultState == EMS_FAULT_NONE && !s_shutdownLatched_flag &&
+        s_currentTestState == EMS_TEST_FAILED && s_emsTimeMs % EMS_BLINK_MS == 0U)
     {
         PRINTER_PDL.SYS._LED_Stauts_Trig();
     }
+}
+
+/* Sample inputs and drive outputs once per enabled millisecond. */
+void EMS_Tick1ms(void)
+{
+    if (!s_ems_enabled_flag)
+    {
+        return;
+    }
+
+    ++s_emsTimeMs;
+    EMS_UpdateKeyInputs();
+    EMS_UpdateBuzzer();
+    EMS_UpdateFailureBlink();
 }
 
 /*
@@ -497,7 +480,7 @@ static uint8_t EMS_PrintMessage(const char *l_text)
     }
     while (l_messageLength < BUFFERSIZE && l_text[l_messageLength])
     {
-        l_char = (uint8_t)l_text[l_messageLength];
+        l_char = (uint8_t)l_text[l_messageLength++];
         if (l_char == '\r' || l_char == '\n')
         {
             l_width = 0U;
@@ -506,7 +489,6 @@ static uint8_t EMS_PrintMessage(const char *l_text)
         {
             return 0U;
         }
-        ++l_messageLength;
     }
     if (l_messageLength == BUFFERSIZE &&
         (l_text == (const char *)receive_bufer || l_text[l_messageLength]))
@@ -542,17 +524,16 @@ static uint8_t EMS_PrintMessage(const char *l_text)
  * Function name    : EMS_PrintTestResults
  * Return Value     : uint8_t | 1 if all six results were published, 0 otherwise
  * Input Parameters : None
- * Local Variables  : uint16_t l_messageLength, char l_printLine[35], int l_length,
- *                    uint8_t l_passCount, l_failCount, l_index
+ * Local Variables  : uint16_t l_messageLength, int l_length,
+ *                    uint8_t l_passCount, l_index
  * Global Variables : s_testResults, s_testNames, chip_id, receive_bufer
  * Description      : Compose the complete report in idle RAM. Reject partial data.
  */
 static uint8_t EMS_PrintTestResults(void)
 {
-    uint16_t l_messageLength = 0U;
-    char l_printLine[35];
+    uint16_t l_messageLength;
     int l_length;
-    uint8_t l_passCount = 0U, l_failCount = 0U, l_index;
+    uint8_t l_passCount = 0U, l_index;
 
     if (s_powerOffRequested_flag || !EMS_PRINTER_IDLE())
     {
@@ -574,31 +555,27 @@ static uint8_t EMS_PrintTestResults(void)
         {
             ++l_passCount;
         }
-        else if (s_testResults[l_index] == EMS_FAIL)
-        {
-            ++l_failCount;
-        }
-        else
+        else if (s_testResults[l_index] != EMS_FAIL)
         {
             return 0U;
         }
-        l_length = snprintf(l_printLine, sizeof(l_printLine), "%s %.*s %s\r\n",
+        l_length = snprintf((char *)receive_bufer + l_messageLength, BUFFERSIZE - l_messageLength,
+                            "%s %.*s %s\r\n",
                             s_testNames[l_index], 24 - (int)strlen(s_testNames[l_index]),
                             "..................", s_testResults[l_index] == EMS_PASS ? "PASS" : "FAIL");
-        if (l_length < 0 || (unsigned)l_length >= sizeof(l_printLine) ||
-            (unsigned)l_length >= BUFFERSIZE - l_messageLength)
+        if (l_length < 0 || (unsigned)l_length >= BUFFERSIZE - l_messageLength)
         {
             return 0U;
         }
-        memcpy(receive_bufer + l_messageLength, l_printLine, (unsigned)l_length);
         l_messageLength += (uint16_t)l_length;
     }
     l_length = snprintf((char *)receive_bufer + l_messageLength, BUFFERSIZE - l_messageLength,
-                        "\r\n" EMS_RULE "Tests Passed               %02u/06\r\n"
-                        "Tests Failed               %02u/06\r\n" EMS_BORDER
+                        "\r\n" EMS_RULE "Tests Passed               %02u/%02u\r\n"
+                        "Tests Failed               %02u/%02u\r\n" EMS_BORDER
                         "\r\n        RESULT : %s\r\n\r\n" EMS_BORDER
                         "       EMS TEST COMPLETE\r\n" EMS_BORDER,
-                        (unsigned)l_passCount, (unsigned)l_failCount,
+                        (unsigned)l_passCount, EMS_TEST_COUNT,
+                        EMS_TEST_COUNT - l_passCount, EMS_TEST_COUNT,
                         l_passCount == EMS_TEST_COUNT ? "PASSED" : "FAILED");
     return l_length >= 0 && (unsigned)l_length < BUFFERSIZE - l_messageLength &&
            EMS_PrintMessage((const char *)receive_bufer);
@@ -639,25 +616,15 @@ static uint8_t EMS_HandleFaults(void)
     }
     g_PowerVol = PRINTER_PDL.ADC._GetDriveVoltage();
     l_lowBattery = g_PowerVol <= BATTERY_POWER_00 && !PRINTER_PDL.USB._GetUSBDet();
-    if (s_powerOffRequested_flag)
+    if (s_powerOffRequested_flag || l_fault || l_lowBattery)
     {
-        s_shutdownLatched_flag = 1U;
+        s_shutdownLatched_flag = s_powerOffRequested_flag;
         s_buttonInputState = EMS_INPUT_OFF;
-        EMS_Set_BuzzerPattern(BUZZER_OFF);
-        EMS_SetALL_LEDS(0U);
-        if (s_faultState == EMS_FAULT_NONE)
+        if (!s_shutdownLatched_flag)
         {
-            EMS_StopPrinter();
-            s_faultState = EMS_FAULT_STOPPED;
+            s_keyK1.event = KEY_EVENT_NONE;
+            s_keyK2.event = KEY_EVENT_NONE;
         }
-        (void)Power_off();
-        return 1U;
-    }
-    if (l_fault || l_lowBattery)
-    {
-        s_buttonInputState = EMS_INPUT_OFF;
-        s_keyK1.event = KEY_EVENT_NONE;
-        s_keyK2.event = KEY_EVENT_NONE;
         EMS_Set_BuzzerPattern(BUZZER_OFF);
         EMS_SetALL_LEDS(0U);
         if (s_faultState == EMS_FAULT_NONE)
@@ -665,13 +632,17 @@ static uint8_t EMS_HandleFaults(void)
             EMS_StopPrinter();
         }
         s_faultState = EMS_FAULT_STOPPED;
+        if (s_shutdownLatched_flag)
+        {
+            (void)Power_off();
+        }
         return 1U;
     }
     if (s_faultState == EMS_FAULT_NONE)
     {
         return 0U;
     }
-    if (!l_keysReleased || l_paperFault || l_lowBattery)
+    if (!l_keysReleased || l_paperFault)
     {
         s_faultState = EMS_FAULT_STOPPED;
         return 1U;
@@ -733,8 +704,8 @@ uint8_t EMS_RunTestSequence(void)
     l_k2 = s_keyK2.event;
     s_keyK1.event = KEY_EVENT_NONE;
     s_keyK2.event = KEY_EVENT_NONE;
-    l_held = (s_keyK1.state != KEY_STATE_IDLE && s_keyK1.state != KEY_STATE_WAIT_SECOND_TAP)
-             || s_keyK1.debounceTimeMs;
+
+    l_held = s_keyK1.debounceCount || s_keyK1.stablePressed || s_keyK1.tapPending;
     if (s_currentTestState != EMS_PRINT_RESULTS &&
         (s_buttonInputState == EMS_INPUT_OFF || s_buttonInputState == EMS_WAIT_RELEASE))
     {
@@ -745,8 +716,8 @@ uint8_t EMS_RunTestSequence(void)
         {
             s_buttonTestStartTimeMs = s_emsTimeMs;
         }
-        if (l_held || s_keyK2.debounceTimeMs ||
-            (s_keyK2.state != KEY_STATE_IDLE && s_keyK2.state != KEY_STATE_WAIT_SECOND_TAP))
+
+        if (l_held || s_keyK2.debounceCount || s_keyK2.stablePressed || s_keyK2.tapPending)
         {
             s_buttonInputState = EMS_WAIT_RELEASE;
         }
@@ -766,7 +737,6 @@ uint8_t EMS_RunTestSequence(void)
     {
         return 1U;
     }
-    l_result = l_k1 == KEY_EVENT_SINGLE_TAP ? EMS_PASS : EMS_FAIL;
     switch (s_currentTestState)
     {
         case EMS_TEST_INIT:
@@ -810,88 +780,70 @@ uint8_t EMS_RunTestSequence(void)
             break;
 
         case EMS_TEST_LED_ON:
+            if (l_k1 != KEY_EVENT_SINGLE_TAP) return 0U;
+            EMS_SetALL_LEDS(1U);
+            l_text = "\r\nAre all LEDs ON?\r\n" EMS_ANSWER;
+            l_next = EMS_CONFIRM_LED_ON;
+            break;
+
+        case EMS_CONFIRM_LED_ON:
+            l_index = 2U;
+            l_label = "LED ON Test .............. ";
+            l_text = "Press K2 to turn OFF all LEDs\r\n";
+            l_next = EMS_TEST_LED_OFF;
+            break;
+
         case EMS_TEST_LED_OFF:
-            if (s_currentTestState == EMS_TEST_LED_ON)
-            {
-                if (l_k1 != KEY_EVENT_SINGLE_TAP) return 0U;
-                EMS_SetALL_LEDS(1U);
-                l_text = "\r\nAre all LEDs ON?\r\n" EMS_ANSWER;
-                l_next = EMS_CONFIRM_LED_ON;
-            }
-            else
-            {
-                if (l_k2 != KEY_EVENT_SINGLE_TAP) return 0U;
-                EMS_SetALL_LEDS(0U);
-                l_text = "\r\nAre all LEDs OFF?\r\n" EMS_ANSWER;
-                l_next = EMS_CONFIRM_LED_OFF;
-            }
+            if (l_k2 != KEY_EVENT_SINGLE_TAP) return 0U;
+            EMS_SetALL_LEDS(0U);
+            l_text = "\r\nAre all LEDs OFF?\r\n" EMS_ANSWER;
+            l_next = EMS_CONFIRM_LED_OFF;
+            break;
+
+        case EMS_CONFIRM_LED_OFF:
+            l_index = 3U;
+            l_label = "LED OFF Test ............. ";
+            l_text = "3. BUZZER TEST\r\n" EMS_RULE "Press K1 for 3 short beeps\r\n";
+            l_next = EMS_TEST_SHORT_BEEP;
             break;
 
         case EMS_TEST_SHORT_BEEP:
-        case EMS_TEST_LONG_BEEP:
-            if (s_currentTestState == EMS_TEST_SHORT_BEEP)
-            {
-                if (l_k1 != KEY_EVENT_SINGLE_TAP) return 0U;
-                EMS_Set_BuzzerPattern(BUZZER_THREE_SHORT_BEEPS);
-                s_currentTestState = EMS_CONFIRM_SHORT_BEEP;
-            }
-            else
-            {
-                if (l_k2 != KEY_EVENT_SINGLE_TAP) return 0U;
-                EMS_Set_BuzzerPattern(BUZZER_LONG_BEEP);
-                s_currentTestState = EMS_CONFIRM_LONG_BEEP;
-            }
+            if (l_k1 != KEY_EVENT_SINGLE_TAP) return 0U;
+            EMS_Set_BuzzerPattern(BUZZER_THREE_SHORT_BEEPS);
+            s_currentTestState = EMS_CONFIRM_SHORT_BEEP;
             s_buttonInputState = EMS_WAIT_SOUND;
             return 0U;
 
-        case EMS_CONFIRM_LED_ON:
-        case EMS_CONFIRM_LED_OFF:
         case EMS_CONFIRM_SHORT_BEEP:
+            if (s_buttonInputState == EMS_WAIT_SOUND)
+            {
+                l_text = "\r\nDid you hear 3 short beeps?\r\n" EMS_ANSWER;
+                break;
+            }
+            l_index = 4U;
+            l_label = "Short Beep Test .......... ";
+            l_text = "Press K2 for 1 long beep\r\n";
+            l_next = EMS_TEST_LONG_BEEP;
+            break;
+
+        case EMS_TEST_LONG_BEEP:
+            if (l_k2 != KEY_EVENT_SINGLE_TAP) return 0U;
+            EMS_Set_BuzzerPattern(BUZZER_LONG_BEEP);
+            s_currentTestState = EMS_CONFIRM_LONG_BEEP;
+            s_buttonInputState = EMS_WAIT_SOUND;
+            return 0U;
+
         case EMS_CONFIRM_LONG_BEEP:
             if (s_buttonInputState == EMS_WAIT_SOUND)
             {
-                l_text = s_currentTestState == EMS_CONFIRM_SHORT_BEEP ?
-                         "\r\nDid you hear 3 short beeps?\r\n" EMS_ANSWER :
-                         "\r\nDid you hear 1 long beep?\r\n" EMS_ANSWER;
+                l_text = "\r\nDid you hear 1 long beep?\r\n" EMS_ANSWER;
                 break;
             }
-            if ((l_k1 == KEY_EVENT_SINGLE_TAP) == (l_k2 == KEY_EVENT_SINGLE_TAP))
-            {
-                return 0U;
-            }
-            if (s_currentTestState == EMS_CONFIRM_LED_ON)
-            {
-                l_index = 2U;
-                l_label = "LED ON Test .............. ";
-                l_text = "Press K2 to turn OFF all LEDs\r\n";
-                l_next = EMS_TEST_LED_OFF;
-            }
-            else if (s_currentTestState == EMS_CONFIRM_LED_OFF)
-            {
-                l_index = 3U;
-                l_label = "LED OFF Test ............. ";
-                l_text = "3. BUZZER TEST\r\n" EMS_RULE "Press K1 for 3 short beeps\r\n";
-                l_next = EMS_TEST_SHORT_BEEP;
-            }
-            else if (s_currentTestState == EMS_CONFIRM_SHORT_BEEP)
-            {
-                l_index = 4U;
-                l_label = "Short Beep Test .......... ";
-                l_text = "Press K2 for 1 long beep\r\n";
-                l_next = EMS_TEST_LONG_BEEP;
-            }
-            else
-            {
-                l_index = 5U;
-                l_label = "Long Beep Test ........... ";
-                l_text = "4. PRINT SELF TEST\r\n" EMS_RULE
-                         "Double press K2 to print\r\nthe self-test report.\r\n";
-                l_next = EMS_WAIT_DOUBLE_TAP_K2;
-            }
-            s_testResults[l_index] = l_result;
-            l_length = snprintf((char *)receive_bufer, BUFFERSIZE, "\r\n%s%s\r\n\r\n%s",
-                                l_label, l_result == EMS_PASS ? "PASS" : "FAIL", l_text);
-            l_text = NULL;
+            l_index = 5U;
+            l_label = "Long Beep Test ........... ";
+            l_text = "4. PRINT SELF TEST\r\n" EMS_RULE
+                     "Double press K2 to print\r\nthe self-test report.\r\n";
+            l_next = EMS_WAIT_DOUBLE_TAP_K2;
             break;
 
         case EMS_WAIT_DOUBLE_TAP_K2:
@@ -917,13 +869,26 @@ uint8_t EMS_RunTestSequence(void)
             return 0U;
     }
 
-    if (s_currentTestState == EMS_WAIT_DOUBLE_TAP_K2)
+    if (l_label)
     {
-        l_sent = EMS_PrintTestResults();
+        if ((l_k1 == KEY_EVENT_SINGLE_TAP) == (l_k2 == KEY_EVENT_SINGLE_TAP))
+        {
+            return 0U;
+        }
+        l_result = l_k1 == KEY_EVENT_SINGLE_TAP ? EMS_PASS : EMS_FAIL;
+        s_testResults[l_index] = l_result;
+        l_length = snprintf((char *)receive_bufer, BUFFERSIZE, "\r\n%s%s\r\n\r\n%s",
+                            l_label, l_result == EMS_PASS ? "PASS" : "FAIL", l_text);
+        l_text = NULL;
     }
-    else if (l_text)
+
+    if (l_text)
     {
         l_sent = EMS_PrintMessage(l_text);
+    }
+    else if (s_currentTestState == EMS_WAIT_DOUBLE_TAP_K2)
+    {
+        l_sent = EMS_PrintTestResults();
     }
     else
     {

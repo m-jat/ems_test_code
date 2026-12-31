@@ -163,14 +163,14 @@ static void TestAbort(void)
         key->event = KEY_EVENT_NONE;
         ticks(k, 2000);
         ticks(0, 5);
-        assert(key->timer == 2500 && key->debounceTimeMs == 5);
+        assert(key->pressTimeMs == 2500 && key->debounceCount == 5);
         ticks(k, 494);
-        assert(key->timer == 2999 && !key->debounceTimeMs);
+        assert(key->pressTimeMs == 2999 && !key->debounceCount);
         assert(!s_powerOffRequested_flag);
         ticks(k, 1);
         assert(s_powerOffRequested_flag == (k == 1));
         ticks(k, 66000);
-        assert(key->timer == 3000);
+        assert(key->pressTimeMs == 3000);
         ticks(0, 400);
         assert(!key->event);
     }
@@ -196,7 +196,7 @@ static void TestAbort(void)
     ticks(1, 490);
     ticks(0, 15);
     ticks(1, 1);
-    assert(s_keyK1.event == KEY_EVENT_HOLD && s_keyK1.timer == 506);
+    assert(s_keyK1.event == KEY_EVENT_HOLD && s_keyK1.pressTimeMs == 506);
     puts("TestAbort PASS");
 }
 
@@ -227,20 +227,20 @@ static void TestDoubleTap(void)
         ticks(0, 100);
         ticks(k, 20);
         ticks(0, 19);
-        assert(key->secondTap && key->debounceTimeMs == 19);
+        assert(key->tapPending && key->debounceCount == 19);
         ticks(k, 1);
-        assert(key->secondTap && !key->debounceTimeMs);
+        assert(key->tapPending && !key->debounceCount);
         ticks(0, 20);
         assert(key->event == KEY_EVENT_DOUBLE_TAP);
-        assert(!key->secondTap && !key->debounceTimeMs);
+        assert(!key->tapPending && !key->debounceCount);
         reset();
         ticks(k, 20);
         ticks(0, 100);
         ticks(k, 500);
-        assert(key->event == KEY_EVENT_HOLD && !key->secondTap);
+        assert(key->event == KEY_EVENT_HOLD && !key->tapPending);
         key->event = KEY_EVENT_NONE;
         ticks(0, 400);
-        assert(!key->event && key->state == KEY_STATE_IDLE);
+        assert(!key->event && !key->stablePressed && !key->tapPending && !key->debounceCount);
         reset();
         ticks(k, 20);
         ticks(0, 100);
