@@ -2,7 +2,7 @@
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -17,7 +17,7 @@
 #include "misc.h"
 #include "yc_timer.h"
 #include "yc_qspi.h"
-//USBÎÄ¼þÔÚ±àÒëµÄÊ±ºòÐèÒª×ö£¬µÈ¼¶Îª2µÄÓÅ»¯¡£
+//USBï¿½Ä¼ï¿½ï¿½Ú±ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½È¼ï¿½Îª2ï¿½ï¿½ï¿½Å»ï¿½ï¿½ï¿½
 void dmacopy_nowait(byte *dest, byte *src, int len);
 
 int  usb_get_buffer(uint8_t *buf);

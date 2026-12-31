@@ -44,7 +44,7 @@ extern const unsigned int PrintMotoHalfStep[8];
 unsigned short g_ADCValue[3];
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -107,35 +107,35 @@ void GPIO_Configuration(void)
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_STB1_PORT, &GPIO_InitStruct);				
 
-	//µçÔ´ Ö¸Ê¾µÆ
+	//ï¿½ï¿½Ô´ Ö¸Ê¾ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = O_LEDR_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_LEDR_PORT, &GPIO_InitStruct);		
-	// ---- ³äµçÖ¸Ê¾µÆ
+	// ---- ï¿½ï¿½ï¿½Ö¸Ê¾ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = O_LED_CH1_PIN|O_LED_CH2_PIN|O_LED_CH3_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_LED_CH1_PORT, &GPIO_InitStruct);		
-	//À¶ÑÀÁ¬½ÓÖ¸Ê¾
+	//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸Ê¾
 	GPIO_InitStruct.GPIO_Pin = O_LED_BT_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_LED_BT_PORT, &GPIO_InitStruct);			
-	// ---- ×´Ì¬Ö¸Ê¾µÆ
+	// ---- ×´Ì¬Ö¸Ê¾ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = O_LEDG_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_LEDG_PORT, &GPIO_InitStruct);				
-	// USB -----¼ì²â--
+	// USB -----ï¿½ï¿½ï¿½--
 	GPIO_InitStruct.GPIO_Pin = I_USB_DET_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_IN_FLOATING;
 	GPIO_Init(I_USB_DET_PORT, &GPIO_InitStruct);
-	//Ö½ÕÅ¼ì²â
+	//Ö½ï¿½Å¼ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = I_LPS_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_IN_FLOATING;
 	GPIO_Init(I_LPS_PORT, &GPIO_InitStruct);	
-	// ½º¹õ--¼ì²â---------
+	// ï¿½ï¿½ï¿½ï¿½--ï¿½ï¿½ï¿½---------
 	GPIO_InitStruct.GPIO_Pin = I_HS_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_IN_FLOATING;
 	GPIO_Init(I_HS_PORT, &GPIO_InitStruct);	
-	//°´¼ü
+	//ï¿½ï¿½ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = I_LF_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_IPU;
 	GPIO_Init(I_LF_PORT, &GPIO_InitStruct);		
@@ -146,13 +146,13 @@ void GPIO_Configuration(void)
 
 
 
-	//·äÃùÆ÷
+	//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = O_BEEP_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_BEEP_PORT, &GPIO_InitStruct);
 
-	//Ä£ÄâÊäÈë //ÎÂ¶È¼ì²â
-	GPIO_Config(A_TM_PORT, A_TM_PIN, ANALOG);  //ADCÐèÒªÊ¹ÓÃÌØ¶¨IOÊ¹ÓÃ
+	//Ä£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ //ï¿½Â¶È¼ï¿½ï¿½
+	GPIO_Config(A_TM_PORT, A_TM_PIN, ANALOG);  //ADCï¿½ï¿½ÒªÊ¹ï¿½ï¿½ï¿½Ø¶ï¿½IOÊ¹ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = A_TM_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_AIN;
 	GPIO_Init(A_TM_PORT, &GPIO_InitStruct);	
@@ -171,7 +171,7 @@ void GPIO_Configuration(void)
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(O_MX25_CS_PORT, &GPIO_InitStruct);		
 
-	//³äµç
+	//ï¿½ï¿½ï¿½
 	GPIO_InitStruct.GPIO_Pin = I_CHARGE_PIN;
 	GPIO_InitStruct.GPIO_Mode = GPIO_Mode_IPU;
 	GPIO_Init(I_CHARGE_PORT, &GPIO_InitStruct);
@@ -297,7 +297,7 @@ void UART1_Configuration(unsigned int mBaud)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -343,7 +343,7 @@ void Debug_Configuration(void)
 {
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -386,13 +386,13 @@ void Debug_Configuration(void)
 #if 1
 
 #pragma import(__use_no_semihosting)
-//±ê×¼¿âÐèÒªµÄÖ§³Öº¯Êý
+//ï¿½ï¿½×¼ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ö§ï¿½Öºï¿½ï¿½ï¿½
 struct __FILE
 {
 	int handle;
 };
 FILE __stdout;
-//¶¨Òå_sys_exit()ÒÔ±ÜÃâÊ¹ÓÃ°ëÖ÷»úÄ£Ê½
+//ï¿½ï¿½ï¿½ï¿½_sys_exit()ï¿½Ô±ï¿½ï¿½ï¿½Ê¹ï¿½Ã°ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
 int _ttywrch(int ch)
 {
 	ch = ch;
@@ -402,7 +402,7 @@ void _sys_exit(int x)
 {
 	x = x;
 }
-//ÖØ¶¨Òåfputcº¯Êý
+//ï¿½Ø¶ï¿½ï¿½ï¿½fputcï¿½ï¿½ï¿½ï¿½
 int fputc(int ch, FILE *f)
 {
 	unsigned char dat;
@@ -594,7 +594,7 @@ void TIMER3_Configuration(void)
 
 
 
-//°´ÕÕusÎª»ù×¼½øÐÐÉèÖÃ
+//ï¿½ï¿½ï¿½ï¿½usÎªï¿½ï¿½×¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 void EnableTimer(TIM_NumTypeDef TIMx,unsigned int mperiod)
 {
 	TIM_Cmd(TIMx, DISABLE);
@@ -618,7 +618,7 @@ unsigned short g_ADContinueFlag;
 extern void Pro_SysTick_IrqHandler(void);
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -663,7 +663,7 @@ void TIMER0_IRQHandler(void)
 {
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -675,7 +675,7 @@ void TIMER0_IRQHandler(void)
 #ifdef PSF20_EMS_TEST_CODE_V1_0
 	Pro_SysTick_IrqHandler();
 #else
-	//1mS²ÉÑùÒ»´Î
+	//1mSï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½
 	  uint8_t recvlen,i;   //Local variables (recvlen ? length of received USB data)
 	Pro_SysTick_IrqHandler(); //System tick processing (every 1ms)
 
@@ -885,15 +885,15 @@ void Power_off_test(void)
 
     if (TRUE == Power_Keyscan())
     {
-        /* Èç¹ûpower_keyÐèÒª×ö¶ÀÁ¢°´¼ü¿É½øÐÐ³¤¶Ì°´Éè¼Æ */
+        /* ï¿½ï¿½ï¿½power_keyï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É½ï¿½ï¿½Ð³ï¿½ï¿½Ì°ï¿½ï¿½ï¿½ï¿½ */
         delay_ms(1000);
 		
         if (TRUE == Power_Keyscan())
         {
 						
             // MyPrintf("poweroff\n");
-            /* ²Ù×÷Power_offº¯ÊýÖ®Ç°ÏÈ½øÐÐ¹Ø±ÕLCDµÈÍâÉèµÄ²Ù×÷ */
-            ret = Power_off(); //Èç¹û²åÈëÍâµç£¬Ôò²»»á¹Ø»ú£¬·µ»ØFALSE
+            /* ï¿½ï¿½ï¿½ï¿½Power_offï¿½ï¿½ï¿½ï¿½Ö®Ç°ï¿½È½ï¿½ï¿½Ð¹Ø±ï¿½LCDï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä²ï¿½ï¿½ï¿½ */
+            ret = Power_off(); //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ç£¬ï¿½ò²»»ï¿½Ø»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½FALSE
 					if(ret == FALSE)
 					{
 						 // MyPrintf("poweroff failed\n");
@@ -1012,9 +1012,9 @@ void MOTORUN(unsigned short * p_g_MotoAll,unsigned short mRunStep)
 	for(i=0;i<mRunStep;i++)
 	{
 //		ClearMoto();
-		WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷  Prevents system reset during motor run
+		WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½  Prevents system reset during motor run
 		//SetMotoPWM(PrintMotoHalfStep[*p_g_MotoAll  & 7],100);
-		SetMotoPWM_A(PrintMotoHalfStep[(*p_g_MotoAll)  & 7]);//  PrintMotoHalfStep[(*p_g_MotoAll)  & 7] contains the 8-step sequence of a half-step stepper motor.(*p_g_MotoAll) & 7 gives value between 0–7, selecting the correct microstep.
+		SetMotoPWM_A(PrintMotoHalfStep[(*p_g_MotoAll)  & 7]);//  PrintMotoHalfStep[(*p_g_MotoAll)  & 7] contains the 8-step sequence of a half-step stepper motor.(*p_g_MotoAll) & 7 gives value between 0ï¿½7, selecting the correct microstep.
 		//So SetMotoPWM_A function set MOTO1 pin i.e AIN1 (PB5) & BIN2 (PB10) to HIGH for 1st step
 		(*p_g_MotoAll)++;  //Moves to the next step by incrementing step index
 		for(j=0;j<0x3000;j++);  //For delay purpose which controls stepper speed (Smaller delay = faster motor speed)
@@ -1031,20 +1031,20 @@ void MOTORUN_FX(unsigned short * p_g_MotoAll,unsigned short mRunStep)
 {
 	int i,j;
 //	GPIO_ADC5_Configuration();
-//	WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+//	WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 //	delay_ms(200);
-//WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+//WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		SetMotoPWM_A(PrintMotoHalfStep[(*p_g_MotoAll)  & 7]);
 		
 
 		for(j=0;j<0x2000;j++)
 		{
-			WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+			WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		}		
 	for(i=0;i<mRunStep;i++)
 	{
 //		ClearMoto();
-		WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		//SetMotoPWM(PrintMotoHalfStep[*p_g_MotoAll  & 7],100);
 				(*p_g_MotoAll)--;
 		SetMotoPWM_A(PrintMotoHalfStep[(*p_g_MotoAll)  & 7]);
@@ -1058,12 +1058,12 @@ void MOTORUN_FX(unsigned short * p_g_MotoAll,unsigned short mRunStep)
 		SetMotoPWM_A(PrintMotoHalfStep[(*p_g_MotoAll)  & 7]);
 		for(j=0;j<0x1000;j++)
 		{
-			WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+			WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		}	
 	
 	for(i=0;i<16;i++)
 	{
-		WDG_ResetCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		WDG_ResetCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		(*p_g_MotoAll)++;
 		SetMotoPWM_A(PrintMotoHalfStep[(*p_g_MotoAll)  & 7]);
 		for(j=0;j<0x2000;j++);

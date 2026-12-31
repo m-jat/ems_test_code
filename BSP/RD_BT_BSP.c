@@ -23,7 +23,7 @@
 #include "macros.h"
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  *
@@ -38,7 +38,7 @@ extern uint8_t chip_id[6];
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -58,15 +58,15 @@ unsigned short g_Bt_Connect;
 
 
 /*
-ÐÂ½¨servicesÊý×é¸ñÊ½ÈçÏÂ£º
-byte0£ºservice uuid length, 0x10¼´16¸ö×Ö½Ú³¤¶ÈµÄuuid
+ï¿½Â½ï¿½servicesï¿½ï¿½ï¿½ï¿½ï¿½Ê½ï¿½ï¿½ï¿½Â£ï¿½
+byte0ï¿½ï¿½service uuid length, 0x10ï¿½ï¿½16ï¿½ï¿½ï¿½Ö½Ú³ï¿½ï¿½Èµï¿½uuid
 byte1-16: uuid, 49535343-FE78-4AE5-8FA9-9FAFD205E455   
 */
 uint8_t ble_service_uuid_test[] = {0x10,0x55,0xe4,0x05,0xd2,0xaf,0x9f,0xa9,0x8f,0xe5,0x4a,0x7d,0xfe,0x43,0x53,0x53,0x49};
 
 /*
-ÐÂ½¨ÌØÕ÷Êý×é¸ñÊ½ÈçÏÂ£º
-byte0: ÌØÕ÷µÄÊôÐÔ,¼´´ËuuidÖ§³ÖµÄ¹¦ÄÜ¡£
+ï¿½Â½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê½ï¿½ï¿½ï¿½Â£ï¿½
+byte0: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,ï¿½ï¿½ï¿½ï¿½uuidÖ§ï¿½ÖµÄ¹ï¿½ï¿½Ü¡ï¿½
     bit7-ExtendedProperites
     bit6-AuthenticatedSigned Writes
     bit5-Indicate
@@ -93,21 +93,21 @@ uint8_t ble_Characteristic_uuid_test_ctrl[] = {0x18,0x10,0x18,0x03,0xa6,0x28,0x5
 		
 	
 	
-//ble ff000·þÎñ
+//ble ff000ï¿½ï¿½ï¿½ï¿½
 uint8_t ble_service_uuid_lsps[] = {0x02,0x00,0xff};
 uint8_t ble_Characteristic_uuid_lsps_tx[] = {0x10,0x02,0x01,0xff,0x01,0x00};
 uint8_t ble_Characteristic_uuid_lsps_rx[] = {0x0c,0x02,0x02,0xff,0x01,0x00};
-uint8_t ble_Characteristic_uuid_flow_ctrl[] = {0x10,0x02,0x3,0xff,0x01,0x01};   //Á÷¿ØµÄuuid
+uint8_t ble_Characteristic_uuid_flow_ctrl[] = {0x10,0x02,0x3,0xff,0x01,0x01};   //ï¿½ï¿½ï¿½Øµï¿½uuid
 
 
-//ble FFF0·þÎñ
+//ble FFF0ï¿½ï¿½ï¿½ï¿½
 uint8_t ble_FFF0_service_uuid_lsps[] = {0x02,0xF0,0xFF};
 uint8_t ble_FFF0_Characteristic_uuid_lsps_tx[] = {0x30,0x02,0xF1,0xff,0x01,0x00};
 uint8_t ble_FFF0_Characteristic_uuid_lsps_rx[] = {0x0c,0x02,0xF2,0xff,0x01,0x00};
 
 
 
-//ble 18F0·þÎñ
+//ble 18F0ï¿½ï¿½ï¿½ï¿½
 uint8_t ble_service_uuid_2[] = {0x02,0xf0,0x18};
 uint8_t ble_Characteristic_uuid_lsps_tx2_1[] = {0x10,0x02,0xf0,0x2a,0x01,0x00};
 uint8_t ble_Characteristic_uuid_lsps_rx2_2[] = {0x0c,0x02,0xf1,0x2a,0x01,0x00};
@@ -115,7 +115,7 @@ uint8_t ble_Characteristic_uuid_lsps_rx2_2[] = {0x0c,0x02,0xf1,0x2a,0x01,0x00};
 uint8_t ble_Characteristic_uuid_lsps_tx2_2[] = {0x0c,0x02,0xf1,0x2a,0x01,0x00};
 
 
-//ble fee7·þÎñ
+//ble fee7ï¿½ï¿½ï¿½ï¿½
 uint8_t ble_FEE7_service_uuid_lsps[] = {0x02,0xE7,0xFE};
 
 uint8_t ble_FEE7_Characteristic_uuid_lsps_rx[] = {0x08,0x02,0xC7,0xFE,0x01,0x00};
@@ -149,7 +149,7 @@ uint8_t ble_Characteristic_uuid_lsps_tx3_5[] = {0x02,0x02,0x25,0x2A,0x02,0x30,0x
 //uint8_t ble_Characteristic_uuid_lsps_tx1[] = {0x3e,0x10,0x9f,0x9f,0x00,0xc1,0x58,0xbd,0x32,0xb6,0x9e,0x4c,0x21,0x9c,0xc9,0xd6,0xf8,0xbe,0x01,0x00};
 	
 #define IFLASH_NVRAM_ADDR 0x1000000+((512-4)*1024)
-#define NVRAM_LEN 238//Nvram ³¤¶È170bytes,Ã¿×éNvram³¤¶ÈÎª34bytes,×î¶à¿É´æ´¢5×éÅä¶ÔÐÅÏ¢
+#define NVRAM_LEN 238//Nvram ï¿½ï¿½ï¿½ï¿½170bytes,Ã¿ï¿½ï¿½Nvramï¿½ï¿½ï¿½ï¿½Îª34bytes,ï¿½ï¿½ï¿½É´æ´¢5ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ï¢
 
 uint16_t tx_handle=0;
 uint16_t rx_handle=0;
@@ -201,7 +201,7 @@ extern tick SystickCount;
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -281,7 +281,7 @@ unsigned short genBleAdvDataA(uint8_t *ble_name, int ble_name_len, uint8_t *ble_
     ble_adv_data[index++] = 0x02;
     ble_adv_data[index++] = 0x01;
     ble_adv_data[index++] = 0x02;
-		//f·þÎñ
+		//fï¿½ï¿½ï¿½ï¿½
     ble_adv_data[index++] = 0x11;
     ble_adv_data[index++] = 0x06;
     ble_adv_data[index++] = 0xF2;
@@ -462,7 +462,7 @@ void GetPIN(char * pstr)
 	if((BT_KEY_arry[0] == 0xA5)&&(BT_KEY_arry[1] == 0x5A)&&(BT_KEY_arry[2] == 0x55)&&(BT_KEY_arry[3] == 0xAA))
 	{	
 			/*
-			Mode ¶ÔÓ¦µÄÅä¶ÔÄ£Ê½
+			Mode ï¿½ï¿½Ó¦ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
 			0x00:pincode
 			0x01:just work
 			0x02:passkey
@@ -561,9 +561,9 @@ int BTSysInit(void)
 			BT_SetBleName(bt_name, strlen(bt_name));
 #endif	
 
-   // if (BT_SetBtName(bt_name, sizeof(bt_name) - 1) == TRUE) //btÓëbleÃû×ÖµØÖ·¿ÉÒÔÉèÖÃ³ÉÒ»Ñù//
+   // if (BT_SetBtName(bt_name, sizeof(bt_name) - 1) == TRUE) //btï¿½ï¿½bleï¿½ï¿½ï¿½Öµï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã³ï¿½Ò»ï¿½ï¿½//
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)
-	if (BT_SetBtName(bt_name, strlen(bt_name)) == TRUE) //btÓëbleÃû×ÖµØÖ·¿ÉÒÔÉèÖÃ³ÉÒ»Ñù
+	if (BT_SetBtName(bt_name, strlen(bt_name)) == TRUE) //btï¿½ï¿½bleï¿½ï¿½ï¿½Öµï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã³ï¿½Ò»ï¿½ï¿½
 		 MyPrintf("bt Name is Set\r\n");
 	else
 		 MyPrintf("bt Name NOT set \r\n");
@@ -589,7 +589,7 @@ int BTSysInit(void)
 			BT_SetBtAddr(bt_addr);
 #endif
 			/*
-			Mode ¶ÔÓ¦µÄÅä¶ÔÄ£Ê½
+			Mode ï¿½ï¿½Ó¦ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
 			0x00:pincode
 			0x01:just work
 			0x02:passkey
@@ -605,7 +605,7 @@ int BTSysInit(void)
 	if((BT_KEY_arry[0] == 0xA5)&&(BT_KEY_arry[1] == 0x5A)&&(BT_KEY_arry[2] == 0x55)&&(BT_KEY_arry[3] == 0xAA))
 	{	
 			/*
-			Mode ¶ÔÓ¦µÄÅä¶ÔÄ£Ê½
+			Mode ï¿½ï¿½Ó¦ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
 			0x00:pincode
 			0x01:just work
 			0x02:passkey
@@ -619,7 +619,7 @@ int BTSysInit(void)
 				pin_code[i] = BT_KEY_arry[5+i];
 			}
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)			
-			if(BT_SetParingMode(0) == TRUE)//ÉèÖÃÅä¶ÔÄ£Ê½Îª0x00:pincode
+			if(BT_SetParingMode(0) == TRUE)//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½Îª0x00:pincode
 				 MyPrintf("set 0 confirmkey mode success\r\n");
 			else
 				 MyPrintf("set 0 confirmkey mode failed\r\n");
@@ -628,7 +628,7 @@ int BTSysInit(void)
 #endif			
 
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)			
-			if(BT_SetPincode(pin_code,BT_KEY_arry[4]) == TRUE)//ÉèÖÃpincode
+			if(BT_SetPincode(pin_code,BT_KEY_arry[4]) == TRUE)//ï¿½ï¿½ï¿½ï¿½pincode
 				 MyPrintf("set pin_code success\r\n");
 			else
 				 MyPrintf("set pin_code failed\r\n");	
@@ -639,7 +639,7 @@ int BTSysInit(void)
 		else
 		{
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)			
-			if(BT_SetParingMode(0x01) == TRUE)//ÉèÖÃÅä¶ÔÄ£Ê½Îªconfirmkey 0x03
+			if(BT_SetParingMode(0x01) == TRUE)//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½Îªconfirmkey 0x03
 				 MyPrintf("set 0x01 confirmkey mode success\r\n");
 			else
 				 MyPrintf("set 0x01 confirmkey mode failed\r\n");
@@ -651,7 +651,7 @@ int BTSysInit(void)
 	else
 	{
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
-		if(BT_SetParingMode(0x01) == TRUE)//ÉèÖÃÅä¶ÔÄ£Ê½Îªconfirmkey 0x03
+		if(BT_SetParingMode(0x01) == TRUE)//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½Îªconfirmkey 0x03
 			 MyPrintf("set 0x01 confirmkey mode success\r\n");
 		else
 			 MyPrintf("set 0x01 confirmkey mode failed\r\n");
@@ -663,7 +663,7 @@ int BTSysInit(void)
 	//---------------------------------------------------	
 	//---------------------------------------------------	
 
-//	if(BT_SetParingMode(0x01) == TRUE)//ÉèÖÃÅä¶ÔÄ£Ê½Îªconfirmkey
+//	if(BT_SetParingMode(0x01) == TRUE)//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½Îªconfirmkey
 //		// MyPrintf("set confirmkey mode success\r\n");
 //	else
 //		// MyPrintf("set confirmkey mode failed\r\n");	
@@ -671,7 +671,7 @@ int BTSysInit(void)
 	//=====================================	
 	
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)	
-	if(BT_SetCOD(bt_cod) == TRUE) //ÉèÖÃCOD
+	if(BT_SetCOD(bt_cod) == TRUE) //ï¿½ï¿½ï¿½ï¿½COD
 		 MyPrintf("set COD sucess\r\n");
 	else
 		 MyPrintf("set COD failed\r\n");
@@ -680,7 +680,7 @@ int BTSysInit(void)
 #endif	
 	
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)	
-	if(BT_SetLpmMode(0x00) == TRUE) //ÉèÖÃµÍ¹¦ºÄÄ£Ê½
+	if(BT_SetLpmMode(0x00) == TRUE) //ï¿½ï¿½ï¿½ÃµÍ¹ï¿½ï¿½ï¿½Ä£Ê½
 		 MyPrintf("set lpm mode sucess\r\n");
 	else
 		 MyPrintf("set lpm mode failed\r\n");
@@ -689,7 +689,7 @@ int BTSysInit(void)
 #endif
 
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)
-	if(BT_DeleteService() == TRUE) //  É¾³ýÓÃ»§×Ô¶¨Òå·þÎñ
+	if(BT_DeleteService() == TRUE) //  É¾ï¿½ï¿½ï¿½Ã»ï¿½ï¿½Ô¶ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		 MyPrintf("delete service sucess\r\n");
 	else
 		 MyPrintf("delete service failed\r\n");
@@ -703,14 +703,14 @@ int BTSysInit(void)
 
 	temp_handle=BT_AddBleService(ble_service_uuid_test,sizeof(ble_service_uuid_test));
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		 MyPrintf("add service success,handle=%04x\r\n",temp_handle);
 	else
 		 MyPrintf("add service failed,return=%04x\r\n",temp_handle);
 #endif
 
 //	Wr_handle_4953=BT_AddBleCharacteristic(ble_Characteristic_uuid_test_Wr,sizeof(ble_Characteristic_uuid_test_Wr));
-//	if( Wr_handle_4953!= 0)  //Ôö¼Ó·þÎñÌØÕ÷  write·µ»ØµÄhandleÐèÒª±£´æ£¬·¢Êý¾ÝÊ¹ÓÃ
+//	if( Wr_handle_4953!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  writeï¿½ï¿½ï¿½Øµï¿½handleï¿½ï¿½Òªï¿½ï¿½ï¿½æ£¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
 //		// MyPrintf("add Characteristic tx sucess,Wr_handle_4953=%04x\r\n",Wr_handle_4953);
 //	else
 //		// MyPrintf("add Characteristic tx failed,Wr_handle_4953=%04x\r\n",Wr_handle_4953);
@@ -720,7 +720,7 @@ int BTSysInit(void)
 
 	tx_handle_4953=BT_AddBleCharacteristic(ble_Characteristic_uuid_test_tx,sizeof(ble_Characteristic_uuid_test_tx));
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
-	if( tx_handle_4953!= 0)  //Ôö¼Ó·þÎñÌØÕ÷  write·µ»ØµÄhandleÐèÒª±£´æ£¬·¢Êý¾ÝÊ¹ÓÃ
+	if( tx_handle_4953!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  writeï¿½ï¿½ï¿½Øµï¿½handleï¿½ï¿½Òªï¿½ï¿½ï¿½æ£¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
 		 MyPrintf("add Characteristic tx sucess,tx_handle_4953=%04x\r\n",tx_handle_4953);
 	else
 		 MyPrintf("add Characteristic tx failed,tx_handle_4953=%04x\r\n",tx_handle_4953);
@@ -746,7 +746,7 @@ int BTSysInit(void)
 	
     temp_handle=BT_AddBleService(ble_service_uuid_1,sizeof(ble_service_uuid_1));
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)			
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		 MyPrintf("add service sucess,handle=%04x\r\n",temp_handle);
 	else
 		 MyPrintf("add service failed,return=%04x\r\n",temp_handle);
@@ -761,11 +761,11 @@ int BTSysInit(void)
 #endif	
 	
 	
-	//===============Ôö¼ÓFF00·þÎñ ======================================================================
+	//===============ï¿½ï¿½ï¿½ï¿½FF00ï¿½ï¿½ï¿½ï¿½ ======================================================================
 
     temp_handle=BT_AddBleService(ble_service_uuid_2,sizeof(ble_service_uuid_2));
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)			
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		 MyPrintf("add service sucess,handle=%04x\r\n",temp_handle);
 	else
 		 MyPrintf("add service failed,return=%04x\r\n",temp_handle);
@@ -773,7 +773,7 @@ int BTSysInit(void)
 
 	tx_handle_2AF0=BT_AddBleCharacteristic(ble_Characteristic_uuid_lsps_tx2_1,sizeof(ble_Characteristic_uuid_lsps_tx2_1));
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
-	if( tx_handle_2AF0!= 0)  //Ôö¼Ó·þÎñÌØÕ÷  write·µ»ØµÄhandleÐèÒª±£´æ£¬·¢Êý¾ÝÊ¹ÓÃ
+	if( tx_handle_2AF0!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  writeï¿½ï¿½ï¿½Øµï¿½handleï¿½ï¿½Òªï¿½ï¿½ï¿½æ£¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
 		 MyPrintf("add Characteristic tx sucess,tx_handle_FFF0=%04x\r\n",tx_handle_2AF0);
 	else
 		 MyPrintf("add Characteristic tx failed,tx_handle_FFF0=%04x\r\n",tx_handle_2AF0);
@@ -795,7 +795,7 @@ int BTSysInit(void)
 	 //===============================FEE7======================================================
 	temp_handle=BT_AddBleService(ble_service_uuid_3,sizeof(ble_service_uuid_3));
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		 MyPrintf("add service sucess,handle=%04x\r\n",temp_handle);
 	else
 		 MyPrintf("add service failed,return=%04x\r\n",temp_handle);
@@ -845,13 +845,13 @@ int BTSysInit(void)
 #if 0	
 
 	temp_handle=BT_AddBleService(ble_service_uuid_lsps,sizeof(ble_service_uuid_lsps));
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		// MyPrintf("add service sucess,handle=%04x\n",temp_handle);
 	else
 		// MyPrintf("add service failed,return=%04x\n",temp_handle);
 
 	ble_send_handle=BT_AddBleCharacteristic(ble_Characteristic_uuid_lsps_tx,sizeof(ble_Characteristic_uuid_lsps_tx));
-	if( ble_send_handle!= 0)  //Ôö¼Ó·þÎñÌØÕ÷  write·µ»ØµÄhandleÐèÒª±£´æ£¬·¢Êý¾ÝÊ¹ÓÃ
+	if( ble_send_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  writeï¿½ï¿½ï¿½Øµï¿½handleï¿½ï¿½Òªï¿½ï¿½ï¿½æ£¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
 		// MyPrintf("add Characteristic tx sucess,handle=%04x\n",ble_send_handle);
 	else
 		// MyPrintf("add Characteristic tx failed,return=%04x\n",ble_send_handle);
@@ -863,7 +863,7 @@ int BTSysInit(void)
 		// MyPrintf("add Characteristic rx failed,return=%04x\n",temp_handle);
 //
 	temp_handle=BT_AddBleService(ble_service_uuid_1,sizeof(ble_service_uuid_1));
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		// MyPrintf("add service sucess,handle=%04x\n",temp_handle);
 	else
 		// MyPrintf("add service failed,return=%04x\n",temp_handle);
@@ -875,7 +875,7 @@ int BTSysInit(void)
 		// MyPrintf("add Characteristic rx failed,return=%04x\n",temp_handle);
 //
 	temp_handle=BT_AddBleService(ble_service_uuid_2,sizeof(ble_service_uuid_2));
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		// MyPrintf("add service sucess,handle=%04x\n",temp_handle);
 	else
 		// MyPrintf("add service failed,return=%04x\n",temp_handle);
@@ -894,7 +894,7 @@ int BTSysInit(void)
 //
 	
 	temp_handle=BT_AddBleService(ble_service_uuid_3,sizeof(ble_service_uuid_3));
-	if( temp_handle!= 0)  //Ôö¼Ó·þÎñ ·µ»ØhandleÎÞÐè±£´æ
+	if( temp_handle!= 0)  //ï¿½ï¿½ï¿½Ó·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½handleï¿½ï¿½ï¿½è±£ï¿½ï¿½
 		// MyPrintf("add service sucess,handle=%04x\n",temp_handle);
 	else
 		// MyPrintf("add service failed,return=%04x\n",temp_handle);
@@ -969,12 +969,12 @@ int BTSysInit(void)
 #endif
 
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
-	if(BT_SetVisibility(0x01,0x01,0x01) == TRUE)  //ÉèÖÃ¿É·¢ÏÖ
+	if(BT_SetVisibility(0x01,0x01,0x01) == TRUE)  //ï¿½ï¿½ï¿½Ã¿É·ï¿½ï¿½ï¿½
 		 MyPrintf("SetVisibility sucess\r\n");
 	else
 		 MyPrintf("SetVisibility failed\r\n");
 
-    if(BT_ConfigMultiConnect(0x01) == TRUE)       //  ÉèÖÃÊÇ·ñ¿ªÆô¶àÁ¬½Ó     0x00£ºµ¥Á´½ÓÄ£Ê½  0x01:¶àÁ¬½ÓÄ£Ê½      Ä¬ÈÏÎª¶àÁ¬½ÓÄ£Ê½
+    if(BT_ConfigMultiConnect(0x01) == TRUE)       //  ï¿½ï¿½ï¿½ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½     0x00ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½  0x01:ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½      Ä¬ï¿½ï¿½Îªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
          MyPrintf("MultiMode Set sucess\r\n");
     else
          MyPrintf("MultiMode Set failed\r\n");
@@ -1102,7 +1102,7 @@ void PrintBle_FC_Send(void)
 		BT_SendBleData_one(bleData_send,4);
 //			if(BT_SendBleData(bleData_send,4) == TRUE)
 //			{
-//				//·¢ËÍ³É¹¦
+//				//ï¿½ï¿½ï¿½Í³É¹ï¿½
 //				PrintBleFCFlag--;
 //			}
 	}
@@ -1129,7 +1129,7 @@ Input parameter: void
 Return type: void
 Description: 
 -Polls Bluetooth events
--Identifies the event type (SPP / BLE / connect / disconnect / pairing…)
+-Identifies the event type (SPP / BLE / connect / disconnect / pairingï¿½)
 -Reads related data from the Bluetooth RX buffer
 -Routes payload to the correct handler (UART, printer, BLE characteristic, etc.)
 This function is called periodically in the TIMER0 IRQ handler in every 3 msec.
@@ -1423,7 +1423,7 @@ void BT_Progress(void)
 					 MyPrintf("\n");
 					 MyPrintf("go ReserveNV :\n");
 #endif					
-					ReserveNV(NvramData);//½«×îÐÂµÄ5¸öÉè±¸ÐÅÏ¢£¨NVRAM£© Ð´Èëflash ,
+					ReserveNV(NvramData);//ï¿½ï¿½ï¿½ï¿½ï¿½Âµï¿½5ï¿½ï¿½ï¿½è±¸ï¿½ï¿½Ï¢ï¿½ï¿½NVRAMï¿½ï¿½ Ð´ï¿½ï¿½flash ,
 				}
 				else
 					 MyPrintf("read Nvram data error\r\n");
@@ -1448,7 +1448,7 @@ void BT_Progress(void)
 				}
 				else	 MyPrintf("read CONFIRM_GKEY data error\r\n");
 
-				if(BT_ConfirmGkey(0) == TRUE)//BT_ConfirmGkey²ÎÊýÎª0Ôò¼ÌÐøÅä¶Ô£¬1ÔòÈ¡ÏûÅä¶Ô¡£
+				if(BT_ConfirmGkey(0) == TRUE)//BT_ConfirmGkeyï¿½ï¿½ï¿½ï¿½Îª0ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô£ï¿½1ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½Ô¡ï¿½
 					 MyPrintf("set confirmkey  success");
 				else
 					 MyPrintf("set confirmkey  failed\n");

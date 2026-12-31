@@ -779,7 +779,7 @@ const unsigned char Cpde_Page31[]={
 0x0E,0x0F,0x01,0x00,0x00,0x00,0x00,0x01,0x0F,0x0E,0x00,0x00,0x00,0xC0,0xF0,0x3C,
 0x0F,0x0F,0x3C,0xF0,0xC0,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xF8,0xF8,0x00,0x00,
 0x00,0x00,0x00,0x00,
-//FF ÐÞ¸Ä³É²¨ÀË·ûºÅ
+//FF ï¿½Þ¸Ä³É²ï¿½ï¿½Ë·ï¿½ï¿½ï¿½
 //0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
 //0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
 //0x00,0x00,0x00,0x00
@@ -1514,7 +1514,7 @@ extern uint32_t g_Flash_Calculated_Checksum;
 //uint8_t g_Checksum_Flag;
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1533,7 +1533,7 @@ const uint32_t golden_checksum = 0x5741;//0x72EB; //0xB3E6; //0x49D5;
 unsigned int   Getdata_ok;
 unsigned int   Erase_Sector;
 unsigned int   Order_Erase_Sector;
-extern unsigned int g_GetDataOffset;//´æ´¢Êý¾ÝµÄµ±Ç°µØÖ·
+extern unsigned int g_GetDataOffset;//ï¿½æ´¢ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°ï¿½ï¿½Ö·
 extern unsigned char  receive_bufer[BUFFERSIZE];
 extern unsigned short g_ConfigRCC;
 void SPI_MEM2_CS_LOW(void)
@@ -1573,7 +1573,7 @@ unsigned int TempConfig;
 		DotArry[i] = 0;
 	}
 	m_RRCount = 24;
-	//´¦ÀíÃ¿ÐÐÊý¾ÝÒÔ8µã¸ß¶ÈÎª±ê×¼,²»¹»8µãµÄÐèÒª°´ÕÕÕÛ°ë´¦Àí
+	//ï¿½ï¿½ï¿½ï¿½Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ß¶ï¿½Îªï¿½ï¿½×¼,ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ë´¦ï¿½ï¿½
 
 	m_CrTim = t_High >> 3;
 	for(i=0;i<m_CrTim;i++)
@@ -1587,7 +1587,7 @@ unsigned int TempConfig;
 		}
 		m_RRCount -= 8;
 	}
-	//°Ñ×Ö·û×öºáÏò´¦Àí
+	//ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	Transpose32(DotArry);
 	//SPI_MEM2_CS_HIGH();
 	return s_Wide;
@@ -1611,7 +1611,7 @@ void ReadInFlashAndDeg(unsigned int m_offset,unsigned short s_Wide,unsigned shor
 		// MyPrintf("Initially m_CharDcount=%d\r\n",m_CharDcount);
 #endif	
 	m_RRCount = 24;
-	//´¦ÀíÃ¿ÐÐÊý¾ÝÒÔ8µã¸ß¶ÈÎª±ê×¼,²»¹»8µãµÄÐèÒª°´ÕÕÕÛ°ë´¦Àí
+	//ï¿½ï¿½ï¿½ï¿½Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ß¶ï¿½Îªï¿½ï¿½×¼,ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ë´¦ï¿½ï¿½
 	m_RetTim = 0;
 	m_CrTim = t_High >> 3;
 	if(t_High & 0x7)
@@ -1625,9 +1625,9 @@ void ReadInFlashAndDeg(unsigned int m_offset,unsigned short s_Wide,unsigned shor
 		{
 			if(i == m_RetTim)
 			{
-				m_RetTim = 0xAA;//±íÊ¾µ±Ç°ÐÐÐèÒª´¦ÀíÕÛ°ë
+				m_RetTim = 0xAA;//ï¿½ï¿½Ê¾ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ï¿½
 				data = t_Wide & 1;
-				t_Wide = t_Wide >> 1;//ÐèÒªÔö¼Ó´¦Àí9X17×Ö·ûµÄ¹¦ÄÜ,Ä¿Ç°Ã»ÓÐ
+				t_Wide = t_Wide >> 1;//ï¿½ï¿½Òªï¿½ï¿½ï¿½Ó´ï¿½ï¿½ï¿½9X17ï¿½Ö·ï¿½ï¿½Ä¹ï¿½ï¿½ï¿½,Ä¿Ç°Ã»ï¿½ï¿½
 				if(data)
 				{
 					t_Wide++;//
@@ -1678,9 +1678,9 @@ void ReadIntAndDeg917(unsigned int Addr,unsigned short s_Wide,unsigned short s_H
 		DotArry[i] = 0;
 	}
 	m_RRCount = 24;
-	//´¦ÀíÃ¿ÐÐÊý¾ÝÒÔ8µã¸ß¶ÈÎª±ê×¼,²»¹»8µãµÄÐèÒª°´ÕÕÕÛ°ë´¦Àí
+	//ï¿½ï¿½ï¿½ï¿½Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ß¶ï¿½Îªï¿½ï¿½×¼,ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ë´¦ï¿½ï¿½
 	
-	m_CrTim = (t_High +7)/8;//µÃµ½Ñ­»·Ìå¸ß¶È¼ÆÊýÆ÷
+	m_CrTim = (t_High +7)/8;//ï¿½Ãµï¿½Ñ­ï¿½ï¿½ï¿½ï¿½ß¶È¼ï¿½ï¿½ï¿½ï¿½ï¿½
 
 
 	for(i=0;i<m_CrTim;i++)
@@ -1688,7 +1688,7 @@ void ReadIntAndDeg917(unsigned int Addr,unsigned short s_Wide,unsigned short s_H
 		m =0;
 		for(k=0;k<t_Wide;k++)
 		{
-			data = *p_Char++;//µÃµ½Êý¾Ý
+			data = *p_Char++;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 			DotArry[m++] |=  (data << m_RRCount);
 		}
 		p_Char++;
@@ -1720,7 +1720,7 @@ void ReadFlashAndDeg(unsigned int Addr,unsigned short s_Wide,unsigned short s_Hi
 	
 	
 	m_RRCount = 24;
-	//´¦ÀíÃ¿ÐÐÊý¾ÝÒÔ8µã¸ß¶ÈÎª±ê×¼,²»¹»8µãµÄÐèÒª°´ÕÕÕÛ°ë´¦Àí
+	//ï¿½ï¿½ï¿½ï¿½Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ß¶ï¿½Îªï¿½ï¿½×¼,ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ë´¦ï¿½ï¿½
 	m_RetTim = 0;
 	m_CrTim = t_High >> 3;
 	if(t_High & 0x7)
@@ -1738,9 +1738,9 @@ void ReadFlashAndDeg(unsigned int Addr,unsigned short s_Wide,unsigned short s_Hi
 		{
 			if(i == m_RetTim)
 			{
-				m_RetTim = 0xAA;//±íÊ¾µ±Ç°ÐÐÐèÒª´¦ÀíÕÛ°ë
+				m_RetTim = 0xAA;//ï¿½ï¿½Ê¾ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ï¿½
 				data = t_Wide & 1;
-				t_Wide = t_Wide >> 1;//ÐèÒªÔö¼Ó´¦Àí9X17×Ö·ûµÄ¹¦ÄÜ,Ä¿Ç°Ã»ÓÐ
+				t_Wide = t_Wide >> 1;//ï¿½ï¿½Òªï¿½ï¿½ï¿½Ó´ï¿½ï¿½ï¿½9X17ï¿½Ö·ï¿½ï¿½Ä¹ï¿½ï¿½ï¿½,Ä¿Ç°Ã»ï¿½ï¿½
 				if(data)
 				{
 					t_Wide++;//
@@ -1797,10 +1797,10 @@ void ReadIntFlashAndDeg(unsigned int Addr,unsigned short s_Wide,unsigned short s
 	}
 	
 	
-	p_codepage += Addr;//µÃµ½È¡Êý¾ÝµØÖ·
+	p_codepage += Addr;//ï¿½Ãµï¿½È¡ï¿½ï¿½ï¿½Ýµï¿½Ö·
 
 	m_RRCount = 24;
-	//´¦ÀíÃ¿ÐÐÊý¾ÝÒÔ8µã¸ß¶ÈÎª±ê×¼,²»¹»8µãµÄÐèÒª°´ÕÕÕÛ°ë´¦Àí
+	//ï¿½ï¿½ï¿½ï¿½Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ß¶ï¿½Îªï¿½ï¿½×¼,ï¿½ï¿½ï¿½ï¿½8ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ë´¦ï¿½ï¿½
 	m_RetTim = 0;
 	m_CrTim = t_High >> 3;
 	if(t_High & 0x7)
@@ -1814,9 +1814,9 @@ void ReadIntFlashAndDeg(unsigned int Addr,unsigned short s_Wide,unsigned short s
 		{
 			if(i == m_RetTim)
 			{
-				m_RetTim = 0xAA;//±íÊ¾µ±Ç°ÐÐÐèÒª´¦ÀíÕÛ°ë
+				m_RetTim = 0xAA;//ï¿½ï¿½Ê¾ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½ï¿½Û°ï¿½
 				data = t_Wide & 1;
-				t_Wide = t_Wide >> 1;//ÐèÒªÔö¼Ó´¦Àí9X17×Ö·ûµÄ¹¦ÄÜ,Ä¿Ç°Ã»ÓÐ
+				t_Wide = t_Wide >> 1;//ï¿½ï¿½Òªï¿½ï¿½ï¿½Ó´ï¿½ï¿½ï¿½9X17ï¿½Ö·ï¿½ï¿½Ä¹ï¿½ï¿½ï¿½,Ä¿Ç°Ã»ï¿½ï¿½
 				if(data)
 				{
 					t_Wide++;//
@@ -1892,7 +1892,7 @@ unsigned short cal_crc (unsigned int Addr,unsigned int len)
 //		crc += ReceiveBuffer[mWCount++];
 //		if(i & 0x1000)
 //		{
-//			PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+//			PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 //		}
 //	}
 
@@ -1931,22 +1931,22 @@ void ReadNBytes (unsigned int Addr,unsigned char *bufferDatChar,unsigned short l
 }
 
 
-//1F8000 32K Êý¾Ý´æ·ÅµØÖ·
+//1F8000 32K ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½Ö·
 
 /************************************************************************
-* Ãû³Æ: WREN_Check
-* ¹¦ÄÜ: ¼ì²é²ÁÐ´²Ù×÷Ç°WELÎ»ÊÇ·ñÎª1
-* ÊäÈë:
-* ·µ»Ø:
+* ï¿½ï¿½ï¿½ï¿½: WREN_Check
+* ï¿½ï¿½ï¿½ï¿½: ï¿½ï¿½ï¿½ï¿½Ð´ï¿½ï¿½ï¿½ï¿½Ç°WELÎ»ï¿½Ç·ï¿½Îª1
+* ï¿½ï¿½ï¿½ï¿½:
+* ï¿½ï¿½ï¿½ï¿½:
 ************************************************************************/
 void WREN_Check(void)
 {
  unsigned char byte;
- byte = RDSR(); /* ¶ÁÈ¡×´Ì¬register */
- if ((byte&0x02) != 0x02)  /* ¼ì²éWELÎ»ÖÃÎ» */
+ byte = RDSR(); /* ï¿½ï¿½È¡×´Ì¬register */
+ if ((byte&0x02) != 0x02)  /* ï¿½ï¿½ï¿½WELÎ»ï¿½ï¿½Î» */
  {
   WREN();
-   //Èç¹ûÎ´ÖÃ1½øÐÐÏàÓ¦´¦Àí,Èç¶ÔÆä½øÐÐÐ´Ê¹µÃ²Ù×÷
+   //ï¿½ï¿½ï¿½Î´ï¿½ï¿½1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½ï¿½ï¿½,ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð´Ê¹ï¿½Ã²ï¿½ï¿½ï¿½
  }
 }
 
@@ -1981,7 +1981,7 @@ void WRDI(void)
 	PRINTER_PDL.SPI._SendAndReceiveData(SendBuffer,1,0,0);
 }
 
-//²Á³ýÆðÊ¼µØÖ·0x1F8000  µÄ32KÊý¾Ý
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·0x1F8000  ï¿½ï¿½32Kï¿½ï¿½ï¿½ï¿½
 
 
 
@@ -2004,7 +2004,7 @@ void ERASE_4K(unsigned int Addr)
 	unsigned int i;
 	unsigned char SendBuffer[16];
 	while((RDSR() & 1) == 1);
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	WREN();
 
 	WREN_Check();
@@ -2035,10 +2035,10 @@ void WRSR(void)
 	sta = RDSR();
 	sta &= 0xE3;
 	sta |= 0x80;
-	//Ð´Ê¹ÄÜ×´Ì¬¼Ä´æÆ÷
+	//Ð´Ê¹ï¿½ï¿½×´Ì¬ï¿½Ä´ï¿½ï¿½ï¿½
 	SendBuffer[0] = 0x50;
 	PRINTER_PDL.SPI._SendAndReceiveData(SendBuffer,1,0,0);
-	//Ð´×´Ì¬¼Ä´æÆ÷	ËùÓÐÉÈÇø²»±£»¤
+	//Ð´×´Ì¬ï¿½Ä´ï¿½ï¿½ï¿½	ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	SendBuffer[0] = 0x01;
 	SendBuffer[1] = sta;
 	PRINTER_PDL.SPI._SendAndReceiveData(SendBuffer,2,0,0);
@@ -2076,7 +2076,7 @@ void AT91F_DataFlashPageWrite (unsigned int PageAddr,unsigned short *dataBuffer)
 	unsigned char SendBuffer[1024];
 	Getdata_ok = 0;
 	Getdatabuffer = dataBuffer;
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	for(k=0;k<2;k++)
 	{
 		SendAddr = PageAddr & 0xfffff000;
@@ -2097,7 +2097,7 @@ void AT91F_DataFlashPageWrite (unsigned int PageAddr,unsigned short *dataBuffer)
 	
 		mCount = 0;
 
-		SendAddr = PageAddr+ 0x02000000;//Ò³Ð´ÃüÁî
+		SendAddr = PageAddr+ 0x02000000;//Ò³Ð´ï¿½ï¿½ï¿½ï¿½
 		SendBuffer[mCount++] = SendAddr >> 24;
 		SendBuffer[mCount++] = SendAddr >> 16;
 		SendBuffer[mCount++] = SendAddr >> 8;
@@ -2106,8 +2106,8 @@ void AT91F_DataFlashPageWrite (unsigned int PageAddr,unsigned short *dataBuffer)
 		for(i=0;i<128;i++)
 		{
 			temp = *Getdatabuffer++	;
-			SendBuffer[mCount++] = (temp >> 8) & 0xFF;//·¢ËÍÊý¾Ý
-			SendBuffer[mCount++] = temp & 0xFF;//·¢ËÍÊý¾Ý
+			SendBuffer[mCount++] = (temp >> 8) & 0xFF;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+			SendBuffer[mCount++] = temp & 0xFF;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 		
 		
@@ -2131,14 +2131,14 @@ void AT91F_DataFlashPageWrite_NE (unsigned int PageAddr,unsigned short *dataBuff
 	unsigned char SendBuffer[1024];
 	Getdata_ok = 0;
 	Getdatabuffer = dataBuffer;
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
 	WREN();
 	WREN_Check();
 	for(i=0;i<0x100;i++);
 	mCount = 0;
 
-	SendAddr = PageAddr+ 0x02000000;//Ò³Ð´ÃüÁî
+	SendAddr = PageAddr+ 0x02000000;//Ò³Ð´ï¿½ï¿½ï¿½ï¿½
 	SendBuffer[mCount++] = SendAddr >> 24;
 	SendBuffer[mCount++] = SendAddr >> 16;
 	SendBuffer[mCount++] = SendAddr >> 8;
@@ -2148,8 +2148,8 @@ void AT91F_DataFlashPageWrite_NE (unsigned int PageAddr,unsigned short *dataBuff
 	for(i=0;i<128;i++)
 	{
 			temp = *Getdatabuffer++	;
-			SendBuffer[mCount++] = (temp >> 8) & 0xFF;//·¢ËÍÊý¾Ý
-			SendBuffer[mCount++] = temp & 0xFF;//·¢ËÍÊý¾Ý
+			SendBuffer[mCount++] = (temp >> 8) & 0xFF;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+			SendBuffer[mCount++] = temp & 0xFF;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 
 	PRINTER_PDL.SPI._SendAndReceiveData(SendBuffer,mCount,0,0);	
@@ -2161,8 +2161,8 @@ void AT91F_DataFlashPageWrite_NE (unsigned int PageAddr,unsigned short *dataBuff
 	Getdata_ok = 0xaa;
 }
 
-///flashÖÐÊý¾Ý°´ÕÕµÍÎ»ÔÚÇ° ¸ßÎ»ÔÚºó
-//Ã¿Ò³ÓÐ256¸ö×Ö½Ú
+///flashï¿½ï¿½ï¿½ï¿½ï¿½Ý°ï¿½ï¿½Õµï¿½Î»ï¿½ï¿½Ç° ï¿½ï¿½Î»ï¿½Úºï¿½
+//Ã¿Ò³ï¿½ï¿½256ï¿½ï¿½ï¿½Ö½ï¿½
 void AT91F_WritenOrderBytes (unsigned int dataAddr,unsigned char *dataBuffer,unsigned short len)
 {
 	unsigned int i,SendAddr,mCount;
@@ -2175,7 +2175,7 @@ void AT91F_WritenOrderBytes (unsigned int dataAddr,unsigned char *dataBuffer,uns
 	}
 	Getdata_ok = 0;
 	Getdatabuffer = dataBuffer;
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
 	SendAddr = dataAddr & 0xfffff000;
 	Order_Erase_Sector = Order_Erase_Sector & 0xfffff000;
@@ -2194,7 +2194,7 @@ void AT91F_WritenOrderBytes (unsigned int dataAddr,unsigned char *dataBuffer,uns
 	for(i=0;i<0x100;i++);
 
 	mCount = 0;
-	SendAddr = dataAddr+ 0x02000000;//Ò³Ð´ÃüÁî
+	SendAddr = dataAddr+ 0x02000000;//Ò³Ð´ï¿½ï¿½ï¿½ï¿½
 	SendBuffer[mCount++] = SendAddr >> 24;
 	SendBuffer[mCount++] = SendAddr >> 16;
 	SendBuffer[mCount++] = SendAddr >> 8;
@@ -2213,8 +2213,8 @@ void AT91F_WritenOrderBytes (unsigned int dataAddr,unsigned char *dataBuffer,uns
 	while((RDSR() & 1) == 1);
 
 }
-///flashÖÐÊý¾Ý°´ÕÕµÍÎ»ÔÚÇ° ¸ßÎ»ÔÚºó flash data is stored in the order of low bit first and high bit later
-//Ã¿Ò³ÓÐ256¸ö×Ö½Ú  Each page has 256 bytes
+///flashï¿½ï¿½ï¿½ï¿½ï¿½Ý°ï¿½ï¿½Õµï¿½Î»ï¿½ï¿½Ç° ï¿½ï¿½Î»ï¿½Úºï¿½ flash data is stored in the order of low bit first and high bit later
+//Ã¿Ò³ï¿½ï¿½256ï¿½ï¿½ï¿½Ö½ï¿½  Each page has 256 bytes
 void AT91F_WritenNBytes (unsigned int dataAddr,unsigned char *dataBuffer,unsigned short len)
 {
 	unsigned short i,mCount;
@@ -2226,12 +2226,12 @@ void AT91F_WritenNBytes (unsigned int dataAddr,unsigned char *dataBuffer,unsigne
 		return;
 	}
 	Getdata_ok = 0;
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
 	WREN();
 	for(i=0;i<0x100;i++);
 	mCount = 0;
-	SendAddr = dataAddr+ 0x02000000;//Ò³Ð´ÃüÁî
+	SendAddr = dataAddr+ 0x02000000;//Ò³Ð´ï¿½ï¿½ï¿½ï¿½
 	SendBuffer[mCount++] = SendAddr >> 24;
 	SendBuffer[mCount++] = SendAddr >> 16;
 	SendBuffer[mCount++] = SendAddr >> 8;

@@ -1,6 +1,6 @@
 /*
  * File Name    : ems_v1_test.c
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Version      : EMS V1.0
  * Date         : 30-12-2026
  * Description  : Host-only 1 ms tests using the guided firmware source.
@@ -11,7 +11,7 @@
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -288,7 +288,7 @@ static void TestTiming(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -657,7 +657,7 @@ static void TestReceipt(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -728,7 +728,7 @@ static void TestPrintDrain(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -820,7 +820,7 @@ static void TestRestart(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:

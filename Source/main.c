@@ -8,7 +8,7 @@
 #include "macros.h"
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  *
@@ -26,7 +26,7 @@ extern void OneLinePrintDataSend(void);
 extern void SysTickProFun(void);
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -69,7 +69,7 @@ int main (void)
 	
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -108,7 +108,7 @@ int main (void)
 	//BT功能模块初始化
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -154,7 +154,7 @@ int main (void)
 	//RFID模块功能初始化
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -172,7 +172,7 @@ int main (void)
 	//USB 功能模块
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *

@@ -1,6 +1,6 @@
 /*
  * File Name    : ems_test_code.c
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Version      : EMS V1.0
  * Date         : 30-12-2026
  * Description  : SR588 guided EMS test module.
@@ -10,7 +10,7 @@
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -40,7 +40,7 @@ extern uint8_t chip_id[6];
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -241,7 +241,7 @@ static void EMS_Set_BuzzerPattern(BuzzerPattern_t l_pattern)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -434,7 +434,7 @@ void EMS_Tick1ms(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -606,7 +606,7 @@ static uint8_t EMS_PrintTestResults(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  *

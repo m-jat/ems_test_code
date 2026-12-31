@@ -3,7 +3,7 @@
 #include "macros.h"
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -16,28 +16,28 @@
 #include "misc.h"
 #endif
 
-extern unsigned short	g_MotoAll;//µç»ú×ß²½Ë÷Òý
+extern unsigned short	g_MotoAll;//ï¿½ï¿½ï¿½ï¿½ß²ï¿½ï¿½ï¿½ï¿½ï¿½
 extern _PDL		PRINTER_PDL ;
 
-unsigned short g_ReceiveBusyFlag;//±£´æÊý¾Ý¸öÊýµÄÖ¸Õë
+unsigned short g_ReceiveBusyFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 extern unsigned short g_LedPFlag;
 
 unsigned short g_judgeData;
-extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
-extern PrintControl	s_PrinterMOTOPar;//´òÓ¡»ú²½½øµç»ú²ÎÊý
+extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½ï¿½ï¿½ï¿½ï¿½ï¿½×´Ì¬
+extern PrintControl	s_PrinterMOTOPar;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 unsigned short g_ReturnBusy;
 extern unsigned char  receive_bufer[BUFFERSIZE];
-extern GetOrderPoint	s_PrintOrderstr;//È¡ÃüÁî½á¹¹
+extern GetOrderPoint	s_PrintOrderstr;//È¡ï¿½ï¿½ï¿½ï¿½á¹¹
 
 unsigned short g_printChar;
 	
 #ifdef PRINTER_AND_USB
 void returnstatus(unsigned char flag);
 #endif
-extern PrintrConfig	s_PrintrConfig;//´òÓ¡»úÅäÖÃ²ÎÊý
-extern unsigned int FlowFlag;//²¨ÌØÂÊ
+extern PrintrConfig	s_PrintrConfig;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½
+extern unsigned int FlowFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 unsigned short g_printLabFlag;
-extern PrinterStruct	s_PrintParameters;//´òÓ¡»ú²ÎÊý
+extern PrinterStruct	s_PrintParameters;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 extern unsigned short g_PaperType;
 unsigned char (*PrinterCore)(void);
@@ -61,23 +61,23 @@ extern void PrinterLPS(void);
 extern unsigned short g_TimeOutFlag;
 extern void RunFeedLabPaper(void);
 
-unsigned int g_SaveDataToFlashAddr;//´æ´¢Êý¾ÝµÄµ±Ç°µØÖ·
-unsigned int g_GetDataFromFlashAddr;//´ÓflashÖÐÈ¡Êý¾ÝµÄµØÖ·
+unsigned int g_SaveDataToFlashAddr;//ï¿½æ´¢ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°ï¿½ï¿½Ö·
+unsigned int g_GetDataFromFlashAddr;//ï¿½ï¿½flashï¿½ï¿½È¡ï¿½ï¿½ï¿½ÝµÄµï¿½Ö·
 
-unsigned int g_SaveDataOffset;//´æ´¢Êý¾ÝµÄµ±Ç°Æ«ÒÆÁ¿
-unsigned int g_GetDataOffset;//µÃµ½´¢Êý¾ÝµÄµ±Ç°Æ«ÒÆÁ¿
+unsigned int g_SaveDataOffset;//ï¿½æ´¢ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°Æ«ï¿½ï¿½ï¿½ï¿½
+unsigned int g_GetDataOffset;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°Æ«ï¿½ï¿½ï¿½ï¿½
 
-unsigned short g_InterFaceBufferCount;//¶Ë¿Ú½ÓÊÕÊý¾Ý»º³åÇø½ÓÊÕµ½µÄÊý¾Ý¸öÊý
+unsigned short g_InterFaceBufferCount;//ï¿½Ë¿Ú½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 
 unsigned int 	Receive_count;
-unsigned int	g_Receive_count;//Êý¾Ý½ÓÊÕ
-unsigned int	g_Order_count;//È¡ÃüÁî¼ÆÊýÆ÷
+unsigned int	g_Receive_count;//ï¿½ï¿½ï¿½Ý½ï¿½ï¿½ï¿½
+unsigned int	g_Order_count;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-unsigned int *p_OcAndGDAdr;//µÃµ½Êý¾ÝµÄÖ¸Õë
+unsigned int *p_OcAndGDAdr;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö¸ï¿½ï¿½
 
-unsigned int *p_REAndSAcount;//±£´æÊý¾Ý¸öÊýµÄÖ¸Õë
+unsigned int *p_REAndSAcount;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 
-unsigned int *p_SaveDrREcount;//´æ´¢Êý¾Ýµ½»º³åÇøµÄÆ«ÒÆÁ¿
+unsigned int *p_SaveDrREcount;//ï¿½æ´¢ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½
 
 extern unsigned short	g_DumpReceiveFlage;
 
@@ -89,7 +89,7 @@ void SetTestData(void);
 extern void GetLabPaperSta(void);
 /*******************************************************************************
 * Function Name  :
-* Description    : ´®¿ÚÊý¾Ý½ÓÊÕ
+* Description    : ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý½ï¿½ï¿½ï¿½
 * Input          : None
 * Output         : None
 * Return         : None
@@ -107,7 +107,7 @@ void DumpProReceiveData(unsigned char Rdata)
 	{
 		data0 += 0x37;
 	}
-	(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+	(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 	receive_bufer[(*p_SaveDrREcount)++] = data0;
 	(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 
@@ -120,10 +120,10 @@ void DumpProReceiveData(unsigned char Rdata)
 	{
 		data0 += 0x37;
 	}
-	(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+	(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 	receive_bufer[(*p_SaveDrREcount)++] = data0;
 	(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
-	(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+	(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 	receive_bufer[(*p_SaveDrREcount)++] = 0x20;
 	(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 
@@ -168,19 +168,19 @@ unsigned char DecodeReceiveDat(unsigned char dat)
 unsigned int g_ProTe485;
 
 /*******************************************************************************
-* Function Name  : USART1_IRQHandler  MPÏµÁÐ´òÓ¡»úÊ¹ÓÃ´®¿Ú1
-* Description    : ´®¿ÚÊý¾Ý½ÓÊÕ
+* Function Name  : USART1_IRQHandler  MPÏµï¿½Ð´ï¿½Ó¡ï¿½ï¿½Ê¹ï¿½Ã´ï¿½ï¿½ï¿½1
+* Description    : ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý½ï¿½ï¿½ï¿½
 * Input          : None
 * Output         : None
 * Return         : None
 *******************************************************************************/
 #ifdef PRINTER_TYPE_RS232
-void RS232_USART_Handler(void)      //´®¿Ú1 ÖÐ¶Ï·þÎñ³ÌÐò
+void RS232_USART_Handler(void)      //ï¿½ï¿½ï¿½ï¿½1 ï¿½Ð¶Ï·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 {
 
    unsigned char data,data2;
 	
-   //¶ÁÈ¡´®¿Ú×´Ì¬
+   //ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½×´Ì¬
    while(PRINTER_PDL.RS232._IsRXFIFONotEmpty()) // read interrupt
    {
 		data = PRINTER_PDL.RS232._ReceivedChar();
@@ -195,11 +195,11 @@ void RS232_USART_Handler(void)      //´®¿Ú1 ÖÐ¶Ï·þÎñ³ÌÐò
 			data2 = 0;
 			if(g_LPSStatus < g_PE_Standard)
 			{
-				data2 |= 1; //µÈÓÚ1±íÊ¾È±Ö½
+				data2 |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½
 			}
 			if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR)
 			{
-				data2 |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ
+				data2 |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			}
 			#ifdef RD_W2C1PRINTER
 			if(GET_TAKE_PAPER)
@@ -281,7 +281,7 @@ void RS232_USART_Handler(void)      //´®¿Ú1 ÖÐ¶Ï·þÎñ³ÌÐò
 		//	receive_bufer[g_Receive_count++] = data;
 		//	g_Receive_count = g_Receive_count & MASK_DATA;
 
-			(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+			(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 			receive_bufer[(*p_SaveDrREcount)++] = data;
 			(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 		}
@@ -319,11 +319,11 @@ void RS232_USART_Handler(void)      //´®¿Ú1 ÖÐ¶Ï·þÎñ³ÌÐò
 #endif
 
 
-void TTL_USART_Handler( unsigned char data)       //´®¿Ú1 ÖÐ¶Ï·þÎñ³ÌÐò
+void TTL_USART_Handler( unsigned char data)       //ï¿½ï¿½ï¿½ï¿½1 ï¿½Ð¶Ï·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 {
 
 
-   //¶ÁÈ¡´®¿Ú×´Ì¬
+   //ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½×´Ì¬
 	g_ReturnEp = 0xA002;
   // if(PRINTER_PDL.TTL._RxInterruptStatus()) // read interrupt
    {
@@ -399,7 +399,7 @@ void TTL_USART_Handler( unsigned char data)       //´®¿Ú1 ÖÐ¶Ï·þÎñ³ÌÐò
 		//	receive_bufer[g_Receive_count++] = data;
 		//	g_Receive_count = g_Receive_count & MASK_DATA;
 
-			(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+			(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 			receive_bufer[(*p_SaveDrREcount)++] = data;
 			(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 		}
@@ -559,11 +559,11 @@ unsigned short BT_ReceiveNBytes (unsigned char *dataBuffer,unsigned short len)
 			data2 = 0; //Initialize status byte.
 			if(g_LPSStatus < g_PE_Standard) //Paper / error status
 			{
-				data2 |= 1; //µÈÓÚ1±íÊ¾È±Ö½ bit-0 = error / low paper
+				data2 |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½ bit-0 = error / low paper
 			}
 			if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR) //Printer running status
 			{
-				data2 |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ // bit1 = printer busy
+				data2 |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ // bit1 = printer busy
 			}
 			data = data2 | g_ReturnBusy;
 			PRINTER_PDL.BT._ReturnNBytes(&data,1); //Sends 1 byte response back over Bluetooth.This is the Bluetooth status reply
@@ -610,11 +610,11 @@ unsigned short BT_ReceiveDumpNBytes (unsigned char *dataBuffer,unsigned short le
 			data2 = 0;
 			if(g_LPSStatus < g_PE_Standard)
 			{
-				data2 |= 1; //µÈÓÚ1±íÊ¾È±Ö½
+				data2 |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½
 			}
 			if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR)
 			{
-				data2 |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ
+				data2 |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			}
 			data = data2 | g_ReturnBusy;
 			PRINTER_PDL.BT._ReturnNBytes(&data,1);
@@ -661,7 +661,7 @@ void SetprinterType(unsigned short mtypedd)
 		i = 0;
 		while(psetr[i])
 		{
-			(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+			(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 			receive_bufer[(*p_SaveDrREcount)++] = psetr[i++];
 			(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 		}	
@@ -697,11 +697,11 @@ void SetprinterType(unsigned short mtypedd)
 3.33v			2400    9,96
 
 
-3.95 ÒÔÉÏ °Ù·ÖÖ®66% -- 100% ÏÔÊ¾3¸ñ
-3.74 ÒÔÉÏ  °Ù·ÖÖ®33% -- 66%  ÏÔÊ¾ 2¸ñ
-3.62  ÒÔÉÏ °Ù·ÖÖ®0% ---- 33%  ÏÔÊ¾ 1¸ñ
-3.62  ÒÔÏÂ ÉÁË¸ÌáÊ¾
-3.44   ÒÔÏÂ ×Ô¶¯¹Ø»ú
+3.95 ï¿½ï¿½ï¿½ï¿½ ï¿½Ù·ï¿½Ö®66% -- 100% ï¿½ï¿½Ê¾3ï¿½ï¿½
+3.74 ï¿½ï¿½ï¿½ï¿½  ï¿½Ù·ï¿½Ö®33% -- 66%  ï¿½ï¿½Ê¾ 2ï¿½ï¿½
+3.62  ï¿½ï¿½ï¿½ï¿½ ï¿½Ù·ï¿½Ö®0% ---- 33%  ï¿½ï¿½Ê¾ 1ï¿½ï¿½
+3.62  ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½Ë¸ï¿½ï¿½Ê¾
+3.44   ï¿½ï¿½ï¿½ï¿½ ï¿½Ô¶ï¿½ï¿½Ø»ï¿½
 
 
  
@@ -724,17 +724,17 @@ extern unsigned short g_PowerVol;
 
 unsigned short CalStbTime(void)
 {
-	//Êä³ö¹Ì¶¨µçÑ¹Îª5.7V
+	//ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½ï¿½Ñ¹Îª5.7V
 	return 0x200;
 	return 0x300;
 }
 /****************************************************************************
-* º¯ÊýÃû£ºunsigned char PrinterCore()
-* ¹¦  ÄÜ£ºÈ¡Êý¾Ý.µÈ´ýÊý¾Ý,È±Ö½,°´¼ü×ßÖ½
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½unsigned char PrinterCore()
+* ï¿½ï¿½  ï¿½Ü£ï¿½È¡ï¿½ï¿½ï¿½ï¿½.ï¿½È´ï¿½ï¿½ï¿½ï¿½ï¿½,È±Ö½,ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö½
 *
-* Ëµ  Ã÷£º·µ»ØµÃµ½µÄ»º³åÇøµÄÊý¾Ý
-*			unsigned char GetdataPos   ´Ó»º³åÇøÈ¡Êý¾Ý»¹ÊÇ´Ó±ðµÄÌØ¶¨µÄµØ·½È¡Êý¾Ý
-*			pSpecialposition µÃµ½ÌØ±ðÊý¾ÝµÄ»º³åÇø
+* Ëµ  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ØµÃµï¿½ï¿½Ä»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+*			unsigned char GetdataPos   ï¿½Ó»ï¿½ï¿½ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ý»ï¿½ï¿½Ç´Ó±ï¿½ï¿½ï¿½Ø¶ï¿½ï¿½ÄµØ·ï¿½È¡ï¿½ï¿½ï¿½ï¿½
+*			pSpecialposition ï¿½Ãµï¿½ï¿½Ø±ï¿½ï¿½ï¿½ï¿½ÝµÄ»ï¿½ï¿½ï¿½ï¿½ï¿½
 
 PRO_PRINT_END_TYPE,PRO_PRINT_HEAD_TYPE
 ****************************************************************************/
@@ -747,7 +747,7 @@ extern unsigned short  g_KeyTimeOutFlag;
 extern unsigned short g_PaperOutAD,g_PaperGapAD;
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -764,7 +764,7 @@ extern unsigned int g_SetModel1ms;
 extern unsigned short g_SetModelFlag;
 unsigned int gTimer_Print;
 extern	unsigned short g_pinrtStb;
-extern unsigned char g_SelfRunFlag;//×Ô¼ìÔËÐÐ±êÖ¾
+extern unsigned char g_SelfRunFlag;//ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½Ð±ï¿½Ö¾
 /*
  * Function name    : PrinterCore_RAM
  * Return Value     : unsigned char | Printer byte, or 0 on guided cancellation
@@ -783,7 +783,7 @@ unsigned char PrinterCore_RAM(void)
 	U8	m_OrderData,m_KeyValue;
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -809,7 +809,7 @@ PrinterCore_loop:
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -844,7 +844,7 @@ PrinterCore_loop:
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -896,8 +896,8 @@ PrinterCore_loop:
 
 					if(gPowerOFFCount > 10000)//When power ON key detected in printer ON state, then after
 					{
-						//´óÓÚ10s¿ªÊ¼¼ì²âµçÑ¹
-						//¼ì²âµ±Ç°µçÑ¹
+						//ï¿½ï¿½ï¿½ï¿½10sï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½Ñ¹
+						//ï¿½ï¿½âµ±Ç°ï¿½ï¿½Ñ¹
 						g_CurrentVol = PRINTER_PDL.SYS._GetCurVoltageLevel();	
 					}
 		
@@ -915,7 +915,7 @@ PrinterCore_loop:
 				returnstatus(1);
 				#endif
 				PrinterLPS();   //Paper detection loop verification
-				PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+				PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 //				if(g_DumpReceiveFlage == 0xAAAA)
 //				{
 //					ProKeySetModel();
@@ -946,7 +946,7 @@ PrinterCore_loop:
 					}
 					if(PRINTER_PDL.SYS._GetKey_LF())
 					{
-						//±íÊ¾°´¼üÌ§ÆðÀ´ÁË
+						//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½Ì§ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 						if(g_KeyTimeOutFlag > 500)
 						{
 							if((m_KeyValue == 1) && (g_SetModelFlag != 0xA578))
@@ -957,8 +957,8 @@ PrinterCore_loop:
 								{
 								//	while(PRINTER_PDL.SYS._GetKey_LF() == 0)
 									{
-										PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
-										{//ÆÕÍ¨´òÓ¡×ßÖ½Ä£Ê½
+										PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+										{//ï¿½ï¿½Í¨ï¿½ï¿½Ó¡ï¿½ï¿½Ö½Ä£Ê½
 												PRINTER_PDL.SYS._Drive_Power_EN();
 												PRINTER_PDL.MOTO._MotoRun_RW(&g_MotoAll,320);
 												PRINTER_PDL.SYS._Drive_Power_DIS();
@@ -991,13 +991,13 @@ PrinterCore_loop:
 							}							
 							else if(m_KeyValue == 3)
 							{
-								//±ê¶¨
+								//ï¿½ê¶¨
 								m_KeyValue = 0;
 								GetLabPaperSta();
 							}								
 							else if(m_KeyValue == 5)
 							{
-								//ÇÐ»»±êÇ©Ä£Ê½
+								//ï¿½Ð»ï¿½ï¿½ï¿½Ç©Ä£Ê½
 								m_KeyValue = 0;
 								g_SetModelFlag = 0xA578;
 								SetprinterType(s_PrintrConfig.m_InterFace);
@@ -1019,7 +1019,7 @@ PrinterCore_loop:
 						}						
 						if(PRINTER_PDL.SYS._GetKey_LF())
 						{
-							//±íÊ¾°´¼üÌ§ÆðÀ´ÁË  indicates the key has been released
+							//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½Ì§ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  indicates the key has been released
 							if(g_KeyTimeOutFlag > 500) //Key Hold Time Check (Long Press Detection)
 							{	
 								if(m_KeyValue > 9) //Number of repeated key events.if Long press  AND  m_KeyValue > 9,then Enter Dump / Debug Receive Mode
@@ -1051,7 +1051,7 @@ PrinterCore_loop:
 						count = 0;
 						#ifdef EMS_VENDOR_TEST_CODE     //(Modification to measure Test point TP1 & TP2: Kajal (06 Dec 2025)
 						
-							PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+							PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 							PRINTER_PDL.SYS._POWER_EN();  //Set PA11 LOW to enable (Default state of this pin is Active HIGH)
 							PRINTER_PDL.SYS._Drive_Power_EN();  //Set PC12 HIGH (default set to LOW)
 						
@@ -1060,10 +1060,10 @@ PrinterCore_loop:
 						#ifdef Actual_Code
 						if(PRINTER_PDL.SYS._GetKey_LF() == 0)  //PC9(If k2 is low then power EN only, deive pw en 
 						{
-							PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+							PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 						
 
-							{//ÆÕÍ¨´òÓ¡×ßÖ½Ä£Ê½
+							{//ï¿½ï¿½Í¨ï¿½ï¿½Ó¡ï¿½ï¿½Ö½Ä£Ê½
 									PRINTER_PDL.SYS._POWER_EN();  //Set PA11 LOW to enable (Default state of this pin is Active HIGH)
 									PRINTER_PDL.SYS._Drive_Power_EN();  //Set PC12 HIGH (default set to LOW)
 									while(PRINTER_PDL.SYS._GetKey_LF() == 0) //when K2 is pressed then 50-step sequence keeps repeating & motor keeps running.
@@ -1087,7 +1087,7 @@ PrinterCore_loop:
 				}
 				if(s_PrinterMOTOPar.m_StopPrint == ENABLE_VAR) //If printing stops, clear all strobe signals and disable PA11 by setting the pin to a HIGH state.
 				{
-					PRINTER_PDL.SYS._STB_ALL_CLEAR();//Çå¼ÓÈÈÏß
+					PRINTER_PDL.SYS._STB_ALL_CLEAR();//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 					
 					#ifndef EMS_VENDOR_TEST_CODE//(Modification to measure Test point TP1 & TP2: Kajal (06 Dec 2025)
 				   	 PRINTER_PDL.SYS._POWER_DIS();  // Changes done for Vendor test code
@@ -1104,11 +1104,11 @@ PrinterCore_loop:
 						data = 0;
 						if(g_LPSStatus < g_PE_Standard)
 						{
-							data |= 1; //µÈÓÚ1±íÊ¾È±Ö½
+							data |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½
 						}
 						if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR)
 						{
-							data |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ
+							data |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 						}
 						
 						PRINTER_PDL.RS232._SendChar(0x1B);
@@ -1128,26 +1128,26 @@ PrinterCore_loop:
 	//		printf("Vol-1:%d\r\n",g_CurrentVol);	
 	//		printf("Vol-2:%d\r\n",g_CurrentVol);
 			g_pinrtStb =	CalStbTime();
-			s_PrintParameters.m_CurMotoRunTime = VolRUNTime[g_CurrentVol] - 100;//µÃµ½µ±Ç°µçÑ¹µç»úÔËÐÐÊ±¼ä
-			s_PrintParameters.m_PrHeadHottime = VolTHSTB[g_CurrentVol] - 100;//µÃµ½¼ÓÈÈÖµ
+			s_PrintParameters.m_CurMotoRunTime = VolRUNTime[g_CurrentVol] - 100;//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+			s_PrintParameters.m_PrHeadHottime = VolTHSTB[g_CurrentVol] - 100;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			if(s_PrintrConfig.m_SoftwarePart == 2)
 			{
-				s_PrintParameters.m_PrHeadHottime = VolTHSTB_2[g_CurrentVol];//µÃµ½¼ÓÈÈÖµ
+				s_PrintParameters.m_PrHeadHottime = VolTHSTB_2[g_CurrentVol];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			}				
-			s_PrintParameters.m_CurMotoPWM = VolRUNPWM[g_CurrentVol] - 100;//µÃµ½µ±Ç°µçÑ¹µç»úPWMÖµ
-			s_PrintParameters.m_CurFreeTime = VolFreeTime[g_CurrentVol];//µÃµ½µ±Ç°µçÑ¹¿Õ×ßÖ½²½½øÊ±¼ä
+			s_PrintParameters.m_CurMotoPWM = VolRUNPWM[g_CurrentVol] - 100;//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½PWMÖµ
+			s_PrintParameters.m_CurFreeTime = VolFreeTime[g_CurrentVol];//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 			//*****************************
-			gPowerOFFCount = 0; //½ÓÊÕµ½Êý¾Ý¹Ø»úÊ±¼äÇåÁã
+			gPowerOFFCount = 0; //ï¿½ï¿½ï¿½Õµï¿½ï¿½ï¿½ï¿½Ý¹Ø»ï¿½Ê±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			
 
 			
 			if(PRINTER_PDL.SYS._GetCurTemperatureLevel() < 4)
 			{
-				//ÎÂ¶È¹ý¸ß ÑÓ³Ù2s
+				//ï¿½Â¶È¹ï¿½ï¿½ï¿½ ï¿½Ó³ï¿½2s
 				
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1180,7 +1180,7 @@ PrinterCore_loop:
 	
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1218,7 +1218,7 @@ PrinterCore_loop:
 		{
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1237,9 +1237,9 @@ PrinterCore_loop:
 				}
 			}
 #else
-			__SETPRIMASK();   // Ê¹ÄÜ´®¿Ú1ÖÐ¶Ï
+			__SETPRIMASK();   // Ê¹ï¿½Ü´ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 			Receive_count--;
-			__RESETPRIMASK();//½ûÖ¹´®¿Ú1ÖÐ¶Ï
+			__RESETPRIMASK();//ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 #endif
 
 			m_OrderData = receive_bufer[g_Order_count++];
@@ -1253,7 +1253,7 @@ PrinterCore_loop:
 				
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1283,7 +1283,7 @@ PrinterCore_loop:
 	{
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1307,7 +1307,7 @@ PrinterCore_loop:
 extern unsigned short gTimer_1ms;
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1398,16 +1398,16 @@ unsigned char GetUpdata(unsigned char * p_dat)
 
 
 /****************************************************************************
-* º¯ÊýÃû£ºunsigned char PrinterCore()
-* ¹¦  ÄÜ£ºÈ¡Êý¾Ý.µÈ´ýÊý¾Ý,È±Ö½,°´¼ü×ßÖ½
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½unsigned char PrinterCore()
+* ï¿½ï¿½  ï¿½Ü£ï¿½È¡ï¿½ï¿½ï¿½ï¿½.ï¿½È´ï¿½ï¿½ï¿½ï¿½ï¿½,È±Ö½,ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö½
 *
-* Ëµ  Ã÷£º·µ»ØµÃµ½µÄ»º³åÇøµÄÊý¾Ý
-*			unsigned char GetdataPos   ´Ó»º³åÇøÈ¡Êý¾Ý»¹ÊÇ´Ó±ðµÄÌØ¶¨µÄµØ·½È¡Êý¾Ý
-*			pSpecialposition µÃµ½ÌØ±ðÊý¾ÝµÄ»º³åÇø
+* Ëµ  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ØµÃµï¿½ï¿½Ä»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+*			unsigned char GetdataPos   ï¿½Ó»ï¿½ï¿½ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ý»ï¿½ï¿½Ç´Ó±ï¿½ï¿½ï¿½Ø¶ï¿½ï¿½ÄµØ·ï¿½È¡ï¿½ï¿½ï¿½ï¿½
+*			pSpecialposition ï¿½Ãµï¿½ï¿½Ø±ï¿½ï¿½ï¿½ï¿½ÝµÄ»ï¿½ï¿½ï¿½ï¿½ï¿½
 ****************************************************************************/
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1456,17 +1456,17 @@ PrinterCore_loop:
 				#ifdef RD_OEMPRINTER
 				if(s_PrinterMOTOPar.m_StopPrint == ENABLE_VAR)
 				{
-					SET_L_POWER;//¹Ø±ÕÇý¶¯µçÔ´
+					SET_L_POWER;//ï¿½Ø±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô´
 				}
 				#endif
 				#ifdef RD_INDEP_CONTROL
 				if(s_PrinterMOTOPar.m_StopPrint == ENABLE_VAR)
 				{
-					SET_L_POWER;//¹Ø±ÕÇý¶¯µçÔ´
+					SET_L_POWER;//ï¿½Ø±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô´
 				}
 				#endif
 				PrinterLPS();
-				PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+				PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 				#ifdef PRINTER_AND_USB
 				returnstatus(1);
 				#endif
@@ -1480,7 +1480,7 @@ PrinterCore_loop:
 				{
 					while(PRINTER_PDL.SYS._GetKey_LF() == 0)
 					{
-						PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+						PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 #ifdef DEBUG   //4th Log
 						if(s_PrintrConfig.m_PrintLabFlage == LABEL_PR_DIS)
 						{
@@ -1490,7 +1490,7 @@ PrinterCore_loop:
 						}
 #else						
 						if(s_PrintrConfig.m_PrintLabFlage == LABEL_PR_EN)
-						{//±êÇ©´òÓ¡Ä£Ê½
+						{//ï¿½ï¿½Ç©ï¿½ï¿½Ó¡Ä£Ê½
 								#ifdef PRINTER_LABEL
 							if(g_PaperType == 0)
 							{
@@ -1505,7 +1505,7 @@ PrinterCore_loop:
 							}
 						}
 						else
-						{//ÆÕÍ¨´òÓ¡×ßÖ½Ä£Ê½
+						{//ï¿½ï¿½Í¨ï¿½ï¿½Ó¡ï¿½ï¿½Ö½Ä£Ê½
 							PRINTER_PDL.SYS._Drive_Power_EN();
 							PRINTER_PDL.MOTO._MotoRun_RW(&g_MotoAll,100);
 							PRINTER_PDL.SYS._Drive_Power_DIS();
@@ -1515,7 +1515,7 @@ PrinterCore_loop:
 				}
 				if(s_PrinterMOTOPar.m_StopPrint == ENABLE_VAR)
 				{
-					PRINTER_PDL.SYS._STB_ALL_CLEAR();//Çå¼ÓÈÈÏß
+					PRINTER_PDL.SYS._STB_ALL_CLEAR();//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 					#ifdef TYPE_485	
 					
 					if(g_ReturnStatusFlag == 0xA112)
@@ -1527,11 +1527,11 @@ PrinterCore_loop:
 						data = 0;
 						if(g_LPSStatus < g_PE_Standard)
 						{
-							data |= 1; //µÈÓÚ1±íÊ¾È±Ö½
+							data |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½
 						}
 						if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR)
 						{
-							data |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ
+							data |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 						}
 						
 						PRINTER_PDL.RS232._SendChar(0x1B);
@@ -1549,14 +1549,14 @@ PrinterCore_loop:
 			}
 			i = PRINTER_PDL.SYS._GetCurVoltageLevel();
 									
-			s_PrintParameters.m_CurMotoRunTime = VolRUNTime[i] - 100;//µÃµ½µ±Ç°µçÑ¹µç»úÔËÐÐÊ±¼ä
-			s_PrintParameters.m_PrHeadHottime = VolTHSTB[i] - 200;//µÃµ½¼ÓÈÈÖµ
+			s_PrintParameters.m_CurMotoRunTime = VolRUNTime[i] - 100;//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+			s_PrintParameters.m_PrHeadHottime = VolTHSTB[i] - 200;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			if(s_PrintrConfig.m_SoftwarePart == 2)
 			{
-				s_PrintParameters.m_PrHeadHottime = VolTHSTB_2[i];//µÃµ½¼ÓÈÈÖµ
+				s_PrintParameters.m_PrHeadHottime = VolTHSTB_2[i];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			}
-			s_PrintParameters.m_CurMotoPWM = VolRUNPWM[i] - 100;//µÃµ½µ±Ç°µçÑ¹µç»úPWMÖµ
-			s_PrintParameters.m_CurFreeTime = VolFreeTime[i];//µÃµ½µ±Ç°µçÑ¹¿Õ×ßÖ½²½½øÊ±¼ä
+			s_PrintParameters.m_CurMotoPWM = VolRUNPWM[i] - 100;//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½PWMÖµ
+			s_PrintParameters.m_CurFreeTime = VolFreeTime[i];//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 			//*****************************
 			for(m_OrderData=0;m_OrderData<10;m_OrderData++)
 			{
@@ -1567,9 +1567,9 @@ PrinterCore_loop:
 		SaveDataToFlash();
 		if(Receive_count != 0)
 		{
-			__SETPRIMASK();   // Ê¹ÄÜ´®¿Ú1ÖÐ¶Ï
+			__SETPRIMASK();   // Ê¹ï¿½Ü´ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 			Receive_count--;
-			__RESETPRIMASK();//½ûÖ¹´®¿Ú1ÖÐ¶Ï
+			__RESETPRIMASK();//ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 			//m_OrderData = receive_bufer[g_Order_count++];
 			//g_Order_count &= MASK_DATA;
 			m_OrderData = ReadByte((*p_OcAndGDAdr));
@@ -1599,10 +1599,10 @@ PrinterCore_loop:
 #endif
 /*********************************************************************************************************
 ** Function name:    unsigned short SaveDataToFlash(void)
-** Descriptions:     ¸ù¾Ý¶Ë¿Ú½ÓÊÕµ½µÄÊý¾Ý¶àÉÙ´æ´¢Êý¾Ýµ½flash,Ã¿´Î×î¶àÐ´Ò»Ò³µÄÊý¾Ýµ½flashÖÐ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:     ï¿½ï¿½ï¿½Ý¶Ë¿Ú½ï¿½ï¿½Õµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¶ï¿½ï¿½Ù´æ´¢ï¿½ï¿½ï¿½Ýµï¿½flash,Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½Ð´Ò»Ò³ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½flashï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned short SaveDataToFlash(void)
 {
@@ -1610,24 +1610,24 @@ unsigned short SaveDataToFlash(void)
 	unsigned short temp,com;
 	if(s_PrintParameters.m_ReceiveBuffrWor != RECEIVE_FLASH)
 	{
-		return 0;//ÎÞÊý¾Ý·µ»Ø
+		return 0;//ï¿½ï¿½ï¿½ï¿½ï¿½Ý·ï¿½ï¿½ï¿½
 	}
 
 	if((*p_REAndSAcount) == 0)
 	{
 		
 		PRINTER_PDL.SERVICE._PrinterIdle();
-		return 0;//ÎÞÊý¾Ý·µ»Ø
+		return 0;//ï¿½ï¿½ï¿½ï¿½ï¿½Ý·ï¿½ï¿½ï¿½
 	}
 	temp = (*p_REAndSAcount);
 
 	if(temp > 255)
 	{
-		//Ð´Ò»Ò³Êý¾Ýµ½flashÖÐ
+		//Ð´Ò»Ò³ï¿½ï¿½ï¿½Ýµï¿½flashï¿½ï¿½
 		temp = 256;
 	}
 
-	com = 256 - (g_SaveDataToFlashAddr & 0xFF);//Ê£Óà¿ÉÐ´ÈëµÄ×Ö½ÚÊý
+	com = 256 - (g_SaveDataToFlashAddr & 0xFF);//Ê£ï¿½ï¿½ï¿½Ð´ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½
 #ifdef SAVE_DATA_FLASH_DEBUG	
 	// MyPrintf("com=%X ",com);
 #endif
@@ -1663,7 +1663,7 @@ unsigned short SaveDataToFlash(void)
 	Receive_count += temp;
 	__SETPRIMASK();
 	(*p_REAndSAcount) -= temp;
-	__RESETPRIMASK();//½ûÖ¹´®¿Ú1ÖÐ¶Ï
+	__RESETPRIMASK();//ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("Ret_temp=%X\r\n",temp);
 #endif
@@ -1719,15 +1719,15 @@ void SetTestData(void)
 	
 	strcpy(buffer,"\r\n***************Star*************\r\n");
 	memset(Temp,0,128);
-	sprintf(Temp,"µ±Ç°µçÑ¹:%d mV\r\n",g_PowerVol);
+	sprintf(Temp,"ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹:%d mV\r\n",g_PowerVol);
 	strcat(buffer,Temp);
 	
 	memset(Temp,0,128);
-	sprintf(Temp,"ÎÂ¶ÈË÷Òý:%d \r\n",g_TMIndex);
+	sprintf(Temp,"ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½:%d \r\n",g_TMIndex);
 	strcat(buffer,Temp);
 	
 	memset(Temp,0,128);
-	sprintf(Temp,"µ±Ç°ÎÂ¶È: < %s ¶È\r\n",TempStr[g_TMIndex]);
+	sprintf(Temp,"ï¿½ï¿½Ç°ï¿½Â¶ï¿½: < %s ï¿½ï¿½\r\n",TempStr[g_TMIndex]);
 	strcat(buffer,Temp);
 	
 	strcat(buffer,"**************END***************\r\n\r\n\r\n\r\n");

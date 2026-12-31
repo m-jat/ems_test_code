@@ -18,7 +18,7 @@ extern unsigned short g_BarCodeDegree;
 extern unsigned short g_BarCharHigh;
 extern unsigned short g_ReturnEp;
 extern	unsigned short g_printChar;
-extern unsigned short	g_MotoAll;//µç»ú×ß²½Ë÷Òý
+extern unsigned short	g_MotoAll;//ï¿½ï¿½ï¿½ï¿½ß²ï¿½ï¿½ï¿½ï¿½ï¿½
 extern _PDL		PRINTER_PDL;
 
 const U16 COM_P[]={0x67,0x67,0x67,0x1E,0x62,0x54,0x1D,0x53,0x5E,0x1E,0x53,0x5F,0x5D,0x00};
@@ -26,135 +26,135 @@ extern unsigned char  receive_bufer[BUFFERSIZE];
 
 const U16 COM_P1[]={0x90,0xC6,0xA8,0x88,0xAB,0xD9,0xB3,0xB0,0x1A,0xED,0x91,0x91,0x9E,0x89,0xA8,0xB9,0x94,0xCF,0x94,0x94,0xB0,0xA2,0x9F,0xA6,0x9C,0x9C,0xB3,0xB0,0xAF,0xBE,0x99,0x8B,0xAB,0x9E,0x00};
 extern unsigned int Receive_count;
-extern unsigned int	g_Receive_count;//Êý¾Ý½ÓÊÕ
-extern unsigned short	m_GetData;//È«¾Öorder¼Ä´æÆ÷
-extern unsigned char	HTValue[20];//±£´æË®Æ½Ôì±íÖµ
-extern unsigned char	HTCount;//Ë®Æ½Ôì±í¼ÆÊýÆ÷
-extern unsigned short	g_CalcPrintPos;//´òÓ¡Êý¾Ýµ±Ç°µÄÎ»ÖÃ
-extern unsigned short*	p_IndexListData;//Á´±íµ¥ÔªË÷ÒýµØÖ·
-extern unsigned short*	p_ListDataDot;//Á´±íÖÐ×Ö·ûÍ¼ÐÎµÄ´æ·ÅÎ»ÖÃ
-extern unsigned short*	p_MapCurListDataDot;//Í¼ÐÎÇúÏßÖ¸ÕëÎ»ÖÃ
+extern unsigned int	g_Receive_count;//ï¿½ï¿½ï¿½Ý½ï¿½ï¿½ï¿½
+extern unsigned short	m_GetData;//È«ï¿½ï¿½orderï¿½Ä´ï¿½ï¿½ï¿½
+extern unsigned char	HTValue[20];//ï¿½ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½ï¿½Öµ
+extern unsigned char	HTCount;//Ë®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	g_CalcPrintPos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½Ç°ï¿½ï¿½Î»ï¿½ï¿½
+extern unsigned short*	p_IndexListData;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ôªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·
+extern unsigned short*	p_ListDataDot;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½Í¼ï¿½ÎµÄ´ï¿½ï¿½Î»ï¿½ï¿½
+extern unsigned short*	p_MapCurListDataDot;//Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½Î»ï¿½ï¿½
 unsigned short g_CurveCountFlag;
 extern unsigned short g_CutterErr;
 extern unsigned short g_DetPaperGapSpace;
 extern	unsigned short g_DetPaperNoprint;
 extern unsigned short g_NotStbFlag;
-extern p_PrintListPar	p_ListPrease;//Á´±í½á¹¹Ö¸Õë
-extern PrinterStruct	s_PrintParameters;//´òÓ¡»ú²ÎÊý
-extern unsigned short	g_SavePrintPos;//±£´æ×óÏÞ
-extern unsigned short	g_0D0AFlag;//0D0A´òÓ¡±êÖ¾
+extern p_PrintListPar	p_ListPrease;//ï¿½ï¿½ï¿½ï¿½ï¿½á¹¹Ö¸ï¿½ï¿½
+extern PrinterStruct	s_PrintParameters;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	g_SavePrintPos;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	g_0D0AFlag;//0D0Aï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
 extern const U32 CHAR_6X8_1[];
 extern const U32 CHAR_6X8_2[];
-extern PrintControl	s_PrinterMOTOPar;//´òÓ¡»ú²½½øµç»ú²ÎÊý
-unsigned char 			g_HTCharSpace;//Ë®Æ½Ôì±í¼ÆËãÖµ
-unsigned char 			g_0D0AHigh;//»Ø³µ×ßÖ½¸ß¶È
-unsigned char			m_UnicodeToGBK[2];//´æ´¢unicode×Ö·û
+extern PrintControl	s_PrinterMOTOPar;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+unsigned char 			g_HTCharSpace;//Ë®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
+unsigned char 			g_0D0AHigh;//ï¿½Ø³ï¿½ï¿½ï¿½Ö½ï¿½ß¶ï¿½
+unsigned char			m_UnicodeToGBK[2];//ï¿½æ´¢unicodeï¿½Ö·ï¿½
 extern unsigned short	Buffer_Dataflash[36];
-extern unsigned short	Buffer_CodeBar[BUFFER_SHORT_LENGTH];//ÌõÂë»º³åÇø
+extern unsigned short	Buffer_CodeBar[BUFFER_SHORT_LENGTH];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½
 extern const unsigned char chInvTable16[];
 extern unsigned int Receive_count;
-extern unsigned int	m_OrderSave;//±£ÁôÈ¡ÊýÖ¸Õë
-extern unsigned int	g_Order_count;//È¡ÃüÁî¼ÆÊýÆ÷
-extern unsigned short	g_SavePrintPos;//±£´æ×óÏÞ
-extern unsigned short*	p_ListSave;//Á´±í±£´æÖ¸Õë
-extern unsigned short	m_SaverightPos;//ÓÒ¿í¶È
-extern CodeBarCon		s_CodeBarCon;//ÌõÂë¿ØÖÆ²ÎÊý
-unsigned short	m_Charhigh;//×Ö·û¸ß
-extern unsigned short	m_Wide;//×Ö·û¿í
-extern unsigned short	m_len;//µãÕóÊý¾Ý³¤¶È
+extern unsigned int	m_OrderSave;//ï¿½ï¿½ï¿½ï¿½È¡ï¿½ï¿½Ö¸ï¿½ï¿½
+extern unsigned int	g_Order_count;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	g_SavePrintPos;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short*	p_ListSave;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
+extern unsigned short	m_SaverightPos;//ï¿½Ò¿ï¿½ï¿½ï¿½
+extern CodeBarCon		s_CodeBarCon;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ²ï¿½ï¿½ï¿½
+unsigned short	m_Charhigh;//ï¿½Ö·ï¿½ï¿½ï¿½
+extern unsigned short	m_Wide;//ï¿½Ö·ï¿½ï¿½ï¿½
+extern unsigned short	m_len;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý³ï¿½ï¿½ï¿½
 
-extern unsigned short	m_high;//×Ö·û¸ß
-extern unsigned short	m_charType;//×Ö·ûÀàÐÍ
+extern unsigned short	m_high;//ï¿½Ö·ï¿½ï¿½ï¿½
+extern unsigned short	m_charType;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½
 extern const U32 DiV_config[9];
-extern unsigned short	g_mapCount;//Í¼ÐÎÊý¾Ý¼ÆÊýÆ÷
-extern unsigned short	m_UPDown;//ÉÏÏÂ¶ÔÆë
-unsigned short	m_CharDegree;//×Ö·ûÐý×ª½Ç¶È
+extern unsigned short	g_mapCount;//Í¼ï¿½ï¿½ï¿½ï¿½ï¿½Ý¼ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	m_UPDown;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½
+unsigned short	m_CharDegree;//ï¿½Ö·ï¿½ï¿½ï¿½×ªï¿½Ç¶ï¿½
 unsigned short g_finishFlag;
-extern unsigned short	g_DriverAFlag;//Çý¶¯´òÓ¡±êÖ¾
+extern unsigned short	g_DriverAFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
 unsigned int	g_MAP_DRIVE;
-unsigned short	m_CharCodeLow;//×Ö·ûÄÚÂëµÍ8Î»
+unsigned short	m_CharCodeLow;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½8Î»
 int mapHigh;
-extern unsigned int	g_THDeep;//Ôö¼Ó¼ÓÈÈÖµ
-extern unsigned short	g_alignType;//×óÓÒÖÐ ¶ÔÆë·½Ê½
+extern unsigned int	g_THDeep;//ï¿½ï¿½ï¿½Ó¼ï¿½ï¿½ï¿½Öµ
+extern unsigned short	g_alignType;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ë·½Ê½
 extern  void  PrinterParameterInt(void);
-extern unsigned int *p_OcAndGDAdr;//µÃµ½Êý¾ÝµÄÖ¸Õë
-extern unsigned int FlowFlag;//²¨ÌØÂÊ
-extern unsigned short	g_BufferSwitch;//Á´±í»º³åÇøÇÐ»»±êÖ¾
-extern  PrintListPar		s_ListParmeter_A;//»º³åÇøA
-extern  PrintListPar		s_ListParmeter_B;//»º³åÇøB
-extern unsigned short * g_byModuleData;//È«¾ÖÊý¾ÝÖ¸Õë
+extern unsigned int *p_OcAndGDAdr;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö¸ï¿½ï¿½
+extern unsigned int FlowFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	g_BufferSwitch;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
+extern  PrintListPar		s_ListParmeter_A;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½A
+extern  PrintListPar		s_ListParmeter_B;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½B
+extern unsigned short * g_byModuleData;//È«ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 
-unsigned short*	p_QRListDataDot;//Á´±íÖÐ×Ö·ûÍ¼ÐÎµÄ´æ·ÅÎ»ÖÃ
+unsigned short*	p_QRListDataDot;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½Í¼ï¿½ÎµÄ´ï¿½ï¿½Î»ï¿½ï¿½
 extern  unsigned short g_printLabFlag;
 unsigned short g_PaperType;
 extern unsigned int g_sysTime;
 //*****************************************************************************
-#define NV_MAP_TEMP_BUFF	0x1E7000//ÓÃÀ´ÁÙÊ±´æ´¢Êý¾Ý×Ü¹²100K
-#define TEMP_MAP_BUFF_ADDR	0x1A6000//ÓÃÀ´´æ´¢ÏÂÔØÊý¾Ý16K
+#define NV_MAP_TEMP_BUFF	0x1E7000//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½Ü¹ï¿½100K
+#define TEMP_MAP_BUFF_ADDR	0x1A6000//ï¿½ï¿½ï¿½ï¿½ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½16K
 
 // #define ADDRPRO_OR	0x1B0000
 
-#define NV_MAP_BUFF_ADDR		0x1CE000//ÓÃÀ´´æ´¢ÏÂÔØÊý¾Ý150K
-#define INT_CHAR_ADDR			0x1C0000//´æ´¢¹ú¼Ê×Ö·û¼¯
-#define NV_MAP_LIST_ADDR		0x1AA000//NVÎ»Í¼µØÖ·Ë÷Òý±í
-#define DL_CHAR_ADDR			0x1AB000//´æ´¢×Ô¶¨Òå×Ö·û
-#define DL_CHIN_ADDR			0x1AC000//´æ´¢×Ô¶¨Òåºº×Ö
+#define NV_MAP_BUFF_ADDR		0x1CE000//ï¿½ï¿½ï¿½ï¿½ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½150K
+#define INT_CHAR_ADDR			0x1C0000//ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½
+#define NV_MAP_LIST_ADDR		0x1AA000//NVÎ»Í¼ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+#define DL_CHAR_ADDR			0x1AB000//ï¿½æ´¢ï¿½Ô¶ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+#define DL_CHIN_ADDR			0x1AC000//ï¿½æ´¢ï¿½Ô¶ï¿½ï¿½åººï¿½ï¿½
 
-#define LIST_DATA_ADDR			0x1E7000//±í¸ñÊý¾ÝÑ­»·¶ÓÁÐ
-//#define DL_CHIN_ADDR			0x1AE000//±£Áô
+#define LIST_DATA_ADDR			0x1E7000//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ñ­ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+//#define DL_CHIN_ADDR			0x1AE000//ï¿½ï¿½ï¿½ï¿½
 
 //*****************************************************************************
-unsigned int 	g_NVMapPrintAddr;//NVÍ¼ÐÎ´òÓ¡ÆðÊ¼µØÖ·
+unsigned int 	g_NVMapPrintAddr;//NVÍ¼ï¿½Î´ï¿½Ó¡ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
 
-unsigned int	NVMAP_SAVE_Addr[30];//NVMAPµØÖ·
-unsigned int	NVMAP_TEMP_Addr[30];//NVMAPµØÖ·
+unsigned int	NVMAP_SAVE_Addr[30];//NVMAPï¿½ï¿½Ö·
+unsigned int	NVMAP_TEMP_Addr[30];//NVMAPï¿½ï¿½Ö·
 
 unsigned int	g_MAP_ADDR_G;
-unsigned short	NVMAP_WL_List[30];//NVMAPµØÖ·
-unsigned int	m_GetDataAddrss;//µãÕóÊý¾Ý´æ·ÅµØÖ·
-//unsigned char	CharLib[100];//NVMAPµØÖ·
-extern unsigned int   Erase_Sector;//ÉÈÇø±êÊ¶
-unsigned short*	Buffer_writer_I;//[10];//ÌõÂë»º³åÇø ¿ÉÒÔ¹«ÓÃ
+unsigned short	NVMAP_WL_List[30];//NVMAPï¿½ï¿½Ö·
+unsigned int	m_GetDataAddrss;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½Ö·
+//unsigned char	CharLib[100];//NVMAPï¿½ï¿½Ö·
+extern unsigned int   Erase_Sector;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¶
+unsigned short*	Buffer_writer_I;//[10];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ô¹ï¿½ï¿½ï¿½
 
-extern unsigned short	m_CharWide;//×Ö·û¿í
+extern unsigned short	m_CharWide;//ï¿½Ö·ï¿½ï¿½ï¿½
 extern unsigned char 	CodeBarStr[40];
-extern  GetOrderPoint	s_PrintOrderstr;//È¡ÃüÁî½á¹¹
+extern  GetOrderPoint	s_PrintOrderstr;//È¡ï¿½ï¿½ï¿½ï¿½á¹¹
 extern  unsigned short	m_GetData;
 
-extern PrintrConfig	s_PrintrConfig;//´òÓ¡»úÅäÖÃ²ÎÊý
+extern PrintrConfig	s_PrintrConfig;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½
 
-unsigned short	g_ThType;//¼ÓÈÈÀàÐÍ
+unsigned short	g_ThType;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 unsigned short g_cruve_arry[20];
 unsigned short g_cruvefalg;
-unsigned short	g_PrinterDip;//´òÓ¡DIP
+unsigned short	g_PrinterDip;//ï¿½ï¿½Ó¡DIP
 extern unsigned short g_ParTypeValue;
 
-extern unsigned short* p_PrCon;//´òÓ¡»úÅäÖÃÖ¸Õë
+extern unsigned short* p_PrCon;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 extern void SavePrinterConfig(void);
 extern void PrinterConfigInt(void);
-extern unsigned char(*PrinterCore)(void);//Íâ²¿¶¨ÒåµÄº¯ÊýÖ¸Õë
+extern unsigned char(*PrinterCore)(void);//ï¿½â²¿ï¿½ï¿½ï¿½ï¿½Äºï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 
-unsigned short	g_PrintListOrNorm;//ÊÇ·ñÊÇ´òÓ¡±í¸ñ»òÕßÕý³£Êý¾Ý
+unsigned short	g_PrintListOrNorm;//ï¿½Ç·ï¿½ï¿½Ç´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 extern unsigned short	g_DumpReceiveFlage;
 
 
 
 
-extern unsigned short	g_SpeedChoice;//ÉèÖÃ´òÓ¡»úÔËÐÐËÙ¶È
+extern unsigned short	g_SpeedChoice;//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ù¶ï¿½
 
 
 
 extern unsigned short AD_Value[3];
 
-extern unsigned int *p_OcAndGDAdr;//µÃµ½Êý¾ÝµÄÖ¸Õë
+extern unsigned int *p_OcAndGDAdr;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö¸ï¿½ï¿½
 
-extern  unsigned int *p_REAndSAcount;//±£´æÊý¾ÝµÄÖ¸Õë
-extern unsigned int *p_SaveDrREcount;//´æ´¢Êý¾Ýµ½»º³åÇøµÄÆ«ÒÆÁ¿
-unsigned short g_PaperRunToOut;//³öÖ½²½Êý
-unsigned short g_CRCValue;//crcÐ£ÑéºÍ
-unsigned short g_CodePage;//¹ú¼Ê×Ö·û´úÂëÒ³
-unsigned short g_InternationChar;//¹ú¼Ê×Ö·û¼¯
-unsigned short	g_unicodeType;//unicode¼ÆÊýÆ÷
+extern  unsigned int *p_REAndSAcount;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö¸ï¿½ï¿½
+extern unsigned int *p_SaveDrREcount;//ï¿½æ´¢ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½
+unsigned short g_PaperRunToOut;//ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½
+unsigned short g_CRCValue;//crcÐ£ï¿½ï¿½ï¿½
+unsigned short g_CodePage;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½Ò³
+unsigned short g_InternationChar;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½
+unsigned short	g_unicodeType;//unicodeï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#ifdef PRINTER_LABEL
 extern void RunFeedLabPaper_order(void);
 #endif
@@ -200,12 +200,12 @@ void ChangeBuffer(void)
 	}
 }
 /*******************************************************************************
-  * @º¯ÊýÃû³Æ	UpdateCRC16
-  * @º¯ÊýËµÃ÷   ¸üÐÂÊäÈëÊý¾ÝµÄ£Ã£Ò£ÃÐ£Ñé
-  * @ÊäÈë²ÎÊý   crcIn
+  * @ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	UpdateCRC16
+  * @ï¿½ï¿½ï¿½ï¿½Ëµï¿½ï¿½   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÝµÄ£Ã£Ò£ï¿½Ð£ï¿½ï¿½
+  * @ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½   crcIn
                 byte
-  * @Êä³ö²ÎÊý   ÎÞ
-  * @·µ»Ø²ÎÊý   £Ã£Ò£ÃÐ£ÑéÖµ
+  * @ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½   ï¿½ï¿½
+  * @ï¿½ï¿½ï¿½Ø²ï¿½ï¿½ï¿½   ï¿½Ã£Ò£ï¿½Ð£ï¿½ï¿½Öµ
 *******************************************************************************/
 
 unsigned short Update_CRC16(unsigned short crcIn, unsigned char byte)
@@ -242,10 +242,10 @@ unsigned short Cal_CRC16(unsigned char* pbuf, unsigned short mlen)
 
 /*********************************************************************************************************
 ** Function name:     unsigned unsigned int __ESC_Order(void)
-** Descriptions:       ½âÎöESCÃüÁî
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½ESCï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_Order(void)
 {
@@ -253,7 +253,7 @@ unsigned int __ESC_Order(void)
     MyPrintf("EnterIn__ESC_Order\r\n");
 #endif		
 	unsigned int m_GetStatus;
-	m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("ESCm_GetData=%X\r\n",m_GetData);
 #endif	
@@ -335,10 +335,10 @@ unsigned int __ESC_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned unsigned int __FS_Order(void)
-** Descriptions:       ½âÎöFSÃüÁî
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½FSï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_Order(void)
 {
@@ -346,7 +346,7 @@ unsigned int __FS_Order(void)
     MyPrintf("EnterIn__FS_Order\r\n");
 #endif		
 	unsigned int m_GetStatus;
-	m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("FSm_GetData=%X\r\n",m_GetData);
 #endif	
@@ -377,10 +377,10 @@ unsigned int __FS_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned unsigned int __DC2_Order(void)
-** Descriptions:       ½âÎöFSÃüÁî
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½FSï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __DC2_Order(void)
 {
@@ -388,7 +388,7 @@ unsigned int __DC2_Order(void)
     MyPrintf("EnterIn__DC2_Order\r\n");
 #endif		
 	unsigned int m_GetStatus;
-	m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("DC2m_GetData=%X\r\n",m_GetData);
 #endif	
@@ -429,10 +429,10 @@ unsigned int __DC2_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned unsigned int __DC0_Order(void)
-** Descriptions:       ½âÎöFSÃüÁî
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½FSï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __DC0_Order(void)
 {
@@ -440,7 +440,7 @@ unsigned int __DC0_Order(void)
     MyPrintf("EnterIn__DC0_Order\r\n");
 #endif		
 	unsigned int m_GetStatus;
-	m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("DC0m_GetData=%X\r\n",m_GetData);
 #endif	
@@ -456,10 +456,10 @@ unsigned int __DC0_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned unsigned int __GS_Order(void)
-** Descriptions:       ½âÎöFSÃüÁî
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½FSï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_Order(void)
 {
@@ -467,7 +467,7 @@ unsigned int __GS_Order(void)
     MyPrintf("EnterIn__GS_Order\r\n");
 #endif		
 	unsigned int m_GetStatus;
-	m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("GSm_GetData=%X\r\n",m_GetData);
 #endif	
@@ -517,7 +517,7 @@ unsigned int __GS_Order(void)
 	 i = 0;
 	 while(pSetDAT[i])
 	 {
-			(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+			(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 			receive_bufer[(*p_SaveDrREcount)++] = pSetDAT[i++];
 			(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;	 
 	 }
@@ -525,7 +525,7 @@ unsigned int __GS_Order(void)
  }
  
  /*
-¶ÁÈ¡stm32µÄÐòÁÐºÅ
+ï¿½ï¿½È¡stm32ï¿½ï¿½ï¿½ï¿½ï¿½Ðºï¿½
  12 1E AA 55 A5 5A 08 41 42 43 31 32 33 34 35 00 00 00
 */
 
@@ -609,10 +609,10 @@ unsigned int __DC2_1E_Order(void)
 }
 	/*********************************************************************************************************
 ** Function name:     unsigned unsigned int __DC0_Order(void)
-** Descriptions:       ½âÎöFSÃüÁî
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½FSï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __US_Order(void)
 {
@@ -620,7 +620,7 @@ unsigned int __US_Order(void)
     MyPrintf("EnterIn__US_Order\r\n");
 #endif		
 	unsigned int m_GetStatus;
-	m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
     MyPrintf("USm_GetData=%X\r\n",m_GetData);
 #endif	
@@ -645,8 +645,8 @@ unsigned int __DC2_21_Order(void)
 	unsigned	short i;
 
 	while(s_PrinterMOTOPar.m_StopPrint != ENABLE_VAR);
-	i = PrinterCore();//µÃµ½Êý¾Ý
-	i |= PrinterCore() << 8;//µÃµ½Êý¾Ý
+	i = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
+	i |= PrinterCore() << 8;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 	#ifdef RD_TYPE_D30
 	i = 0x00E0;
 	#endif		
@@ -671,10 +671,10 @@ unsigned int __DC2_21_Order(void)
 
   /*********************************************************************************************************
   ** Function name:       __DC2_21_Order
-  ** Descriptions:       ÉèÖÃ±êÇ©Ä£Ê½
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÉèÖÃÁ¬ÐøÖ½±êÇ©Ö½Ä£Ê½
+  ** Descriptions:       ï¿½ï¿½ï¿½Ã±ï¿½Ç©Ä£Ê½
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½Ç©Ö½Ä£Ê½
   *********************************************************************************************************/
 unsigned int __DC2_40_Order(void)
 {
@@ -693,9 +693,9 @@ unsigned int __DC2_40_Order(void)
 
   /*********************************************************************************************************
   ** Function name:       __DC2_54_Order
-  ** Descriptions:       ´òÓ¡×Ô¼ì
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
+  ** Descriptions:       ï¿½ï¿½Ó¡ï¿½Ô¼ï¿½
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
   ** Returned value:      
   *********************************************************************************************************/
 extern void SetSelftestData(void);
@@ -703,7 +703,7 @@ unsigned int __DC2_54_Order(void)
 {
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -719,10 +719,10 @@ unsigned int __DC2_54_Order(void)
 }
   /*********************************************************************************************************
   ** Function name:       __03_Order
-  ** Descriptions:       ÎÞÐ§²Ù×÷
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÎÞ
+  ** Descriptions:       ï¿½ï¿½Ð§ï¿½ï¿½ï¿½ï¿½
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½
 03 FF 20 00 00 00 00 00 08 00 D4 18 44 45 56 49 43 45 3F 3F 
   *********************************************************************************************************/
 extern unsigned char  usb2_send_flag;
@@ -814,12 +814,12 @@ unsigned int __03_Order(void)
  
   /*********************************************************************************************************
   ** Function name:       __03_Order
-  ** Descriptions:       ÎÞÐ§²Ù×÷
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÎÞ
+  ** Descriptions:       ï¿½ï¿½Ð§ï¿½ï¿½ï¿½ï¿½
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½
   *********************************************************************************************************/
-extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
+extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½ï¿½ï¿½ï¿½ï¿½ï¿½×´Ì¬
  unsigned int __DC0_04_Order(void)
 {
 	unsigned char mBuffer[4];
@@ -829,11 +829,11 @@ extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
 	{
 		if(PRINTER_PDL.SYS._GetHSStatus())
 		{
-			mBuffer[0] = 0x1A; //¿ª¸Ç
+			mBuffer[0] = 0x1A; //ï¿½ï¿½ï¿½ï¿½
 		}
 		if(g_LPSStatus < g_PE_Standard)
 		{
-			 mBuffer[0] = 0x1A; //µÈÓÚ0x20±íÊ¾È±Ö½
+			 mBuffer[0] = 0x1A; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 		}		
 		else
 		{
@@ -851,7 +851,7 @@ extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
 		{
 			if(g_LPSStatus < g_PE_Standard)
 			{
-				 mBuffer[0] |= 0x20; //µÈÓÚ0x20±íÊ¾È±Ö½
+				 mBuffer[0] |= 0x20; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 			}			 
 		}
 	}
@@ -863,7 +863,7 @@ extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
 	{
 		if(PRINTER_PDL.SYS._GetHSStatus())
 		{
-			 mBuffer[0] = 0x72; //µÈÓÚ0x20±íÊ¾È±Ö½
+			 mBuffer[0] = 0x72; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 		}		
 		else
 		{
@@ -899,10 +899,10 @@ extern unsigned short g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
  
  /*********************************************************************************************************
 ** Function name:    unsigned int __GS_72_Order(void)
-** Descriptions:     1D 72 ·µ»Ø×´Ì¬
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:     1D 72 ï¿½ï¿½ï¿½ï¿½×´Ì¬
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_72_Order(void)
 {
@@ -922,19 +922,19 @@ unsigned int __GS_72_Order(void)
 				{
 					if(g_LPSStatus < g_PE_Standard)
 					{
-						 //µÈÓÚ0x20±íÊ¾È±Ö½
+						 //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 						mBuffer[0] = 0x6C;
 					}					
 					else
 					{
-						 //ÓÐÖ½
+						 //ï¿½ï¿½Ö½
 						mBuffer[0] = 0x60;
 					}
 				}
 				break ;
 		 case 02:
 		 case 32:
-					//ÓÐÖ½
+					//ï¿½ï¿½Ö½
 					mBuffer[0] = 0x0;
 				break ;	
 	 }
@@ -971,10 +971,10 @@ unsigned int __GS_72_Order(void)
  
  /*********************************************************************************************************
 ** Function name:    unsigned int __ESC_76_Order(void)
-** Descriptions:     1D 72 ·µ»Ø×´Ì¬
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:     1D 72 ï¿½ï¿½ï¿½ï¿½×´Ì¬
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_76_Order(void)
 {
@@ -985,11 +985,11 @@ unsigned int __ESC_76_Order(void)
 	mBuffer[0] = 0;
 	if(g_LPSStatus < g_PE_Standard)
 	{
-		mBuffer[0] |= 1; //µÈÓÚ1±íÊ¾È±Ö½
+		mBuffer[0] |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½
 	}
 	if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR)
 	{
-		mBuffer[0] |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ
+		mBuffer[0] |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	if(g_ReturnEp == 0xA001)
 	{
@@ -1024,11 +1024,11 @@ void NpReturnStatus(unsigned char mdatOr)
 		mBuffer[0] = 0;
 		if(g_LPSStatus < g_PE_Standard)
 		{
-			mBuffer[0] |= 1; //µÈÓÚ1±íÊ¾È±Ö½
+			mBuffer[0] |= 1; //ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½Ê¾È±Ö½
 		}
 		if(s_PrinterMOTOPar.m_PrintEnd != ENABLE_VAR)
 		{
-			mBuffer[0] |= 2;//=2±íÊ¾´òÓ¡»úÕýÔÚÔËÐÐ
+			mBuffer[0] |= 2;//=2ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 		m_ReturnFlag = 1;
 	}
@@ -1038,11 +1038,11 @@ void NpReturnStatus(unsigned char mdatOr)
 	 case 0x100401:
 				if(PRINTER_PDL.SYS._GetHSStatus())
 				{
-					mBuffer[0] = 0x1A; //¿ª¸Ç
+					mBuffer[0] = 0x1A; //ï¿½ï¿½ï¿½ï¿½
 				}
 				if(g_LPSStatus < g_PE_Standard)
 				{
-					 mBuffer[0] = 0x1A; //µÈÓÚ0x20±íÊ¾È±Ö½
+					 mBuffer[0] = 0x1A; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 				}		
 				else
 				{
@@ -1060,7 +1060,7 @@ void NpReturnStatus(unsigned char mdatOr)
 				{
 					if(g_LPSStatus < g_PE_Standard)
 					{
-						 mBuffer[0] |= 0x20; //µÈÓÚ0x20±íÊ¾È±Ö½
+						 mBuffer[0] |= 0x20; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 					}			 
 				}
 				m_ReturnFlag = 1;
@@ -1072,13 +1072,13 @@ void NpReturnStatus(unsigned char mdatOr)
 	 case 0x100404:
 				if(PRINTER_PDL.SYS._GetHSStatus())
 				{
-					 mBuffer[0] = 0x72; //µÈÓÚ0x20±íÊ¾È±Ö½
+					 mBuffer[0] = 0x72; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 				}		
 				else
 				{
 						if(g_LPSStatus < g_PE_Standard)
 						{
-							 mBuffer[0] = 0x72; //µÈÓÚ0x20±íÊ¾È±Ö½
+							 mBuffer[0] = 0x72; //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 						}		
 						else
 						{
@@ -1097,12 +1097,12 @@ void NpReturnStatus(unsigned char mdatOr)
 			{
 				if(g_LPSStatus < g_PE_Standard)
 				{
-					 //µÈÓÚ0x20±íÊ¾È±Ö½
+					 //ï¿½ï¿½ï¿½ï¿½0x20ï¿½ï¿½Ê¾È±Ö½
 					mBuffer[0] = 0x6C;
 				}					
 				else
 				{
-					 //ÓÐÖ½
+					 //ï¿½ï¿½Ö½
 					mBuffer[0] = 0x60;
 				}
 			}
@@ -1110,7 +1110,7 @@ void NpReturnStatus(unsigned char mdatOr)
 			break ;
 	 case 0x1D7202:
 	 case 0x1D7232:
-				//ÓÐÖ½
+				//ï¿½ï¿½Ö½
 			mBuffer[0] = 0x0;
 			m_ReturnFlag = 1;
 			break ;
@@ -1272,18 +1272,18 @@ unsigned int __DC2_08_Order(void)
 		return PROCESS_CONTINUE;
 	g_ProCrc = 0;
 	
-	mData = PrinterCore();//µÃµ½Êý¾Ý
-	i = mData;//µÃµ½±êÖ¾ÊÇÐ´ÈëÍ·»¹ÊÇÐ´ÈëÎ²
+	mData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
+	i = mData;//ï¿½Ãµï¿½ï¿½ï¿½Ö¾ï¿½ï¿½Ð´ï¿½ï¿½Í·ï¿½ï¿½ï¿½ï¿½Ð´ï¿½ï¿½Î²
 	g_ProCrc = Update_CRC16(g_ProCrc,mData);
 	
 
 	
-	mData = PrinterCore();//µÃµ½Êý¾Ý
+	mData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 	g_ProCrc = Update_CRC16(g_ProCrc,mData);
-	len = mData;//µÃµ½Ð´ÈëÊý¾ÝµÄ³¤¶ÈµÍ8Î»
-	mData = PrinterCore();//µÃµ½Êý¾Ý
+	len = mData;//ï¿½Ãµï¿½Ð´ï¿½ï¿½ï¿½ï¿½ï¿½ÝµÄ³ï¿½ï¿½Èµï¿½8Î»
+	mData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 	g_ProCrc = Update_CRC16(g_ProCrc,mData);
-	len |= (mData << 8);//µÃµ½Ð´ÈëÊý¾ÝµÄ³¤¶È¸ß8Î»
+	len |= (mData << 8);//ï¿½Ãµï¿½Ð´ï¿½ï¿½ï¿½ï¿½ï¿½ÝµÄ³ï¿½ï¿½È¸ï¿½8Î»
 
 	
 	if(i == 0)
@@ -1305,12 +1305,12 @@ unsigned int __DC2_08_Order(void)
 		m_PageBuffer[count++] = len >> 8;
 		for(i=0;i<len;i++)
 		{
-			mData = PrinterCore();//µÃµ½Êý¾Ý
+			mData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 			m_PageBuffer[count++] = mData;
 			g_ProCrc = Update_CRC16(g_ProCrc,mData);
 			if(count > 0xFF)
 			{
-				PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+				PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 				count = 0;
 				AT91F_WritenNBytes(m_NVFlashAddr,m_PageBuffer,256);
 				m_NVFlashAddr += 0x100;
@@ -1318,12 +1318,12 @@ unsigned int __DC2_08_Order(void)
 		}
 		if(count > 0)
 		{
-			PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+			PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 			AT91F_WritenNBytes(m_NVFlashAddr,m_PageBuffer,256);
 			m_NVFlashAddr += 0x100;		
 		}
-		g_receiveCrc = PrinterCore();//µÃµ½Êý¾Ý
-		mData = PrinterCore();//µÃµ½Êý¾Ý
+		g_receiveCrc = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
+		mData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 		
 		g_receiveCrc |= (mData << 8);
 		
@@ -1355,12 +1355,12 @@ unsigned int __DC2_11_Order(void)
 	 short i,j,k;
 	char buf[32];
 	memset(buf,0,32);
-	__SETPRIMASK();   // Ê¹ÄÜ´®¿Ú1ÖÐ¶Ï
+	__SETPRIMASK();   // Ê¹ï¿½Ü´ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 	g_sysTime = 0;
-	__RESETPRIMASK();//½ûÖ¹´®¿Ú1ÖÐ¶Ï	 
+	__RESETPRIMASK();//ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½	 
 	while(g_sysTime < 5)
 	{
-		PRINTER_PDL.SYS._WDG_ReloadCounter();//reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter();//reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	}
 
 	sprintf(buf,"AT+NAME=%s\r\n",bt_name);
@@ -1394,10 +1394,10 @@ unsigned int __DC2_11_Order(void)
 
   /*********************************************************************************************************
   ** Function name:       __HT_Order
-  ** Descriptions:       ÎÞÐ§²Ù×÷
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÎÞ
+  ** Descriptions:       ï¿½ï¿½Ð§ï¿½ï¿½ï¿½ï¿½
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½
   *********************************************************************************************************/
 unsigned int __OrderReceive(void)
  {
@@ -1408,18 +1408,18 @@ unsigned int __OrderReceive(void)
  }
 /*
 *******************************************************************************************************************
-[¸ñÊ½] ASCIIÂë		HT
-	   Ê®Áù½øÖÆÂë	09
-	   Ê®½øÖÆÂë		9
-[ÃèÊö]	ÒÆ¶¯´òÓ¡Î»ÖÃµ½ÏÂÒ»¸öË®Æ½¶¨Î»µãµÄÎ»ÖÃ¡£
-[×¢ÊÍ]	Èç¹ûÃ»ÓÐÉèÖÃÏÂÒ»¸öË®Æ½¶¨Î»µãµÄÎ»ÖÃ£¬Ôò¸ÃÃüÁî±»ºöÂÔ¡£
-		Èç¹ûÏÂÒ»¸öË®Æ½¶¨Î»µãµÄÎ»ÖÃÔÚ´òÓ¡ÇøÓòÍâ£¬Ôò´òÓ¡Î»ÖÃÒÆ¶¯µ½Îª[´òÓ¡ÇøÓò¿í¶È+1]¡£
-		Í¨¹ýESC D ÃüÁîÉèÖÃË®Æ½¶¨Î»µãµÄÎ»ÖÃ¡£
-		´òÓ¡Î»ÖÃÎ»ÓÚ[´òÓ¡ÇøÓò¿í¶È+ 1] ´¦Ê±½ÓÊÕµ½¸ÃÃüÁî£¬´òÓ¡»úÖ´ÐÐ´òÓ¡»º³åÇøÂú´òÓ¡µ±Ç°ÐÐ£¬²¢ÇÒÔÚÏÂÒ»ÐÐµÄ¿ªÊ¼´¦ÀíË®Æ½¶¨Î»¡£
-		µ±Ç°ÐÐ»º³åÇøÂúÊ±£¬´òÓ¡»úÖ´ÐÐÏÂÁÐ¶¯×÷£º
-		±ê×¼Ä£Ê½ÏÂ£¬´òÓ¡»ú´òÓ¡µ±Ç°ÐÐÄÚÈÝ²¢½«´òÓ¡Î»ÖÃÖÃÓÚÏÂÒ»ÐÐµÄÆðÊ¼Î»ÖÃ¡£
-		Ò³Ä£Ê½ÏÂ£¬´òÓ¡»ú½øÐÐ»»ÐÐ²¢½«´òÓ¡Î»ÖÃÖÃÓÚÏÂÒ»ÐÐµÄÆðÊ¼Î»ÖÃ¡£
-[²Î¿¼] 	ESC D
+[ï¿½ï¿½Ê½] ASCIIï¿½ï¿½		HT
+	   Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	09
+	   Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		9
+[ï¿½ï¿½ï¿½ï¿½]	ï¿½Æ¶ï¿½ï¿½ï¿½Ó¡Î»ï¿½Ãµï¿½ï¿½ï¿½Ò»ï¿½ï¿½Ë®Æ½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Î»ï¿½Ã¡ï¿½
+[×¢ï¿½ï¿½]	ï¿½ï¿½ï¿½Ã»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½Ë®Æ½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Î»ï¿½Ã£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½î±»ï¿½ï¿½ï¿½Ô¡ï¿½
+		ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½Ë®Æ½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Ú´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½â£¬ï¿½ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Îª[ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½+1]ï¿½ï¿½
+		Í¨ï¿½ï¿½ESC D ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Î»ï¿½Ã¡ï¿½
+		ï¿½ï¿½Ó¡Î»ï¿½ï¿½Î»ï¿½ï¿½[ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½+ 1] ï¿½ï¿½Ê±ï¿½ï¿½ï¿½Õµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½î£¬ï¿½ï¿½Ó¡ï¿½ï¿½Ö´ï¿½Ð´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ç°ï¿½Ð£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ÐµÄ¿ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½Î»ï¿½ï¿½
+		ï¿½ï¿½Ç°ï¿½Ð»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ö´ï¿½ï¿½ï¿½ï¿½ï¿½Ð¶ï¿½ï¿½ï¿½ï¿½ï¿½
+		ï¿½ï¿½×¼Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½ï¿½Ý²ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½Ðµï¿½ï¿½ï¿½Ê¼Î»ï¿½Ã¡ï¿½
+		Ò³Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½Ð²ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½Ðµï¿½ï¿½ï¿½Ê¼Î»ï¿½Ã¡ï¿½
+[ï¿½Î¿ï¿½] 	ESC D
 *******************************************************************************************************************
 */
  unsigned int __HT_Order(void)
@@ -1439,7 +1439,7 @@ unsigned int __OrderReceive(void)
 		{
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+			*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 			*p_ListDataDot++ = m_GetData - g_CalcPrintPos;
 			g_CalcPrintPos = m_GetData;
 		}
@@ -1448,12 +1448,12 @@ unsigned int __OrderReceive(void)
  }
 /*
 *******************************************************************************************************************
-[¸ñÊ½]ASCIIÂë		LF
-	  Ê®Áù½øÖÆÂë		0A
-	  Ê®½øÖÆÂë		10
-[ÃèÊö] ½«´òÓ¡»º³åÇøÖÐµÄÊý¾Ý´òÓ¡³öÀ´£¬²¢ÇÒ°´ÕÕµ±Ç°ÐÐ¼ä¾à£¬°Ñ´òÓ¡Ö½ÏòÇ°ÍÆ½øÒ»ÐÐ¡£
-[×¢ÊÍ] ¸ÃÃüÁî°Ñ´òÓ¡Î»ÖÃÉèÖÃÎªÐÐµÄ¿ªÊ¼Î»ÖÃ¡£
-[²Î¿¼] ESC 2, ESC 3
+[ï¿½ï¿½Ê½]ASCIIï¿½ï¿½		LF
+	  Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		0A
+	  Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		10
+[ï¿½ï¿½ï¿½ï¿½] ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ðµï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò°ï¿½ï¿½Õµï¿½Ç°ï¿½Ð¼ï¿½à£¬ï¿½Ñ´ï¿½Ó¡Ö½ï¿½ï¿½Ç°ï¿½Æ½ï¿½Ò»ï¿½Ð¡ï¿½
+[×¢ï¿½ï¿½] ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ñ´ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Îªï¿½ÐµÄ¿ï¿½Ê¼Î»ï¿½Ã¡ï¿½
+[ï¿½Î¿ï¿½] ESC 2, ESC 3
  
 Description:
 -Correctly handle CR, LF, and CR+LF / LF+CR combinations
@@ -1477,7 +1477,7 @@ Description:
 			if((g_0D0AFlag & 0xFF) == LF_D) //This is LF + CR (Prevent double line feed)
 			{
 				g_0D0AFlag = 0;
-				return PROCESS_LOOP;//Ìø×ªµ½ProcessLoop
+				return PROCESS_LOOP;//ï¿½ï¿½×ªï¿½ï¿½ProcessLoop
 			}
 			g_0D0AFlag = CR_D;  //Remember CR was received/
 		}
@@ -1486,11 +1486,11 @@ Description:
 			if((g_0D0AFlag & 0xFF) == CR_D) //If previous byte was CR:
 			{
 				g_0D0AFlag = 0;
-				return PROCESS_LOOP;//Ìø×ªµ½ProcessLoop
+				return PROCESS_LOOP;//ï¿½ï¿½×ªï¿½ï¿½ProcessLoop
 			}
 			g_0D0AFlag = LF_D;
 		}
-		p_ListPrease->m_PrintLineHigh = g_0D0AHigh;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
+		p_ListPrease->m_PrintLineHigh = g_0D0AHigh;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
 	}
 	else
 	{
@@ -1500,7 +1500,7 @@ Description:
 #ifdef DEBUG_CODE_L1
     MyPrintf("OAOD Return PrcLoop\r\n");
 #endif			
-			return PROCESS_LOOP;//Ìø×ªµ½ProcessLoop
+			return PROCESS_LOOP;//ï¿½ï¿½×ªï¿½ï¿½ProcessLoop
 		}
 		g_0D0AFlag = m_GetData; //Store current control byte
 	}
@@ -1512,10 +1512,10 @@ Description:
  }
 /*********************************************************************************************************
   ** Function name:       __SO_Order
-  ** Descriptions:       Ë«¿í¶È´òÓ¡
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÎÞ
+  ** Descriptions:       Ë«ï¿½ï¿½ï¿½È´ï¿½Ó¡
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½
   *********************************************************************************************************/
  unsigned int __SO_Order(void)
  {
@@ -1525,10 +1525,10 @@ Description:
  }
  /*********************************************************************************************************
    ** Function name:       __DC4_Order
-   ** Descriptions:       È¡ÏûË«¿í¶È
-   ** input parameters:    ÎÞ
-   ** output parameters:   ÎÞ
-   ** Returned value:      ÎÞ
+   ** Descriptions:       È¡ï¿½ï¿½Ë«ï¿½ï¿½ï¿½ï¿½
+   ** input parameters:    ï¿½ï¿½
+   ** output parameters:   ï¿½ï¿½
+   ** Returned value:      ï¿½ï¿½
    *********************************************************************************************************/
   unsigned int __DC4_Order(void)
   {
@@ -1538,22 +1538,22 @@ Description:
  }
  /*********************************************************************************************************
    ** Function name:       __18_Order
-   ** Descriptions:       //É¾³ý´òÓ¡»º³åÇøÄÚÈÝ
-   ** input parameters:    ÎÞ
-   ** output parameters:   ÎÞ
-   ** Returned value:      ÎÞ
+   ** Descriptions:       //É¾ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+   ** input parameters:    ï¿½ï¿½
+   ** output parameters:   ï¿½ï¿½
+   ** Returned value:      ï¿½ï¿½
    *********************************************************************************************************/
 unsigned int __18_Order(void)
   {
-	//É¾³ý´òÓ¡»º³åÇøÄÚÈÝ
+	//É¾ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	return PROCESS_START;
  }
 /*********************************************************************************************************
   ** Function name:       __FF_Order
-  ** Descriptions:       ºÚ±ê¶¨Î»
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÎÞ
+  ** Descriptions:       ï¿½Ú±ê¶¨Î»
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½
   *********************************************************************************************************/
  unsigned int __FF_Order(void)
 {
@@ -1562,24 +1562,24 @@ unsigned int __18_Order(void)
 }
 /*
 *******************************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		ESC SP n
-		Ê®Áù½øÖÆÂë	1B 20 n
-		Ê®½øÖÆÂë		27 32 n
-[·¶Î§]0 ¡Ü n ¡Ü255
-[ÃèÊö]ÉèÖÃ×Ö·ûµÄÓÒ¼ä¾àÎª[n¡ÁºáÏòÒÆ¶¯µ¥Î»»ò×ÝÏòÒÆ¶¯µ¥Î»]Ó¢´ç¡£
-[×¢ÊÍ]µ±×Ö·û·Å´óÊ±£¬ÓÒ¼ä¾àËæÖ®·Å´óÏàÍ¬µÄ±¶Êý¡£
-	  ´ËÃüÁîÉèÖÃµÄÖµÔÚÒ³Ä£Ê½ºÍ±ê×¼Ä£Ê½ÏÂÊÇÏà»¥¶ÀÁ¢µÄ¡£
-	  ºáÏò»ò×ÝÏòÒÆ¶¯µ¥Î»ÓÉGS PÖ¸¶¨¡£¸Ä±äºáÏò»ò×ÝÏòÒÆ¶¯µ¥Î»²»¸Ä±äµ±Ç°ÓÒ¼ä¾à¡£
-	  GS P ÃüÁî¿É¸Ä±äË®Æ½£¨ºÍ´¹Ö±£©ÔË¶¯µ¥Î»¡£µ«ÊÇ¸ÃÖµ²»µÃÐ¡ÓÚ×îÐ¡Ë®Æ½ÒÆ¶¯Á¿£¬
-	  ²¢ÇÒ±ØÐëÎª×îÐ¡Ë®Æ½ÒÆ¶¯Á¿µÄÅ¼Êýµ¥Î»¡£
-	  ±ê×¼Ä£Ê½ÏÂ£¬Ê¹ÓÃºáÏòÒÆ¶¯µ¥Î»¡£
-	  ÔÚÒ³Ä£Ê½ÏÂ£¬¸ù¾ÝÇøÓòµÄ·½ÏòºÍÆðÊ¼Î»ÖÃÀ´Ñ¡ÔñÊ¹ÓÃºáÏòÒÆ¶¯µ¥Î»»ò×ÝÏòÒÆ¶¯µ¥Î»£¬
-	  ÆäÑ¡Ôñ·½Ê½ÈçÏÂ£º
-	  1¡¢µ±´òÓ¡ÆðÊ¼Î»ÖÃÓÉESC TÉèÖÃÎª´òÓ¡ÇøÓòµÄ×óÉÏ½Ç»òÓÒÏÂ½ÇÊ±£¬Ê¹ÓÃºáÏòÒÆ¶¯µ¥Î»£»
-	  2¡¢µ±´òÓ¡ÆðÊ¼Î»ÖÃÓÉESC TÉèÖÃÎª´òÓ¡ÇøÓòµÄ×óÏÂ½Ç»òÓÒÉÏ½ÇÊ±£¬Ê¹ÓÃ×ÝÏòÒÆ¶¯µ¥Î»£»
-	  ×î´óÓÒ¼ä¾àÊÇ31.91ºÁÃ×£¨255/203 Ó¢´ç£©¡£ÈÎºÎ³¬¹ýÕâ¸öÖµµÄÉèÖÃ¶¼×Ô¶¯×ª»»Îª×î´óÓÒ¼ä¾à¡£
-[Ä¬ÈÏÖµ] n = 0
-[²Î¿¼] GS P
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC SP n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 20 n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 32 n
+[ï¿½ï¿½Î§]0 ï¿½ï¿½ n ï¿½ï¿½255
+[ï¿½ï¿½ï¿½ï¿½]ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½Ò¼ï¿½ï¿½Îª[nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»]Ó¢ï¿½ç¡£
+[×¢ï¿½ï¿½]ï¿½ï¿½ï¿½Ö·ï¿½ï¿½Å´ï¿½Ê±ï¿½ï¿½ï¿½Ò¼ï¿½ï¿½ï¿½ï¿½Ö®ï¿½Å´ï¿½ï¿½ï¿½Í¬ï¿½Ä±ï¿½ï¿½ï¿½ï¿½ï¿½
+	  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½Öµï¿½ï¿½Ò³Ä£Ê½ï¿½Í±ï¿½×¼Ä£Ê½ï¿½ï¿½ï¿½ï¿½ï¿½à»¥ï¿½ï¿½ï¿½ï¿½ï¿½Ä¡ï¿½
+	  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½GS PÖ¸ï¿½ï¿½ï¿½ï¿½ï¿½Ä±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Ä±äµ±Ç°ï¿½Ò¼ï¿½à¡£
+	  GS P ï¿½ï¿½ï¿½ï¿½É¸Ä±ï¿½Ë®Æ½ï¿½ï¿½ï¿½Í´ï¿½Ö±ï¿½ï¿½ï¿½Ë¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½Ç¸ï¿½Öµï¿½ï¿½ï¿½ï¿½Ð¡ï¿½ï¿½ï¿½ï¿½Ð¡Ë®Æ½ï¿½Æ¶ï¿½ï¿½ï¿½ï¿½ï¿½
+	  ï¿½ï¿½ï¿½Ò±ï¿½ï¿½ï¿½Îªï¿½ï¿½Ð¡Ë®Æ½ï¿½Æ¶ï¿½ï¿½ï¿½ï¿½ï¿½Å¼ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	  ï¿½ï¿½×¼Ä£Ê½ï¿½Â£ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	  ï¿½ï¿½Ò³Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	  ï¿½ï¿½Ñ¡ï¿½ï¿½Ê½ï¿½ï¿½ï¿½Â£ï¿½
+	  1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ESC Tï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ï½Ç»ï¿½ï¿½ï¿½ï¿½Â½ï¿½Ê±ï¿½ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	  2ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ESC Tï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Â½Ç»ï¿½ï¿½ï¿½ï¿½Ï½ï¿½Ê±ï¿½ï¿½Ê¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	  ï¿½ï¿½ï¿½ï¿½Ò¼ï¿½ï¿½ï¿½ï¿½31.91ï¿½ï¿½ï¿½×£ï¿½255/203 Ó¢ï¿½ç£©ï¿½ï¿½ï¿½ÎºÎ³ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½ï¿½Ã¶ï¿½ï¿½Ô¶ï¿½×ªï¿½ï¿½Îªï¿½ï¿½ï¿½ï¿½Ò¼ï¿½à¡£
+[Ä¬ï¿½ï¿½Öµ] n = 0
+[ï¿½Î¿ï¿½] GS P
 *******************************************************************************************************************
 */
 unsigned int __ESC_20_Order(void)
@@ -1593,46 +1593,46 @@ unsigned int __ESC_20_Order(void)
 }
 /*
 *******************************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		ESC ! n
-		Ê®Áù½øÖÆÂë	1B 21 n
-		Ê®½øÖÆÂë		27 33 n
-[·¶Î§]	0 ¡Ü n ¡Ü 255
-[ÃèÊö]	¸ù¾Ýn µÄÖµÉèÖÃ×Ö·û´òÓ¡Ä£Ê½
-Î»		1/0		Ê®Áù½øÖÆÂë		Ê®½øÖÆÂë		¹¦ÄÜ
-0		0		00				0			±ê×¼ASCII×ÖÌå12X24
-		1		01				1			±ê×¼ASCII×ÖÌå9X17
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC ! n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 21 n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 33 n
+[ï¿½ï¿½Î§]	0 ï¿½ï¿½ n ï¿½ï¿½ 255
+[ï¿½ï¿½ï¿½ï¿½]	ï¿½ï¿½ï¿½ï¿½n ï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½Ó¡Ä£Ê½
+Î»		1/0		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		ï¿½ï¿½ï¿½ï¿½
+0		0		00				0			ï¿½ï¿½×¼ASCIIï¿½ï¿½ï¿½ï¿½12X24
+		1		01				1			ï¿½ï¿½×¼ASCIIï¿½ï¿½ï¿½ï¿½9X17
 
-1£¬2	--		--				--			Î´¶¨Òå
+1ï¿½ï¿½2	--		--				--			Î´ï¿½ï¿½ï¿½ï¿½
 
-3		0		00				0			È¡Ïû¼Ó´ÖÄ£Ê½
-		1		08				8			Ñ¡Ôñ¼Ó´ÖÄ£Ê½
+3		0		00				0			È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½
+		1		08				8			Ñ¡ï¿½ï¿½Ó´ï¿½Ä£Ê½
 
-4		0		00				0			È¡Ïû±¶¸ßÄ£Ê½
-		1		10				16			Ñ¡Ôñ±¶¸ßÄ£Ê½
+4		0		00				0			È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
+		1		10				16			Ñ¡ï¿½ñ±¶¸ï¿½Ä£Ê½
 
-5		0		00				0			È¡Ïû±¶¿íÄ£Ê½
-		1		20				32			Ñ¡Ôñ±¶¿íÄ£Ê½
+5		0		00				0			È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
+		1		20				32			Ñ¡ï¿½ñ±¶¿ï¿½Ä£Ê½
 
-6		--		--				--			Î´¶¨Òå
+6		--		--				--			Î´ï¿½ï¿½ï¿½ï¿½
 
-7		0		00				0			È¡ÏûÏÂ»®ÏßÄ£Ê½
-		1		80				128			Ñ¡ÔñÏÂ»®ÏßÄ£Ê½
+7		0		00				0			È¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½Ä£Ê½
+		1		80				128			Ñ¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½Ä£Ê½
 
-[×¢ÊÍ]	µ±±¶¿íºÍ±¶¸ßÄ£Ê½Í¬Ê±Ñ¡ÔñÊ±£¬×Ö·ûÍ¬Ê±ÔÚºáÏòºÍ×ÝÏò·Å´óÁ½±¶¡£
-		³ýÁËHT ÉèÖÃµÄ¿Õ¸ñºÍË³Ê±ÕëÐý×ª90¡ã µÄ×Ö·û£¬ÆäÓàÈÎºÎ×Ö·û¶¼¿ÉÒÔ¼ÓÏÂ»®Ïß¡£
-		ÏÂ»®Ïß¶ÈÓÉESC - È·¶¨£¬Óë×Ö·ûÎÞ¹Ø¡£
-		µ±Ò»ÐÐÖÐ²¿·Ö×Ö·ûÎª±¶¸ß»ò¸ü¸ß£¬ËùÓÐ×Ö·ûÒÔµ×¶Ë¶ÔÆë¡£
-		ESC EÒ²ÄÜÑ¡Ôñ»òÈ¡Ïû¼Ó´ÖÄ£Ê½£¬×îºó±»Ö´ÐÐµÄÃüÁîÓÐÐ§¡£
-		ESC ¨C Ò²ÄÜÑ¡Ôñ»òÈ¡ÏûÏÂ»®ÏßÄ£Ê½£¬×îºó±»Ö´ÐÐµÄÃüÁîÓÐÐ§¡£
-		GS ! Ò²ÄÜÉèÖÃ×Ö·û´óÐ¡£¬×îºó±»Ö´ÐÐµÄÃüÁîÓÐÐ§¡£
-		Ä£Ê½¶ÔÓ¢Êý×Ö·ûºÍºº×Ö¶¼ÓÐÐ§¡£
-		[Ä¬ÈÏÖµ] n = 0
-		[²Î¿¼] ESC -, ESC E, GS !
+[×¢ï¿½ï¿½]	ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í±ï¿½ï¿½ï¿½Ä£Ê½Í¬Ê±Ñ¡ï¿½ï¿½Ê±ï¿½ï¿½ï¿½Ö·ï¿½Í¬Ê±ï¿½Úºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+		ï¿½ï¿½ï¿½ï¿½HT ï¿½ï¿½ï¿½ÃµÄ¿Õ¸ï¿½ï¿½Ë³Ê±ï¿½ï¿½ï¿½ï¿½×ª90ï¿½ï¿½ ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Îºï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô¼ï¿½ï¿½Â»ï¿½ï¿½ß¡ï¿½
+		ï¿½Â»ï¿½ï¿½ß¶ï¿½ï¿½ï¿½ESC - È·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½Þ¹Ø¡ï¿½
+		ï¿½ï¿½Ò»ï¿½ï¿½ï¿½Ð²ï¿½ï¿½ï¿½ï¿½Ö·ï¿½Îªï¿½ï¿½ï¿½ß»ï¿½ï¿½ï¿½ß£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½Ôµ×¶Ë¶ï¿½ï¿½ë¡£
+		ESC EÒ²ï¿½ï¿½Ñ¡ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½ï¿½ï¿½ï¿½ï¿½ï¿½Ö´ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§ï¿½ï¿½
+		ESC ï¿½C Ò²ï¿½ï¿½Ñ¡ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½Ä£Ê½ï¿½ï¿½ï¿½ï¿½ï¿½Ö´ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§ï¿½ï¿½
+		GS ! Ò²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½Ð¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö´ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§ï¿½ï¿½
+		Ä£Ê½ï¿½ï¿½Ó¢ï¿½ï¿½ï¿½Ö·ï¿½ï¿½Íºï¿½ï¿½Ö¶ï¿½ï¿½ï¿½Ð§ï¿½ï¿½
+		[Ä¬ï¿½ï¿½Öµ] n = 0
+		[ï¿½Î¿ï¿½] ESC -, ESC E, GS !
 
 
 *******************************************************************************************************************
 **/
-//1B 21 n Ñ¡Ôñ´òÓ¡Ä£Ê½
+//1B 21 n Ñ¡ï¿½ï¿½ï¿½Ó¡Ä£Ê½
 
 unsigned int __ESC_21_Order(void)
 {
@@ -1640,7 +1640,7 @@ unsigned int __ESC_21_Order(void)
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_21 Data=%X",m_GetData);
 #endif	
-	//Ñ¡Ôñ×ÖÌå
+	//Ñ¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	s_PrintParameters.m_CharType = TYPE_ENGLISH;
 	if((m_GetData & 1) == 0)
 	{
@@ -1650,44 +1650,44 @@ unsigned int __ESC_21_Order(void)
 	{
 		g_Char24_17 = 1;//ASC9x17
 	}	
-	//Ñ¡Ôñ¼Ó´ÖÄ£Ê½
+	//Ñ¡ï¿½ï¿½Ó´ï¿½Ä£Ê½
 	if((m_GetData & 8) == 0)
 	{
-		s_PrintParameters.m_boldface = VALUE_DISABLE;//È¡Ïû¼Ó´ÖÄ£Ê½
+		s_PrintParameters.m_boldface = VALUE_DISABLE;//È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½
 		p_ListPrease->m_ThType = 0;
 	}
 	else
 	{
-		s_PrintParameters.m_boldface = VALUE_ENABLE;//Ñ¡Ôñ¼Ó´ÖÄ£Ê½
+		s_PrintParameters.m_boldface = VALUE_ENABLE;//Ñ¡ï¿½ï¿½Ó´ï¿½Ä£Ê½
 		p_ListPrease->m_ThType = 1;
 	}
-	//Ñ¡Ôñ±¶¸ßÄ£Ê½
+	//Ñ¡ï¿½ñ±¶¸ï¿½Ä£Ê½
 	if((m_GetData & 0x10) == 0)
 	{
-		s_PrintParameters.m_VertZoomOut = 1;//È¡Ïû±¸¸ß
+		s_PrintParameters.m_VertZoomOut = 1;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	else
 	{
-		s_PrintParameters.m_VertZoomOut = 2;//Éè±¸±¸¸ß
+		s_PrintParameters.m_VertZoomOut = 2;//ï¿½è±¸ï¿½ï¿½ï¿½ï¿½
 	}
-	//Ñ¡Ôñ±¶¿íÄ£Ê½
+	//Ñ¡ï¿½ñ±¶¿ï¿½Ä£Ê½
 	if((m_GetData & 0x20) == 0)
 	{
-		s_PrintParameters.m_HoriZoomOut = 1;//È¡Ïû±¶¿í
+		s_PrintParameters.m_HoriZoomOut = 1;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	else
 	{
-		s_PrintParameters.m_HoriZoomOut = 2;//ÉèÖÃ±¶¿í
+		s_PrintParameters.m_HoriZoomOut = 2;//ï¿½ï¿½ï¿½Ã±ï¿½ï¿½ï¿½
 	}
-	//Ñ¡ÔñÏÂ»®Ïß
+	//Ñ¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½
 	if((m_GetData & 0x80) == 0)
 	{
-		s_PrintParameters.m_Score_NOR &= 0x1;//È¡ÏûÏÂ»®Ïß
+		s_PrintParameters.m_Score_NOR &= 0x1;//È¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½
 	}
 	else
 	{
 		s_PrintParameters.m_Score_NOR &= 0x1;
-		s_PrintParameters.m_Score_NOR |= 2;//Ñ¡ÔñÏÂ»®Ïß
+		s_PrintParameters.m_Score_NOR |= 2;//Ñ¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½
 	}
 	return PROCESS_CONTINUE;
 }
@@ -1696,19 +1696,19 @@ unsigned int __ESC_21_Order(void)
 /*
 *******************************************************************************************************************
 
-[¸ñÊ½]	ASCIIÂë		ESC $ nL nH
-		Ê®Áù½øÖÆÂë	1B 24 nL nH
-		Ê®½øÖÆÂë		27 36 nL nH
-[·¶Î§]	0¡ÜnL ¡Ü 255, 0 ¡ÜnH¡Ü255
-[ÃèÊö]	½«µ±Ç°Î»ÖÃÉèÖÃµ½¾àÀëÐÐÊ×£¨nL + nH¡Á256£©¡Á (ºáÏò»ò×ÝÏòÒÆ¶¯µ¥Î»)´¦¡£
-[×¢ÊÍ]	Èç¹ûÉèÖÃÎ»ÖÃÔÚÖ¸¶¨´òÓ¡ÇøÓòÍâ£¬¸ÃÃüÁî±»ºöÂÔ¡£
-	  	ºáÏòºÍ×ÝÏòÒÆ¶¯µ¥Î»ÓÉGS P ÉèÖÃ¡£
-		±ê×¼Ä£Ê½ÏÂÊ¹ÓÃºáÏòÒÆ¶¯µ¥Î»¡£
-		ÔÚÒ³Ä£Ê½ÏÂ£¬¸ù¾Ý´òÓ¡ÇøÓòµÄ·½ÏòºÍ´òÓ¡ÆðÊ¼Î»ÖÃÀ´Ñ¡ÔñÊ¹ÓÃºáÏòÒÆ¶¯µ¥Î»»ò×ÝÏò
-		ÒÆ¶¯µ¥Î»£¬ÆäÑ¡Ôñ·½Ê½ÈçÏÂ£º
-		1¡¢µ±´òÓ¡ÆðÊ¼Î»ÖÃÓÉESC TÉèÖÃÎª´òÓ¡ÇøÓòµÄ×óÉÏ½Ç»òÓÒÏÂ½ÇÊ±£¬Ê¹ÓÃºáÏòÒÆ¶¯µ¥Î»£»
-		2¡¢µ±´òÓ¡ÆðÊ¼Î»ÖÃÓÉESC TÉèÖÃÎª´òÓ¡ÇøÓòµÄ×óÏÂ½Ç»òÓÒÉÏ½ÇÊ±£¬Ê¹ÓÃ×ÝÏòÒÆ¶¯µ¥Î»£»
-[²Î¿¼] ESC \, GS $, GS \, GS P
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC $ nL nH
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 24 nL nH
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 36 nL nH
+[ï¿½ï¿½Î§]	0ï¿½ï¿½nL ï¿½ï¿½ 255, 0 ï¿½ï¿½nHï¿½ï¿½255
+[ï¿½ï¿½ï¿½ï¿½]	ï¿½ï¿½ï¿½ï¿½Ç°Î»ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×£ï¿½nL + nHï¿½ï¿½256ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»)ï¿½ï¿½ï¿½ï¿½
+[×¢ï¿½ï¿½]	ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½â£¬ï¿½ï¿½ï¿½ï¿½ï¿½î±»ï¿½ï¿½ï¿½Ô¡ï¿½
+	  	ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½GS P ï¿½ï¿½ï¿½Ã¡ï¿½
+		ï¿½ï¿½×¼Ä£Ê½ï¿½ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		ï¿½ï¿½Ò³Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ä·ï¿½ï¿½ï¿½Í´ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+		ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½Ê½ï¿½ï¿½ï¿½Â£ï¿½
+		1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ESC Tï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ï½Ç»ï¿½ï¿½ï¿½ï¿½Â½ï¿½Ê±ï¿½ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		2ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ESC Tï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Â½Ç»ï¿½ï¿½ï¿½ï¿½Ï½ï¿½Ê±ï¿½ï¿½Ê¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+[ï¿½Î¿ï¿½] ESC \, GS $, GS \, GS P
 *******************************************************************************************************************
 */
 unsigned int __ESC_24_Order(void)
@@ -1731,14 +1731,14 @@ unsigned int __ESC_24_Order(void)
 		{
 			g_SavePrintPos = m_GetData;
 			p_ListPrease->m_LeftFreeDot = m_GetData;
-			g_CalcPrintPos = m_GetData;//´òÓ¡Êý¾ÝµÄÆðÊ¼Î»ÖÃ
+			g_CalcPrintPos = m_GetData;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 			g_SavePrintPos = g_CalcPrintPos;
 		}
 		if (m_GetData > g_CalcPrintPos)
 		{
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+			*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 			*p_ListDataDot++ = m_GetData - g_CalcPrintPos;
 			g_CalcPrintPos = m_GetData;
 		}
@@ -1749,10 +1749,10 @@ unsigned int __ESC_24_Order(void)
 }
 /*********************************************************************************************************
    ** Function name:       __ESC27Order
-   ** Descriptions:       1B 27 ´òÓ¡ÇúÏß
-   ** input parameters:    ÎÞ
-   ** output parameters:   ÎÞ
-   ** Returned value:      ÎÞ
+   ** Descriptions:       1B 27 ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+   ** input parameters:    ï¿½ï¿½
+   ** output parameters:   ï¿½ï¿½
+   ** Returned value:      ï¿½ï¿½
    *********************************************************************************************************/
 unsigned int __ESC_27_Order(void)
 {
@@ -1760,10 +1760,10 @@ unsigned int __ESC_27_Order(void)
 }
 /*********************************************************************************************************
    ** Function name:       __ESC27Order
-   ** Descriptions:       1B 28 ´òÓ¡Á¬½ÓÇúÏß
-   ** input parameters:    ÎÞ
-   ** output parameters:   ÎÞ
-   ** Returned value:      ÎÞ
+   ** Descriptions:       1B 28 ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+   ** input parameters:    ï¿½ï¿½
+   ** output parameters:   ï¿½ï¿½
+   ** Returned value:      ï¿½ï¿½
    *********************************************************************************************************/
 unsigned int __ESC_28_Order(void)
 {
@@ -1772,10 +1772,10 @@ unsigned int __ESC_28_Order(void)
 }
 /*********************************************************************************************************
    ** Function name:       __ESC27Order
-   ** Descriptions:       1B 29 ´òÓ¡Ïß¶Î
-   ** input parameters:    ÎÞ
-   ** output parameters:   ÎÞ
-   ** Returned value:      ÎÞ
+   ** Descriptions:       1B 29 ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
+   ** input parameters:    ï¿½ï¿½
+   ** output parameters:   ï¿½ï¿½
+   ** Returned value:      ï¿½ï¿½
    *********************************************************************************************************/
 unsigned int __ESC_29_Order(void)
 {
@@ -1788,21 +1788,21 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 	unsigned short y_Remainder,y_Quotient,y_Value,z_Value;
 	if(g_CurveCountFlag == 0)
 	{
-		if (g_CalcPrintPos > g_SavePrintPos)////ÅÐ¶ÏÊÇ·ñ´óÓÚÆðÊ¼Î»ÖÃ
+		if (g_CalcPrintPos > g_SavePrintPos)////ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 		{
 			__SETPRIMASK();
 			Receive_count += 2;
 			//g_Order_count = m_OrderSave ;
 			(*p_OcAndGDAdr) = m_OrderSave;
 			__RESETPRIMASK();
-			//m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+			//m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			return PROCESS_FINISH;
 		}
 	}
-	m_len = PrinterCore();//µÃµ½³¤¶È
+	m_len = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 	p_ListPrease->m_PrintLineSpace = 0;
 	p_ListPrease->m_LeftFreeDot = 0;
-	g_CalcPrintPos = 0;//´òÓ¡Êý¾ÝµÄÆðÊ¼Î»ÖÃ
+	g_CalcPrintPos = 0;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 	g_SavePrintPos = g_CalcPrintPos;		
 	if(CurOrder == 0x27)
 	{
@@ -1818,30 +1818,30 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 	{
 
 		*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-		p_MapCurListDataDot = p_ListDataDot;//µÃµ½Êý¾Ý´æ·ÅµÄÊ×µØÖ·
+		p_MapCurListDataDot = p_ListDataDot;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½ï¿½×µï¿½Ö·
 
-		*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-		//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-		//*p_ListDataDot++ = (384 << 4) | 1;//×Ö·û¿í¶È·Å´ó
-		*p_ListDataDot++ = (PRINT_HEAD_LENGTH << 4) | 1;//×Ö·û¿í¶È·Å´ó
-		*p_ListDataDot++ =  0x80 | s_PrintParameters.m_VertZoomOut;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+		*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+		//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+		//*p_ListDataDot++ = (384 << 4) | 1;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+		*p_ListDataDot++ = (PRINT_HEAD_LENGTH << 4) | 1;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+		*p_ListDataDot++ =  0x80 | s_PrintParameters.m_VertZoomOut;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 		//-------------
-		*p_ListDataDot++ = m_UPDown ;//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown ;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CurveCountFlag = 0xAA00;
 	}
-	g_CurveCountFlag++;//ÐÐ¼ÆÊýÆ÷¼ÓÒ»
-	p_ListPrease->m_PrintLineHigh = g_CurveCountFlag & 0xff;//ÉèÖÃÒ»ÐÐµÄ¸ß¶È
+	g_CurveCountFlag++;//ï¿½Ð¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»
+	p_ListPrease->m_PrintLineHigh = g_CurveCountFlag & 0xff;//ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½
 
 	p_ListDataDot = p_MapCurListDataDot + 2;
-	*p_ListDataDot = ((g_CurveCountFlag & 0xff) << 4) | s_PrintParameters.m_VertZoomOut;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+	*p_ListDataDot = ((g_CurveCountFlag & 0xff) << 4) | s_PrintParameters.m_VertZoomOut;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 
-	p_ListDataDot = p_MapCurListDataDot + ((g_CurveCountFlag & 0xFF) - 1)*BUFFER_SHORT_LENGTH + 4;//µÃµ½Êý¾Ý´æ·ÅµÄÊ×µØÖ·
+	p_ListDataDot = p_MapCurListDataDot + ((g_CurveCountFlag & 0xFF) - 1)*BUFFER_SHORT_LENGTH + 4;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½ï¿½×µï¿½Ö·
 	com = 0;
 	while (m_len != 0)
 	{
-		//µÃµ½ÇúÏß½áÊøµØÖ·
-		m_Wide  = PrinterCore();//µÃµ½Êý¾ÝµÄµÍ8Î»
-		m_Wide  |= (PrinterCore() << 8) & 0xff00;//µÃµ½Êý¾ÝµÄ¸ß8Î»
+		//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ß½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·
+		m_Wide  = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ÝµÄµï¿½8Î»
+		m_Wide  |= (PrinterCore() << 8) & 0xff00;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ÝµÄ¸ï¿½8Î»
 		if(m_Wide == 0)
 		{
 			m_Wide = 1;
@@ -1856,7 +1856,7 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 		{
 			if(g_cruvefalg == 0xAAAA)
 			{
-				//µÃµ½ÇúÏßÆðÊ¼µØÖ·
+				//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
 				if(g_cruve_arry[com] == 0)
 				{
 					g_cruve_arry[com] = m_Wide;
@@ -1872,8 +1872,8 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 		}
 		if(CurOrder == 0x29)
 		{
-			m_GetData  = PrinterCore();//µÃµ½Êý¾ÝµÄµÍ8Î»
-			m_GetData  |= (PrinterCore() << 8) & 0xff00;//µÃµ½Êý¾ÝµÄ¸ß8Î»
+			m_GetData  = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ÝµÄµï¿½8Î»
+			m_GetData  |= (PrinterCore() << 8) & 0xff00;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ÝµÄ¸ï¿½8Î»
 			if(m_GetData == 0)
 			{
 				m_GetData = 1;
@@ -1889,43 +1889,43 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 		{
 			m_GetData = m_Wide;
 		}
-		//m_Wide Îª×î´óÖµ
+		//m_Wide Îªï¿½ï¿½ï¿½Öµ
 		if(m_GetData < m_Wide)
 		{
-			m_charType = m_GetData;//m_charType ±£´æ×îÐ¡Öµ
+			m_charType = m_GetData;//m_charType ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¡Öµ
 		}
 		else
 		{
-			m_charType = m_Wide;//µÃµ½×îÐ¡Öµ
-			m_Wide = m_GetData;//µÃµ½×î´óÖµ
+			m_charType = m_Wide;//ï¿½Ãµï¿½ï¿½ï¿½Ð¡Öµ
+			m_Wide = m_GetData;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Öµ
 		}
 		m_charType--;
 		m_Wide--;
 
-		x_Remainder = m_charType&0xF;//ÆðÊ¼µãx ÓàÊýÎ»ÖÃ
-		x_Quotient = m_charType>>4;//ÆðÊ¼µãx ÉÌÎ»ÖÃ
+		x_Remainder = m_charType&0xF;//ï¿½ï¿½Ê¼ï¿½ï¿½x ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		x_Quotient = m_charType>>4;//ï¿½ï¿½Ê¼ï¿½ï¿½x ï¿½ï¿½Î»ï¿½ï¿½
 
-		y_Remainder = m_Wide&0xF;//½áÊøµãy ÓàÊýÎ»ÖÃ
-		y_Quotient = m_Wide>>4;//½áÊøµãy ÉÌÎ»ÖÃ
+		y_Remainder = m_Wide&0xF;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½y ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		y_Quotient = m_Wide>>4;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½y ï¿½ï¿½Î»ï¿½ï¿½
 
-		x_Value = 0xFFFF >> x_Remainder;//×óÒÆÓàÊýÎ»
-		y_Value = 0xFFFF << (15- y_Remainder);//ÓÒÒÆÓàÊýÊ£ÓàÎ»
+		x_Value = 0xFFFF >> x_Remainder;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»
+		y_Value = 0xFFFF << (15- y_Remainder);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê£ï¿½ï¿½Î»
 
-		//ÏàµÈ±íÊ¾x yÔÚÍ¬Ò»¸ö×Ö¶ÎÄÚ
+		//ï¿½ï¿½È±ï¿½Ê¾x yï¿½ï¿½Í¬Ò»ï¿½ï¿½ï¿½Ö¶ï¿½ï¿½ï¿½
 		if(x_Quotient == y_Quotient)
 		{
-			z_Value = y_Value &  x_Value;//µÃµ½x yÖ®¼äµÄÌî³äÎ»
-			Buffer_CodeBar[ x_Quotient ] |= z_Value;//µÃµ½Ìî³äµÄÊý¾Ý ÀûÓÃÉÌ×öÆ«ÒÆÁ¿£¬ÓàÊýÔÚÉÌµÄÎ»ÖÃ
+			z_Value = y_Value &  x_Value;//ï¿½Ãµï¿½x yÖ®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»
+			Buffer_CodeBar[ x_Quotient ] |= z_Value;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ìµï¿½Î»ï¿½ï¿½
 
 		}
 		else
 		{
-			//±íÊ¾x y×ø±êÃ»ÓÐÔÚÍ¬Ò»¸ö×Ö¶ÎÄÚ
-			//ÏÈÌî³äx y ÓàÊýËùÔÚ×Ö¶Î
+			//ï¿½ï¿½Ê¾x yï¿½ï¿½ï¿½ï¿½Ã»ï¿½ï¿½ï¿½ï¿½Í¬Ò»ï¿½ï¿½ï¿½Ö¶ï¿½ï¿½ï¿½
+			//ï¿½ï¿½ï¿½ï¿½ï¿½x y ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¶ï¿½
 
-			Buffer_CodeBar[ x_Quotient] |= x_Value;//Ìî³äÆðÊ¼µãx µÄ×Ö¶Î
-			Buffer_CodeBar[ y_Quotient] |= y_Value;//Ìî³ä½áÊøµãy µÄ×Ö¶Î
-			x_Quotient += 1;//Ö¸ÏòÇø¼äÌî³ä×Ö½Ú
+			Buffer_CodeBar[ x_Quotient] |= x_Value;//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½x ï¿½ï¿½ï¿½Ö¶ï¿½
+			Buffer_CodeBar[ y_Quotient] |= y_Value;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½y ï¿½ï¿½ï¿½Ö¶ï¿½
+			x_Quotient += 1;//Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½
 			while(x_Quotient < y_Quotient)
 			{
 				Buffer_CodeBar[ x_Quotient++] = 0xFFFF;
@@ -1933,7 +1933,7 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 		}
 		m_len--;
 	}
-	g_CalcPrintPos = s_PrintParameters.m_positions;//¸øÂúµã
+	g_CalcPrintPos = s_PrintParameters.m_positions;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	if(p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
 	{
 
@@ -1954,7 +1954,7 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 	if(Receive_count != 0)
 	{
 		m_Reg_R0 = (*p_OcAndGDAdr);
-		m_GetData = PrinterCore();//ÆÁ±Îµô»Ø³µ
+		m_GetData = PrinterCore();//ï¿½ï¿½ï¿½Îµï¿½ï¿½Ø³ï¿½
 		if(m_GetData == 0x0D)
 		{
 			com = 0;
@@ -1965,7 +1965,7 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 		}
 		else
 		{
-			//--»¹Ô­½ÓÊÕÊý¾Ý¸öÊý¼ÆÊýÆ÷
+			//--ï¿½ï¿½Ô­ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			__SETPRIMASK();
 			(*p_OcAndGDAdr) = m_Reg_R0;
 			Receive_count++;
@@ -1975,7 +1975,7 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 	}
 	if(Receive_count == 0)
 	{
-		g_CurveCountFlag = 0xAA30;//Èç¹ûÃ»ÓÐÊý¾Ý´òÓ¡»ú½«Êý¾Ý´òÓ¡³öÀ´
+		g_CurveCountFlag = 0xAA30;//ï¿½ï¿½ï¿½Ã»ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 	}
 	g_0D0AFlag = com;
 	if(g_CurveCountFlag < 0xAA18)
@@ -1990,10 +1990,10 @@ unsigned int _Curve_Pro_Order(unsigned short CurOrder)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC36Order
-** Descriptions:       ÉèÖÃÇúÏß×Ô¶¯Á¬½Ó
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô¶ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_23_Order(void)
 {
@@ -2018,10 +2018,10 @@ unsigned int __ESC_23_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC_6F_Order
-** Descriptions:       1B 6E n ÉèÖÃ´òÓ¡»úÔËÐÐËÙ¶È
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 6E n ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ù¶ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_6E_Order(void)
 {
@@ -2030,7 +2030,7 @@ unsigned int __ESC_6E_Order(void)
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_6E Data=%X\r\n",m_GetData);
 #endif	
-	//=0 ±íÊ¾25mm/s !=0 ±íÊ¾ 50mm/s
+	//=0 ï¿½ï¿½Ê¾25mm/s !=0 ï¿½ï¿½Ê¾ 50mm/s
 	i = m_GetData;
 	if(i < 25)
 	{
@@ -2050,10 +2050,10 @@ unsigned int __ESC_6E_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC_6F_Order
-** Descriptions:       1B 6F n ÉèÖÃ´òÓ¡·Ö±æÂÊ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 6F n ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½Ö±ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_6F_Order(void)
 {
@@ -2076,11 +2076,11 @@ unsigned int __ESC_6F_Order(void)
 
 		if(g_PrinterDip == 3)
 		{
-			g_ThType = 0; //Õý³£¼ÓÈÈ·½Ê½
+			g_ThType = 0; //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È·ï¿½Ê½
 		}
 		else
 		{
-			g_ThType = 1;//È«Çø¼ÓÈÈ·½Ê½
+			g_ThType = 1;//È«ï¿½ï¿½ï¿½ï¿½ï¿½È·ï¿½Ê½
 		}
 		p_ListPrease->m_ThType = g_ThType;
 	}
@@ -2089,17 +2089,17 @@ unsigned int __ESC_6F_Order(void)
 
 /*
 *******************************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		ESC * m nL nH d1...dk
-		Ê®Áù½øÖÆÂë	1B 2A m nL nH d1...dk
-		Ê®½øÖÆÂë		27 42 m nL nH d1...dk
-[·¶Î§]	m = 0, 1, 32, 33
-		0 ¡Ü nL ¡Ü 255
-		0 ¡Ü nH ¡Ü 3
-		0 ¡Ü d ¡Ü255
-[ÃèÊö]	Ñ¡ÔñÓÉm Ö¸¶¨µÄÒ»ÖÖÎ»Í¼Ä£Ê½£¬Î»Í¼µãÊýÓÉnL ºÍnH È·¶¨£º
-[×¢ÊÍ]	Èç¹ûmµÄÖµ³¬³ö¹æ¶¨·¶Î§£¬nL ºÍÆäºóµÄÊý¾Ý±»×÷ÎªÆÕÍ¨Êý¾Ý´¦Àí¡£
-		ºáÏò´òÓ¡µãÊýÓÉnLºÍnH¾ö¶¨£¬×ÜµÄµãÊýÎªnL + nH ¡Á 256¡£
-		Î»Í¼³¬³öµ±Ç°ÇøÓòµÄ²¿·Ö±»½Øµô¡£
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC * m nL nH d1...dk
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 2A m nL nH d1...dk
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 42 m nL nH d1...dk
+[ï¿½ï¿½Î§]	m = 0, 1, 32, 33
+		0 ï¿½ï¿½ nL ï¿½ï¿½ 255
+		0 ï¿½ï¿½ nH ï¿½ï¿½ 3
+		0 ï¿½ï¿½ d ï¿½ï¿½255
+[ï¿½ï¿½ï¿½ï¿½]	Ñ¡ï¿½ï¿½ï¿½ï¿½m Ö¸ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½Î»Í¼Ä£Ê½ï¿½ï¿½Î»Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½nL ï¿½ï¿½nH È·ï¿½ï¿½ï¿½ï¿½
+[×¢ï¿½ï¿½]	ï¿½ï¿½ï¿½mï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½ï¿½æ¶¨ï¿½ï¿½Î§ï¿½ï¿½nL ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý±ï¿½ï¿½ï¿½Îªï¿½ï¿½Í¨ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ï¿½ï¿½ï¿½
+		ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½nLï¿½ï¿½nHï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÜµÄµï¿½ï¿½ï¿½ÎªnL + nH ï¿½ï¿½ 256ï¿½ï¿½
+		Î»Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½Ä²ï¿½ï¿½Ö±ï¿½ï¿½Øµï¿½ï¿½ï¿½
 *******************************************************************************************************************
 */
 unsigned int __ESC_2A_Order(void)
@@ -2115,11 +2115,11 @@ unsigned int __ESC_2A_Order(void)
 		return PROCESS_FINISH;
 	}
 	g_finishFlag = PROCESS_CONTINUE;
-	m_charType = PrinterCore();//µÃµ½´òÓ¡·½Ê½
+	m_charType = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê½
 	p_ListPrease->m_PrintLineSpace = 0;
 	p_ListPrease->m_MapFlag = 0xAA;
 	//***********************
-	m_high = (m_charType>> 4)+1;//µÃµ½Í¼ÐÎµÄ¸ß¶È×Ö½Ú
+	m_high = (m_charType>> 4)+1;//ï¿½Ãµï¿½Í¼ï¿½ÎµÄ¸ß¶ï¿½ï¿½Ö½ï¿½
 	if((m_charType & 0x0f) != 0)
 	{
 		m_Wide = 1;
@@ -2128,45 +2128,45 @@ unsigned int __ESC_2A_Order(void)
 	{
 		m_Wide = 2;
 	}
-	//m_Wide = (m_charType & 0x0f)+1;//µÃµ½·Å´óµÄ±¶Êý
+	//m_Wide = (m_charType & 0x0f)+1;//ï¿½Ãµï¿½ï¿½Å´ï¿½Ä±ï¿½ï¿½ï¿½
 	//***********************
-	m_len = PrinterCore();//µÃµ½Í¼ÐÎ³¤¶ÈµÍ8Î»
-	m_GetData = PrinterCore();//µÃµ½Í¼ÐÎ³¤¶È¸ß8Î»
+	m_len = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î³ï¿½ï¿½Èµï¿½8Î»
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î³ï¿½ï¿½È¸ï¿½8Î»
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_2A Data=%X",m_GetData);
 #endif
-	m_len |= ((m_GetData << 8) & 0x300);//µÃµ½Í¼ÐÎµÄ³¤¶È
+	m_len |= ((m_GetData << 8) & 0x300);//ï¿½Ãµï¿½Í¼ï¿½ÎµÄ³ï¿½ï¿½ï¿½
 	//----------------------------
 	if ((m_len * m_Wide) > (m_SaverightPos - g_CalcPrintPos))
 	{
-		m_Reg_R0 = m_SaverightPos - g_CalcPrintPos;//´òÓ¡³¤¶È
-		m_Reg_R0 = (m_Reg_R0 * DiV_config[m_Wide]) >> 16;//µÃµ½ÐÐÊý
+		m_Reg_R0 = m_SaverightPos - g_CalcPrintPos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+		m_Reg_R0 = (m_Reg_R0 * DiV_config[m_Wide]) >> 16;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	else
 	{
 		m_Reg_R0 = m_len;//
 	}
-	g_mapCount = m_len * m_high;//µãÕóÊý¾Ý³¤¶È
+	g_mapCount = m_len * m_high;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý³ï¿½ï¿½ï¿½
 	g_CalcPrintPos += m_Reg_R0 * m_Wide;
 
-	//---Èç¹ûÊÇ24µãÕó¸ß¶È´òÓ¡µÄ³¤¶ÈÓ¦¸ÃÒª³ËÒÔ3----------------------------------
+	//---ï¿½ï¿½ï¿½ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ß¶È´ï¿½Ó¡ï¿½Ä³ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½3----------------------------------
 	//**************************************************************************
 	*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-	*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-	//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-	*p_ListDataDot++ = (m_Reg_R0 << 4) | m_Wide;//×Ö·û¿í¶È·Å´ó
-	*p_ListDataDot++ = ((m_high*8) << 4) | 1;//Í¼ÐÎµÄ¸ß¶È²»·¢Éú±ä»¯
+	*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+	//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+	*p_ListDataDot++ = (m_Reg_R0 << 4) | m_Wide;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+	*p_ListDataDot++ = ((m_high*8) << 4) | 1;//Í¼ï¿½ÎµÄ¸ß¶È²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ä»¯
 	//-------------
 	if ((g_CalcPrintPos + s_PrintParameters.m_CharSpace) <= m_SaverightPos)
 	{
-		*p_ListDataDot++ = m_UPDown | s_PrintParameters.m_CharSpace;//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown | s_PrintParameters.m_CharSpace;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CalcPrintPos += s_PrintParameters.m_CharSpace;
 	}
 	else
 	{
 		//m_ProcessFlag = PROCESS_FINISH;
 		g_finishFlag = 	PROCESS_FINISH;
-		*p_ListDataDot++ = m_UPDown |(m_SaverightPos - g_CalcPrintPos);//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown |(m_SaverightPos - g_CalcPrintPos);//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CalcPrintPos = m_SaverightPos;
 	}
 	if (p_ListPrease->m_PrintLineHigh < (m_high*8) )
@@ -2176,7 +2176,7 @@ unsigned int __ESC_2A_Order(void)
 	//**************************************************************************
 	if (p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
 	{
-	//**********************Ì¨Ðò*******************************
+	//**********************Ì¨ï¿½ï¿½*******************************
 		if (m_high >1)
 		{
 			MAPDot24NOR(m_Reg_R0);
@@ -2188,7 +2188,7 @@ unsigned int __ESC_2A_Order(void)
 	}
 	else
 	{
-	//**********************Ãæ°åÐò*******************************
+	//**********************ï¿½ï¿½ï¿½ï¿½ï¿½*******************************
 		if (m_high >1)
 		{
 			MAPDot24FX(m_Reg_R0);
@@ -2210,14 +2210,14 @@ unsigned int __ESC_2A_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       __ESC_4D_Order
-** Descriptions:       1B 4D Ñ¡Ôñ×Ö·û
-[¸ñÊ½] ASCII Âë ESC M n 
-Ê®Áù½øÖÆÂë 1B 4D n 
-Ê®½øÖÆÂë 27 77 n 
-[·¶Î§] n = 0, 1, 48, 49 
-[ÃèÊö] Ñ¡Ôñ×ÖÌån 
-¹¦ÄÜ 0,48 Ñ¡Ôñ±ê×¼ ASCII Âë×ÖÌå(12 ¡Á 24) 
-1,49 Ñ¡ÔñÑ¹Ëõ ASCII Âë×ÖÌå(9 ¡Á 17)
+** Descriptions:       1B 4D Ñ¡ï¿½ï¿½ï¿½Ö·ï¿½
+[ï¿½ï¿½Ê½] ASCII ï¿½ï¿½ ESC M n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 1B 4D n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 27 77 n 
+[ï¿½ï¿½Î§] n = 0, 1, 48, 49 
+[ï¿½ï¿½ï¿½ï¿½] Ñ¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½n 
+ï¿½ï¿½ï¿½ï¿½ 0,48 Ñ¡ï¿½ï¿½ï¿½×¼ ASCII ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(12 ï¿½ï¿½ 24) 
+1,49 Ñ¡ï¿½ï¿½Ñ¹ï¿½ï¿½ ASCII ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(9 ï¿½ï¿½ 17)
 *********************************************************************************************************/
 
 unsigned int __ESC_4D_Order(void)
@@ -2231,10 +2231,10 @@ unsigned int __ESC_4D_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       __ESC4BOrder
-** Descriptions:       1B 4B ´òÓ¡Í¼ÐÎ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 4B ï¿½ï¿½Ó¡Í¼ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_4B_Order(void)
 {
@@ -2246,48 +2246,48 @@ unsigned int __ESC_4B_Order(void)
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-		return PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		return PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
  	g_finishFlag = PROCESS_CONTINUE;
 	//***********************
-	m_high = 1;//µÃµ½Í¼ÐÎµÄ¸ß¶È×Ö½Ú
-	m_Wide = s_PrintParameters.m_HoriZoomOut;//µÃµ½·Å´óµÄ±¶Êý
+	m_high = 1;//ï¿½Ãµï¿½Í¼ï¿½ÎµÄ¸ß¶ï¿½ï¿½Ö½ï¿½
+	m_Wide = s_PrintParameters.m_HoriZoomOut;//ï¿½Ãµï¿½ï¿½Å´ï¿½Ä±ï¿½ï¿½ï¿½
 	//***********************
-	m_len = PrinterCore();//µÃµ½Í¼ÐÎ³¤¶ÈµÍ8Î»
-	m_GetData = PrinterCore();//µÃµ½Í¼ÐÎ³¤¶È¸ß8Î»
+	m_len = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î³ï¿½ï¿½Èµï¿½8Î»
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î³ï¿½ï¿½È¸ï¿½8Î»
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_4B Data=%X",m_GetData);
 #endif
-	m_len |= ((m_GetData << 8) & 0x300);//µÃµ½Í¼ÐÎµÄ³¤¶È
+	m_len |= ((m_GetData << 8) & 0x300);//ï¿½Ãµï¿½Í¼ï¿½ÎµÄ³ï¿½ï¿½ï¿½
 	//----------------------------
 	if ((m_len * m_Wide) > (m_SaverightPos - g_CalcPrintPos))
 	{
-		m_Reg_R0 = m_SaverightPos - g_CalcPrintPos;//´òÓ¡³¤¶È
-		m_Reg_R0 = (m_Reg_R0 * DiV_config[m_Wide]) >> 16;//µÃµ½ÐÐÊý
+		m_Reg_R0 = m_SaverightPos - g_CalcPrintPos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+		m_Reg_R0 = (m_Reg_R0 * DiV_config[m_Wide]) >> 16;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	else
 	{
 		m_Reg_R0 = m_len;//
 	}
-	g_mapCount = m_len;//µãÕóÊý¾Ý³¤¶È
+	g_mapCount = m_len;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý³ï¿½ï¿½ï¿½
 	g_CalcPrintPos += m_Reg_R0 * m_Wide;
-	//---Èç¹ûÊÇ24µãÕó¸ß¶È´òÓ¡µÄ³¤¶ÈÓ¦¸ÃÒª³ËÒÔ3----------------------------------
+	//---ï¿½ï¿½ï¿½ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ß¶È´ï¿½Ó¡ï¿½Ä³ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½3----------------------------------
 	//**************************************************************************
 	*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-	*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-	//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-	*p_ListDataDot++ = (m_Reg_R0 << 4) | m_Wide;//×Ö·û¿í¶È·Å´ó
-	*p_ListDataDot++ =  0x80 | s_PrintParameters.m_VertZoomOut;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+	*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+	//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+	*p_ListDataDot++ = (m_Reg_R0 << 4) | m_Wide;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+	*p_ListDataDot++ =  0x80 | s_PrintParameters.m_VertZoomOut;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 	//-------------
 	if ((g_CalcPrintPos + s_PrintParameters.m_CharSpace) <= m_SaverightPos)
 	{
-		*p_ListDataDot++ = m_UPDown | s_PrintParameters.m_CharSpace;//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown | s_PrintParameters.m_CharSpace;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CalcPrintPos += s_PrintParameters.m_CharSpace;
 	}
 	else
 	{
 		g_finishFlag = PROCESS_FINISH;
-		*p_ListDataDot++ = m_UPDown |(m_SaverightPos - g_CalcPrintPos);//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown |(m_SaverightPos - g_CalcPrintPos);//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CalcPrintPos = m_SaverightPos;
 	}
 	if (p_ListPrease->m_PrintLineHigh < (m_high*8*s_PrintParameters.m_VertZoomOut) )
@@ -2297,13 +2297,13 @@ unsigned int __ESC_4B_Order(void)
 	//********************************************************
 	if (p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
 	{
-	//**********************Ì¨Ðò*******************************
+	//**********************Ì¨ï¿½ï¿½*******************************
 		MAPDot8NOR(m_Reg_R0);
 		//MAPDot8FX(m_Reg_R0);
 	}
 	else
 	{
-	//**********************Ãæ°åÐò*******************************
+	//**********************ï¿½ï¿½ï¿½ï¿½ï¿½*******************************
 		MAPDot8FX(m_Reg_R0);
 	}
 	while(g_mapCount > 0)
@@ -2316,28 +2316,28 @@ unsigned int __ESC_4B_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC36Order
-** Descriptions:       ´òÓ¡Ð¡×Ö·û¼¯
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡Ð¡ï¿½Ö·ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_36_Order(void)
 {
-	s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ÈÏÎª0±íÊ¾´òÓ¡µÄÊÇºº×Ö,Ð¡ÓÚ80µÄ±íÊ¾´òÓ¡µÄÊÇ×Ö·û
-	s_PrintParameters.m_Charlist = 1;//Ä¬ÈÏ´òÓ¡×Ö·û¼¯1
+	s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½,Ð¡ï¿½ï¿½80ï¿½Ä±ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+	s_PrintParameters.m_Charlist = 1;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½ï¿½ï¿½1
 	return PROCESS_CONTINUE;
 }
 /*********************************************************************************************************
 ** Function name:       __ESC37Order
-** Descriptions:       ´òÓ¡Ð¡×Ö·û¼¯
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡Ð¡ï¿½Ö·ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_37_Order(void)
 {
-//	s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ÈÏÎª0±íÊ¾´òÓ¡µÄÊÇºº×Ö,Ð¡ÓÚ80µÄ±íÊ¾´òÓ¡µÄÊÇ×Ö·û
-//	s_PrintParameters.m_Charlist = 2;//Ä¬ÈÏ´òÓ¡×Ö·û¼¯1
+//	s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½,Ð¡ï¿½ï¿½80ï¿½Ä±ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+//	s_PrintParameters.m_Charlist = 2;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½ï¿½ï¿½1
 	PrinterCore();
 	PrinterCore();
 	PrinterCore();
@@ -2346,16 +2346,16 @@ unsigned int __ESC_37_Order(void)
 /*********************************************************************************************************
 ** Function name:       __ESC39Order
 ** Descriptions:       
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-Ê®Áù½øÖÆ £º1B 39 n
-Ñ¡Ôñ´òÓ¡»úË«×Ö½Ú±àÂë 
-µ±n=0 Ê±£¬Ñ¡ÔñGBK±àÂë 
-µ±n=1 Ê±£¬Ñ¡ÔñUTF8±àÂë 
-µ±n=3 Ê±£¬Ñ¡ÔñBIG5±àÂë 
-µ±n=4 Ê±£¬Ñ¡ÔñShift-JIS±àÂë 
-µ±n=5 Ê±£¬Ñ¡ÔñEUC-KR±àÂë
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½1B 39 n
+Ñ¡ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ë«ï¿½Ö½Ú±ï¿½ï¿½ï¿½ 
+ï¿½ï¿½n=0 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½GBKï¿½ï¿½ï¿½ï¿½ 
+ï¿½ï¿½n=1 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½UTF8ï¿½ï¿½ï¿½ï¿½ 
+ï¿½ï¿½n=3 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½BIG5ï¿½ï¿½ï¿½ï¿½ 
+ï¿½ï¿½n=4 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½Shift-JISï¿½ï¿½ï¿½ï¿½ 
+ï¿½ï¿½n=5 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½EUC-KRï¿½ï¿½ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_39_Order(void)
 {
@@ -2368,10 +2368,10 @@ unsigned int __ESC_39_Order(void)
 }
 /*********************************************************************************************************
   ** Function name:       __FF_Order
-  ** Descriptions:       ºÚ±ê¶¨Î»
-  ** input parameters:    ÎÞ
-  ** output parameters:   ÎÞ
-  ** Returned value:      ÎÞ
+  ** Descriptions:       ï¿½Ú±ê¶¨Î»
+  ** input parameters:    ï¿½ï¿½
+  ** output parameters:   ï¿½ï¿½
+  ** Returned value:      ï¿½ï¿½
   *********************************************************************************************************/
 unsigned int __ESC_38_Order(void)
  {
@@ -2382,8 +2382,8 @@ unsigned int __ESC_38_Order(void)
  		s_PrintParameters.m_ChineseCharType = TYPE_CHIN24X24;
  		return PROCESS_CONTINUE;
  	}
- 	//m_Reg_R0 = g_Order_count;//Ô¤ÏÈ±£´æÒ»ÏÂÈ¡ÃüÁî¼ÆÊýÆ÷Î»ÖÃ
- 	m_Reg_R0 = (*p_OcAndGDAdr);//Ô¤ÏÈ±£´æÒ»ÏÂÈ¡ÃüÁî¼ÆÊýÆ÷Î»ÖÃ
+ 	//m_Reg_R0 = g_Order_count;//Ô¤ï¿½È±ï¿½ï¿½ï¿½Ò»ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+ 	m_Reg_R0 = (*p_OcAndGDAdr);//Ô¤ï¿½È±ï¿½ï¿½ï¿½Ò»ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
  	m_GetData =  PrinterCore();
  	if(m_GetData > 7)
  	{
@@ -2399,13 +2399,13 @@ unsigned int __ESC_38_Order(void)
 		m_GetData &= 7;
 		if(m_GetData < 6)
 		{
-			//Ð¡ÓÚ6±íÊ¾´òÓ¡µÄÊÇºº×Ö
+			//Ð¡ï¿½ï¿½6ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½
 			s_PrintParameters.m_CharType = TYPE_CHINESE;
 			s_PrintParameters.m_ChineseCharType = TYPE_CHIN16X16 + m_GetData;
 		}
 		else
 		{
-			//´óÓÚµÈÓÚ6±ê´òÓ¡µÄASC×Ö·û
+			//ï¿½ï¿½ï¿½Úµï¿½ï¿½ï¿½6ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ASCï¿½Ö·ï¿½
 			s_PrintParameters.m_CharType = TYPE_ENGLISH;
 			s_PrintParameters.m_CharRepertoire = TYPE_CHIN16X16 + m_GetData;
 		}
@@ -2419,10 +2419,10 @@ unsigned int __ESC_38_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       __ESC63Order
-** Descriptions:       1B 63 ÉèÖÃÕý·´Ïò
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 63 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_63_Order(void)   //Reads incoming command data from the printer buffer Interprets it & Sets the print direction (Forward or Reverse)
 {
@@ -2459,7 +2459,7 @@ unsigned int __ESC_63_Order(void)   //Reads incoming command data from the print
 		if(g_CalcPrintPos == g_SavePrintPos)
 		{
 			p_ListPrease->m_PrintDir = s_PrintParameters.m_PrintDir;
-			return PROCESS_START;//Ìø×ªµ½ProcessStart
+			return PROCESS_START;//ï¿½ï¿½×ªï¿½ï¿½ProcessStart
 		}
 	}
 	return PROCESS_CONTINUE;
@@ -2467,21 +2467,21 @@ unsigned int __ESC_63_Order(void)   //Reads incoming command data from the print
 
 /*
 *******************************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		ESC J n
-		Ê®Áù½øÖÆÂë	1B 4A n
-		Ê®½øÖÆÂë		27 74 n
-[·¶Î§]	0 ¡Ün ¡Ü 255
-[ÃèÊö]	´òÓ¡»º³åÇøÊý¾Ý²¢×ßÖ½[ n ¡Á ×ÝÏò»òºáÏòÒÆ¶¯µ¥Î»] Ó¢´ç¡£
-[×¢ÊÍ]	´òÓ¡½áÊøºó£¬½«µ±Ç°´òÓ¡Î»ÖÃÖÃÓÚÐÐÊ×¡£
-		×ßÖ½¾àÀë²»ÊÜESC 2 »òESC 3ÃüÁîÉèÖÃµÄÓ°Ïì¡£
-		ºáÏòºÍ×ÝÏòÒÆ¶¯µ¥Î»ÓÉGS PÉè¶¨¡£
-		±ê×¼Ä£Ê½ÏÂ£¬Ê¹ÓÃ×ÝÏòÒÆ¶¯µ¥Î»¡£
-		ÔÚÒ³Ä£Ê½ÏÂ£¬¸ù¾Ý´òÓ¡ÇøÓòµÄ·½ÏòºÍ´òÓ¡ÆðÊ¼Î»ÖÃÀ´Ñ¡ÔñÊ¹ÓÃ×ÝÏòÒÆ¶¯µ¥Î»»òºáÏò
-		ÒÆ¶¯µ¥Î»£¬ÆäÑ¡Ôñ·½Ê½ÈçÏÂ£º
-		1¡¢µ±´òÓ¡ÆðÊ¼Î»ÖÃÓÉESC TÉèÖÃÎª´òÓ¡ÇøÓòµÄ×óÉÏ½Ç»òÓÒÏÂ½ÇÊ±£¬Ê¹ÓÃ×ÝÏòÒÆ¶¯µ¥Î»£»
-		2¡¢µ±´òÓ¡ÆðÊ¼Î»ÖÃÓÉESC TÉèÖÃÎª´òÓ¡ÇøÓòµÄ×óÏÂ½Ç»òÓÒÉÏ½ÇÊ±£¬Ê¹ÓÃºáÏòÒÆ¶¯µ¥Î»£»
-		×î´ó×ßÖ½¾àÀëÊÇ956 mm¡£Èç¹û³¬³öÕâ¸ö¾àÀë£¬È¡×î´ó¾àÀë¡£
-[²Î¿¼] GS P
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC J n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 4A n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 74 n
+[ï¿½ï¿½Î§]	0 ï¿½ï¿½n ï¿½ï¿½ 255
+[ï¿½ï¿½ï¿½ï¿½]	ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý²ï¿½ï¿½ï¿½Ö½[ n ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»] Ó¢ï¿½ç¡£
+[×¢ï¿½ï¿½]	ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ó£¬½ï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×¡ï¿½
+		ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ë²»ï¿½ï¿½ESC 2 ï¿½ï¿½ESC 3ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½Ó°ï¿½ì¡£
+		ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½GS Pï¿½è¶¨ï¿½ï¿½
+		ï¿½ï¿½×¼Ä£Ê½ï¿½Â£ï¿½Ê¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		ï¿½ï¿½Ò³Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ä·ï¿½ï¿½ï¿½Í´ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½Ê¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½
+		ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½Ê½ï¿½ï¿½ï¿½Â£ï¿½
+		1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ESC Tï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ï½Ç»ï¿½ï¿½ï¿½ï¿½Â½ï¿½Ê±ï¿½ï¿½Ê¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		2ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ESC Tï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Â½Ç»ï¿½ï¿½ï¿½ï¿½Ï½ï¿½Ê±ï¿½ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+		ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½956 mmï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ë£¬È¡ï¿½ï¿½ï¿½ï¿½ï¿½ë¡£
+[ï¿½Î¿ï¿½] GS P
 *******************************************************************************************************************
 */
 unsigned int __ESC_4A_Order(void)
@@ -2494,7 +2494,7 @@ unsigned int __ESC_4A_Order(void)
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-		return PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		return PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 	}
 	g_finishFlag = PROCESS_CONTINUE;
@@ -2513,8 +2513,8 @@ unsigned int __ESC_4A_Order(void)
 	}
 	if(m_GetData != 0)
 	{
-		p_ListPrease->m_PrintLineHigh = m_GetData;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
-		g_finishFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		p_ListPrease->m_PrintLineHigh = m_GetData;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
+		g_finishFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 	}
 	return g_finishFlag;
@@ -2522,15 +2522,15 @@ unsigned int __ESC_4A_Order(void)
 
 /*
 *******************************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		ESC d n
-		Ê®Áù½øÖÆÂë	1B 64 n
-		Ê®½øÖÆÂë		27 100 n
-[·¶Î§]	0 ¡Ün ¡Ü 255
-[ÃèÊö]	´òÓ¡»º³åÇøÀïµÄÊý¾Ý²¢ÏòÇ°×ßÖ½nÐÐ£¨×Ö·ûÐÐ£©¡£
-[×¢ÊÍ]	¸ÃÃüÁî½«´òÓ¡»úµÄ´òÓ¡ÆðÊ¼Î»ÖÃÉèÖÃÔÚÐÐÊ×¡£
-		¸ÃÃüÁî²»Ó°ÏìÓÉESC 2 »òESC 3ÉèÖÃµÄÐÐ¼ä¾à¡£
-		×î´ó×ßÖ½¾àÀëÎª1016 mm£¬µ±ËùÉèµÄÖµ´óÓÚ1016 mmÊ±£¬È¡×î´óÖµ¡£
-[²Î¿¼] ESC 2, ESC 3
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC d n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 64 n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 100 n
+[ï¿½ï¿½Î§]	0 ï¿½ï¿½n ï¿½ï¿½ 255
+[ï¿½ï¿½ï¿½ï¿½]	ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý²ï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ö½nï¿½Ð£ï¿½ï¿½Ö·ï¿½ï¿½Ð£ï¿½ï¿½ï¿½
+[×¢ï¿½ï¿½]	ï¿½ï¿½ï¿½ï¿½ï¿½î½«ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ä´ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×¡ï¿½
+		ï¿½ï¿½ï¿½ï¿½ï¿½î²»Ó°ï¿½ï¿½ï¿½ï¿½ESC 2 ï¿½ï¿½ESC 3ï¿½ï¿½ï¿½Ãµï¿½ï¿½Ð¼ï¿½à¡£
+		ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½Îª1016 mmï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½1016 mmÊ±ï¿½ï¿½È¡ï¿½ï¿½ï¿½Öµï¿½ï¿½
+[ï¿½Î¿ï¿½] ESC 2, ESC 3
 *******************************************************************************************************************
 */
 unsigned int __ESC_64_Order(void)
@@ -2542,7 +2542,7 @@ unsigned int __ESC_64_Order(void)
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-		return PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		return PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	g_finishFlag = PROCESS_CONTINUE;
 	m_GetData =  PrinterCore();
@@ -2551,8 +2551,8 @@ unsigned int __ESC_64_Order(void)
 #endif
 	if (m_GetData != 0)
 	{
-		p_ListPrease->m_PrintLineHigh = m_GetData * g_0D0AHigh;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
-		g_finishFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		p_ListPrease->m_PrintLineHigh = m_GetData * g_0D0AHigh;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
+		g_finishFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 #ifdef DEBUG_CODE_L1
     MyPrintf("ESC_64_g_finishFlag=%X\r\n",g_finishFlag);
@@ -2562,10 +2562,10 @@ unsigned int __ESC_64_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       __ESC64Order
-** Descriptions:       //1B 66 n m ´òÓ¡¿Õ¸ñ»ò¿ÕÐÐ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       //1B 66 n m ï¿½ï¿½Ó¡ï¿½Õ¸ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_66_Order(void)
 {
@@ -2583,13 +2583,13 @@ unsigned int __ESC_66_Order(void)
 			//g_Order_count = m_OrderSave ;
 			(*p_OcAndGDAdr) = m_OrderSave;
 			__RESETPRIMASK();
-			return PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+			return PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 		m_GetData =  PrinterCore();
 		if (m_GetData != 0)
 		{
-			p_ListPrease->m_PrintLineHigh = m_GetData * g_0D0AHigh;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
-			return PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+			p_ListPrease->m_PrintLineHigh = m_GetData * g_0D0AHigh;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
+			return PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 		}
 	}
@@ -2598,15 +2598,15 @@ unsigned int __ESC_66_Order(void)
 		m_GetData =  PrinterCore();
 		if (m_GetData != 0)
 		{
-			m_GetData = (g_HTCharSpace + s_PrintParameters.m_CharSpace) * m_GetData;//µÃµ½¿Õ¸ñµÄ¿í¶È
+			m_GetData = (g_HTCharSpace + s_PrintParameters.m_CharSpace) * m_GetData;//ï¿½Ãµï¿½ï¿½Õ¸ï¿½Ä¿ï¿½ï¿½ï¿½
 			if((g_CalcPrintPos + m_GetData)  >= m_SaverightPos)
 			{
-				g_finishFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+				g_finishFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			}
 			else
 			{
 				*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-				*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+				*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 				*p_ListDataDot++ = m_GetData;
 				g_CalcPrintPos += m_GetData;
 			}
@@ -2640,7 +2640,7 @@ unsigned int __ESC_69_Order(void)
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-		return PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		return PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}	
 	
 	if(g_PaperType)
@@ -2649,7 +2649,7 @@ unsigned int __ESC_69_Order(void)
 	}
 while(s_PrinterMOTOPar.m_StopPrint != ENABLE_VAR);
 	p_ListPrease->m_LeftFreeDot = 0;
-	p_ListPrease->m_PrintLineHigh = 800;//ÍùÇ°×ß10cm
+	p_ListPrease->m_PrintLineHigh = 800;//ï¿½ï¿½Ç°ï¿½ï¿½10cm
 	p_ListPrease->m_LableStopFlag = 0xA5A1;
 
 	return PROCESS_FINISH;
@@ -2657,10 +2657,10 @@ while(s_PrinterMOTOPar.m_StopPrint != ENABLE_VAR);
 
 /*********************************************************************************************************
 ** Function name:       __ESC6COrder
-** Descriptions:       1B 6C n ÉèÖÃ×óÏÞ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 6C n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_6C_Order(void)
 {
@@ -2677,7 +2677,7 @@ unsigned int __ESC_6C_Order(void)
 			g_SavePrintPos = s_PrintParameters.m_Liftpos;
 
 			p_ListPrease->m_LeftFreeDot = s_PrintParameters.m_Liftpos;
-			g_CalcPrintPos = s_PrintParameters.m_Liftpos;//´òÓ¡Êý¾ÝµÄÆðÊ¼Î»ÖÃ
+			g_CalcPrintPos = s_PrintParameters.m_Liftpos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 			g_SavePrintPos = g_CalcPrintPos;
 
 		}
@@ -2685,7 +2685,7 @@ unsigned int __ESC_6C_Order(void)
 		{
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+			*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 			*p_ListDataDot++ = m_GetData - g_CalcPrintPos;
 			g_CalcPrintPos = s_PrintParameters.m_Liftpos;
 		}
@@ -2694,10 +2694,10 @@ unsigned int __ESC_6C_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC51Order
-** Descriptions:       1B 51 n ÓÒÏÞ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 51 n ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_51_Order(void)
 {
@@ -2722,10 +2722,10 @@ unsigned int __ESC_51_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC_31_Order
-** Descriptions:       1B 31 n ÐÐ¼ä¾à
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 31 n ï¿½Ð¼ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_31_Order(void)
 {
@@ -2742,10 +2742,10 @@ unsigned int __ESC_31_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC_55_Order
-** Descriptions:       1B 55 n ºáÏò·Å´ó
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 55 n ï¿½ï¿½ï¿½ï¿½Å´ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_55_Order(void)
 {
@@ -2761,10 +2761,10 @@ unsigned int __ESC_55_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       __ESC_56_Order
-** Descriptions:       1B 56 n ×ÝÏò·Å´ó
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 56 n ï¿½ï¿½ï¿½ï¿½Å´ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 
 unsigned int __ESC_56_Order(void)
@@ -2793,25 +2793,25 @@ unsigned int __ESC_56_Order(void)
 
 
 /*
-¸ñÊ½£ºASCII£º ESC V n1 n2 data.1¡«data.n2
-10 ½øÖÆ£º 27 86 n1 n2 data.1¡«data.n2
-16 ½øÖÆ£º 1B 56 n1 n2 data.1¡«data.n2
-n1: ×îµÍÁ½Î»ÓÐÐ§£¬
-n1.0=1 Ê±£¬´òÓ¡»ú±¶¸ß´òÓ¡µ±Ç°Í¼ÐÎ
-n1.0=0 Ê±£¬´òÓ¡»úÒÔÕý³£¸ß¶È´òÓ¡µ±Ç°Í¼ÐÎ
-n1.1=1 Ê±£¬´òÓ¡»ú±¶¿í´òÓ¡µ±Ç°Í¼ÐÎ
-n1.1=0 Ê±£¬´òÓ¡»úÒÔÕý³£¿í¶È´òÓ¡µ±Ç°Í¼ÐÎ
-n2:Ã¿Ò»µãÐÐ·¢ËÍÊý¾ÝµÄ×Ö½ÚÊý¡£Õý³£¿í¶È´òÓ¡Ê±£¬n2
-×î´ó¿ÉÈ¡ 72£¨´òÂúÒ»µãÐÐÎª 576 ¸öµã£¬Ã¿ 8 ¸öµãÒ»¸ö
-×Ö½Ú£¬8*72£©£¬±¶¿í´òÓ¡Ê± n2 ×î´óÈ¡ 36.
-Data.1~data.n2£ºn2 ¸ö×Ö½ÚÍ¼ÐÎÊý¾Ý¡£
-¸ÃÖ¸ÁîÊÇÍê³ÉË®Æ½Ò»µãÐÐÍ¼ÐÎÊý¾Ý´òÓ¡£¬¿ÉÒÔÍê³ÉÒº¾§
-ÆÁ¿½±´´òÓ¡¡£
+ï¿½ï¿½Ê½ï¿½ï¿½ASCIIï¿½ï¿½ ESC V n1 n2 data.1ï¿½ï¿½data.n2
+10 ï¿½ï¿½ï¿½Æ£ï¿½ 27 86 n1 n2 data.1ï¿½ï¿½data.n2
+16 ï¿½ï¿½ï¿½Æ£ï¿½ 1B 56 n1 n2 data.1ï¿½ï¿½data.n2
+n1: ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½Ð§ï¿½ï¿½
+n1.0=1 Ê±ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ß´ï¿½Ó¡ï¿½ï¿½Ç°Í¼ï¿½ï¿½
+n1.0=0 Ê±ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ß¶È´ï¿½Ó¡ï¿½ï¿½Ç°Í¼ï¿½ï¿½
+n1.1=1 Ê±ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ç°Í¼ï¿½ï¿½
+n1.1=0 Ê±ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È´ï¿½Ó¡ï¿½ï¿½Ç°Í¼ï¿½ï¿½
+n2:Ã¿Ò»ï¿½ï¿½ï¿½Ð·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È´ï¿½Ó¡Ê±ï¿½ï¿½n2
+ï¿½ï¿½ï¿½ï¿½È¡ 72ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½Îª 576 ï¿½ï¿½ï¿½ã£¬Ã¿ 8 ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½
+ï¿½Ö½Ú£ï¿½8*72ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Ê± n2 ï¿½ï¿½ï¿½È¡ 36.
+Data.1~data.n2ï¿½ï¿½n2 ï¿½ï¿½ï¿½Ö½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½Ý¡ï¿½
+ï¿½ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë®Æ½Ò»ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Òºï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½
 
 
-·¢
+ï¿½ï¿½
 1F 28 63 0A 00 1B 40 32 9A 01 00 C4 8F 1B 40
-ÊÕ
+ï¿½ï¿½
 53 E7 3D 08 30 96 01 26 
 53 00 00 00 00 07 05 51
 
@@ -2885,14 +2885,14 @@ unsigned int __US_28_Order(void)
 	unsigned char mbuffer[128];
 	if(g_CurveCountFlag == 0)
 	{
-		if (g_CalcPrintPos > g_SavePrintPos)////ÅÐ¶ÏÊÇ·ñ´óÓÚÆðÊ¼Î»ÖÃ
+		if (g_CalcPrintPos > g_SavePrintPos)////ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 		{
 			__SETPRIMASK();
 			Receive_count += 2;
 			//g_Order_count = m_OrderSave ;
 			(*p_OcAndGDAdr) = m_OrderSave;
 			__RESETPRIMASK();
-			//m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+			//m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			return PROCESS_FINISH;
 		}
 	}
@@ -2993,8 +2993,8 @@ unsigned int __US_28_Order(void)
 	{
 		return PROCESS_CONTINUE;
 	}
-	m_len = PrinterCore();//µÃµ½Ò»ÐÐ×Ö½Ú¸öÊý
-	m_len |= PrinterCore()<< 8;//µÃµ½³¤¶È
+	m_len = PrinterCore();//ï¿½Ãµï¿½Ò»ï¿½ï¿½ï¿½Ö½Ú¸ï¿½ï¿½ï¿½
+	m_len |= PrinterCore()<< 8;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 
 //	m_vvalue = 1;
 //	m_Hvalue = 1;
@@ -3046,28 +3046,28 @@ unsigned int __US_28_Order(void)
 	{
 
 		*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-		p_MapCurListDataDot = p_ListDataDot;//µÃµ½Êý¾Ý´æ·ÅµÄÊ×µØÖ·
+		p_MapCurListDataDot = p_ListDataDot;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½ï¿½×µï¿½Ö·
 
-		*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-		//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-		*p_ListDataDot++ = ( PRINT_HEAD_LENGTH << 4) | 1;//×Ö·û¿í¶È·Å´ó
-		*p_ListDataDot++ =  0x80 | 1;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+		*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+		//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+		*p_ListDataDot++ = ( PRINT_HEAD_LENGTH << 4) | 1;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+		*p_ListDataDot++ =  0x80 | 1;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 		//-------------
-		*p_ListDataDot++ = 0 ;//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = 0 ;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CurveCountFlag = 0xAA00;
 	}
 	p_ListPrease->m_PrintLineSpace = 0;
-	g_CurveCountFlag++;//ÐÐ¼ÆÊýÆ÷¼ÓÒ»
-	p_ListPrease->m_PrintLineHigh = (g_CurveCountFlag & 0xff)*1;//ÉèÖÃÒ»ÐÐµÄ¸ß¶È
+	g_CurveCountFlag++;//ï¿½Ð¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»
+	p_ListPrease->m_PrintLineHigh = (g_CurveCountFlag & 0xff)*1;//ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½
 
 	p_ListDataDot = p_MapCurListDataDot + 2;
-	*p_ListDataDot = ((g_CurveCountFlag & 0xff) << 4) | 1;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+	*p_ListDataDot = ((g_CurveCountFlag & 0xff) << 4) | 1;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 
-	p_ListDataDot = p_MapCurListDataDot + ((g_CurveCountFlag & 0xFF) - 1)*BUFFER_SHORT_LENGTH + 4;//µÃµ½Êý¾Ý´æ·ÅµÄÊ×µØÖ·
+	p_ListDataDot = p_MapCurListDataDot + ((g_CurveCountFlag & 0xFF) - 1)*BUFFER_SHORT_LENGTH + 4;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½ï¿½×µï¿½Ö·
 
 
 
-	g_CalcPrintPos = s_PrintParameters.m_positions;//¸øÂúµã
+	g_CalcPrintPos = s_PrintParameters.m_positions;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 	for (i=0;i<BUFFER_SHORT_LENGTH;i++)
 	{
@@ -3088,10 +3088,10 @@ unsigned int __US_28_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __ESC_57_Order(void)
-** Descriptions:       1B 57 n ºá×ÝÏò·Å´ó
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 57 n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_57_Order(void)
 {
@@ -3109,10 +3109,10 @@ unsigned int __ESC_57_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_58_Order(void)
-** Descriptions:       1B 58 n ºá×ÝÏò²»Í¬·Å´ó
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 58 n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í¬ï¿½Å´ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_58_Order(void)
 {
@@ -3134,21 +3134,21 @@ unsigned int __ESC_58_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __ESC_5C_Order(void)
-** Descriptions:      1B 5C  nL nH ÒÔºáÏò»ò×ÝÏòÒÆ¶¯µ¥Î»ÉèÖÃºáÏòÏà¶ÔÎ»ÒÆ¡£
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-[¸ñÊ½] ASCII Âë ESC \ nL nH 
-Ê®Áù½øÖÆÂë 1B 5C nL nH 
-Ê®½øÖÆÂë 27 92 nL nH 
-[·¶Î§] 0 ¡Ü nl ¡Ü 255£¬0 ¡Ü nH ¡Ü 255 
-[ÃèÊö] ÒÔºáÏò»ò×ÝÏòÒÆ¶¯µ¥Î»ÉèÖÃºáÏòÏà¶ÔÎ»ÒÆ¡£
-¸ÃÃüÁî½«´òÓ¡Î»ÖÃÉèÖÃµ½¾àµ±Ç°Î»ÖÃ[(nL + nH ¡Á 256) ¡Á ºáÏò»ò×ÝÏòÒÆ¶¯µ¥ Î»]´¦¡£
-[×¢ÊÍ] ? ³¬³ö¿É´òÓ¡ÇøÓòµÄÉèÖÃ½«±»ºöÂÔ¡£ 
-µ±´òÓ¡Î»ÖÃÏòÓÒÒÆ¶¯Ê±£ºnL + nH ¡Á 256 = N¡£ 
-µ±´òÓ¡Î»ÖÃÏò×óÒÆ¶¯Ê±²ÉÓÃ²¹Âë£ºnL + nH ¡Á 256 = 65536 - N¡£
-´òÓ¡ÆðÊ¼Î»ÖÃ´Óµ±Ç°Î»ÖÃÒÆ¶¯µ½[N ¡Á ºáÏòÒÆ¶¯µ¥Î»»òÕß×ÝÏòÒÆ¶¯µ¥Î»]¡£ 
-ºáÏòºÍ×ÝÏòÒÆ¶¯µ¥Î»ÓÉ GS P ÃüÁîÉèÖÃ¡£ ? ÔÚ±ê×¼Ä£Ê½ÏÂ£¬Ê¹ÓÃºáÏòÒÆ¶¯µ¥Î»
+** Descriptions:      1B 5C  nL nH ï¿½Ôºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Ãºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½Æ¡ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+[ï¿½ï¿½Ê½] ASCII ï¿½ï¿½ ESC \ nL nH 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 1B 5C nL nH 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 27 92 nL nH 
+[ï¿½ï¿½Î§] 0 ï¿½ï¿½ nl ï¿½ï¿½ 255ï¿½ï¿½0 ï¿½ï¿½ nH ï¿½ï¿½ 255 
+[ï¿½ï¿½ï¿½ï¿½] ï¿½Ôºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½Ãºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½Æ¡ï¿½
+ï¿½ï¿½ï¿½ï¿½ï¿½î½«ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½àµ±Ç°Î»ï¿½ï¿½[(nL + nH ï¿½ï¿½ 256) ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½ Î»]ï¿½ï¿½ï¿½ï¿½
+[×¢ï¿½ï¿½] ? ï¿½ï¿½ï¿½ï¿½ï¿½É´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô¡ï¿½ 
+ï¿½ï¿½ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½Ê±ï¿½ï¿½nL + nH ï¿½ï¿½ 256 = Nï¿½ï¿½ 
+ï¿½ï¿½ï¿½ï¿½Ó¡Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½Ê±ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ë£ºnL + nH ï¿½ï¿½ 256 = 65536 - Nï¿½ï¿½
+ï¿½ï¿½Ó¡ï¿½ï¿½Ê¼Î»ï¿½Ã´Óµï¿½Ç°Î»ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½[N ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»]ï¿½ï¿½ 
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ GS P ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã¡ï¿½ ? ï¿½Ú±ï¿½×¼Ä£Ê½ï¿½Â£ï¿½Ê¹ï¿½Ãºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»
 *********************************************************************************************************/
 unsigned int __ESC_5C_Order(void)
 {
@@ -3168,7 +3168,7 @@ unsigned int __ESC_5C_Order(void)
 	{
 		//**************************************************************************
 		*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-		*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+		*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 		*p_ListDataDot++ = m_GetData;
 		g_CalcPrintPos += m_GetData;
 
@@ -3179,10 +3179,10 @@ unsigned int __ESC_5C_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_44_Order(void)
-** Descriptions:       //1B 44 n ÉèÖÃË®Æ½Ôì±íÖµ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       //1B 44 n ï¿½ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½ï¿½Öµ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_44_Order(void)
 {
@@ -3206,16 +3206,16 @@ unsigned int __ESC_44_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_44_Order(void)
-** Descriptions:       //1B 45 n ÉèÖÃË®Æ½Ôì±íÖµ
-[¸ñÊ½] ASCII Âë ESC E n 
-Ê®Áù½øÖÆÂë 1B 45 n 
-Ê®½øÖÆÂë 27 69 n 
-[·¶Î§] 0 ¡Ü n ¡Ü 255 
-[ÃèÊö] Ñ¡Ôñ»òÈ¡Ïû¼Ó´ÖÄ£Ê½ 
-µ± n µÄ×îµÍÎ»Îª 0 Ê±£¬È¡Ïû¼Ó´ÖÄ£Ê½¡£
-µ± n µÄ×îµÍÎ»Îª 1 Ê±£¬Ñ¡Ôñ¼Ó´ÖÄ£Ê½¡£ 
-[×¢ÊÍ] 
-n Ö»ÓÐ×îµÍÎ»ÓÐÐ§¡£ 
+** Descriptions:       //1B 45 n ï¿½ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½ï¿½Öµ
+[ï¿½ï¿½Ê½] ASCII ï¿½ï¿½ ESC E n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 1B 45 n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 27 69 n 
+[ï¿½ï¿½Î§] 0 ï¿½ï¿½ n ï¿½ï¿½ 255 
+[ï¿½ï¿½ï¿½ï¿½] Ñ¡ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½ 
+ï¿½ï¿½ n ï¿½ï¿½ï¿½ï¿½ï¿½Î»Îª 0 Ê±ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½ï¿½ï¿½
+ï¿½ï¿½ n ï¿½ï¿½ï¿½ï¿½ï¿½Î»Îª 1 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½Ó´ï¿½Ä£Ê½ï¿½ï¿½ 
+[×¢ï¿½ï¿½] 
+n Ö»ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½Ð§ï¿½ï¿½ 
 
 *********************************************************************************************************/
 unsigned int __ESC_45_Order(void)
@@ -3224,16 +3224,16 @@ unsigned int __ESC_45_Order(void)
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_45 Data=%X",m_GetData);
 #endif	
-	//Ñ¡Ôñ¼Ó´ÖÄ£Ê½
+	//Ñ¡ï¿½ï¿½Ó´ï¿½Ä£Ê½
 	if((m_GetData & 1) == 0)
 	{
 		p_ListPrease->m_ThType = 0;
-		s_PrintParameters.m_boldface = VALUE_DISABLE;//È¡Ïû¼Ó´ÖÄ£Ê½
+		s_PrintParameters.m_boldface = VALUE_DISABLE;//È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½
 	}
 	else
 	{
 		p_ListPrease->m_ThType = 1;
-		s_PrintParameters.m_boldface = VALUE_ENABLE;//Ñ¡Ôñ¼Ó´ÖÄ£Ê½
+		s_PrintParameters.m_boldface = VALUE_ENABLE;//Ñ¡ï¿½ï¿½Ó´ï¿½Ä£Ê½
 	}
 	return PROCESS_CONTINUE;
 }
@@ -3241,10 +3241,10 @@ unsigned int __ESC_45_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_40_Order(void)
-** Descriptions:       1B 40 ³õÊ¼»¯
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 40 ï¿½ï¿½Ê¼ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_40_Order(void)
 {
@@ -3254,17 +3254,17 @@ unsigned int __ESC_40_Order(void)
 }
 
 /*********************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		ESC p m t1 t2
-		Ê®Áù½øÖÆÂë	1B 70 m t1 t2
-		Ê®½øÖÆÂë		27 112 m t1 t2
-[·¶Î§]	m = 0, 1, 48, 49 0 ¡Ü t1 ¡Ü 255, 0 ¡Ü t2 ¡Ü 255
-[ÃèÊö]	Êä³öÓÉt1 ºÍt2 Éè¶¨µÄÇ®Ïä¿ªÆôÂö³åµ½ÓÉm Ö¸¶¨µÄÒý½Å£º
-		M		Á¬½ÓÒý½Å
-		0,48	Ç®Ïä²å×ùµÄÒý½Å2
-		1,49	Ç®Ïä²å×ùµÄÒý½Å5
-[×¢ÊÍ]	Ç®Ïä¿ªÆôÂö³å¸ßµçÆ½Ê±¼äÎª[ t1 ¡Á 2 ms]£¬µÍµãÆ½Ê±¼äÎª[ t2 ¡Á 2 ms]¡£
-		Èç¹ût2 < t1,µÍµçÆ½Ê±¼äÎª[ t1 ¡Á 2 ms]¡£
-[²Î¿¼] DLE DC4
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		ESC p m t1 t2
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1B 70 m t1 t2
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		27 112 m t1 t2
+[ï¿½ï¿½Î§]	m = 0, 1, 48, 49 0 ï¿½ï¿½ t1 ï¿½ï¿½ 255, 0 ï¿½ï¿½ t2 ï¿½ï¿½ 255
+[ï¿½ï¿½ï¿½ï¿½]	ï¿½ï¿½ï¿½ï¿½ï¿½t1 ï¿½ï¿½t2 ï¿½è¶¨ï¿½ï¿½Ç®ï¿½ä¿ªï¿½ï¿½ï¿½ï¿½ï¿½åµ½ï¿½ï¿½m Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å£ï¿½
+		M		ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+		0,48	Ç®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½2
+		1,49	Ç®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½5
+[×¢ï¿½ï¿½]	Ç®ï¿½ä¿ªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½Æ½Ê±ï¿½ï¿½Îª[ t1 ï¿½ï¿½ 2 ms]ï¿½ï¿½ï¿½Íµï¿½Æ½Ê±ï¿½ï¿½Îª[ t2 ï¿½ï¿½ 2 ms]ï¿½ï¿½
+		ï¿½ï¿½ï¿½t2 < t1,ï¿½Íµï¿½Æ½Ê±ï¿½ï¿½Îª[ t1 ï¿½ï¿½ 2 ms]ï¿½ï¿½
+[ï¿½Î¿ï¿½] DLE DC4
 *********************************************************************************************************/
 extern void  Delay1ms(unsigned short mdelay);
 unsigned int __ESC_70_Order(void)
@@ -3272,13 +3272,13 @@ unsigned int __ESC_70_Order(void)
 	unsigned short m_Htime,m_Ltime;
 //	unsigned short i,j,k;
 
-	PrinterCore();//µÃµ½Ç®ÏäÇý¶¯ºÅ
+	PrinterCore();//ï¿½Ãµï¿½Ç®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_70\r\n");
 #endif
-	m_Htime = PrinterCore();//µÃµ½Çý¶¯Ê±¼ä
+	m_Htime = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
-	m_Ltime = PrinterCore();//µÃµ½Çý¶¯Ê±¼ä
+	m_Ltime = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
 	
 //	PRINTER_PDL.SYS._BOX_EN();
@@ -3292,10 +3292,10 @@ unsigned int __ESC_70_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_72_Order(void)
-** Descriptions:       1B 72 n ÉèÖÃ´òÓ¡Éî¶È
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 72 n ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_72_Order(void)
 {
@@ -3307,10 +3307,10 @@ unsigned int __ESC_72_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_73_Order(void)
-** Descriptions:       	1B 73 +/- Ôö¼Ó/¼õÐ¡µ±Ç°¼ÓÈÈÉî¶È
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       	1B 73 +/- ï¿½ï¿½ï¿½ï¿½/ï¿½ï¿½Ð¡ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_73_Order(void)
 {
@@ -3320,10 +3320,10 @@ unsigned int __ESC_73_Order(void)
 #endif	
 	if(m_GetData == 0x2D)//+
 	{
-		//±íÊ¾+
+		//ï¿½ï¿½Ê¾+
 		m_GetData =  PrinterCore();
 		g_THDeep = m_GetData * 10;
-		g_THDeep |= 0x8000;//±íÊ¾--
+		g_THDeep |= 0x8000;//ï¿½ï¿½Ê¾--
 	}
 	else if(m_GetData == 0x2B)//-
 	{
@@ -3338,10 +3338,10 @@ unsigned int __ESC_73_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_2D_Order(void)
-** Descriptions:       	1B 2D n ÉÏ»®Ïß
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       	1B 2D n ï¿½Ï»ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_2D_Order(void)
 {
@@ -3372,10 +3372,10 @@ unsigned int __ESC_2F_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_2E_Order(void)
-** Descriptions:       1B 2E n ÏÂ»®Ïß
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 2E n ï¿½Â»ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_2E_Order(void)
 {
@@ -3397,10 +3397,10 @@ unsigned int __ESC_2E_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_2C_Order(void)
-** Descriptions:       	1B 2C n ÉèÖÃÁ÷¿Ø·½Ê½
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       	1B 2C n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ø·ï¿½Ê½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_2C_Order(void)
 {
@@ -3420,15 +3420,15 @@ unsigned int __ESC_2C_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_81_Order(void)
-** Descriptions:       	1B 2E n ÅäÖÃ»úÆ÷¹¤×÷Ä£Ê½
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       	1B 2E n ï¿½ï¿½ï¿½Ã»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä£Ê½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_81_Order(void)
 {
 	unsigned int	m_Reg_R0;
-	m_Reg_R0 =  PrinterCore();//ÐÞ¸ÄÎ»ÖÃ¸öÊý	
+	m_Reg_R0 =  PrinterCore();//ï¿½Þ¸ï¿½Î»ï¿½Ã¸ï¿½ï¿½ï¿½	
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_81 Data=%X\r\n",m_Reg_R0);
 #endif
@@ -3452,10 +3452,10 @@ unsigned int __ESC_81_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_82_Order(void)
-** Descriptions:       ±êÇ©½øÖ½
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ç©ï¿½ï¿½Ö½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_82_Order(void)
 {
@@ -3468,7 +3468,7 @@ unsigned int __ESC_82_Order(void)
 //	SendChar(g_PaperRunToOut>>8);
 //	SendChar(g_PaperRunToOut);
 	p_ListPrease->m_LableFeedFlag = ENABLE_VAR;
-	i = g_PaperRunToOut/4;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
+	i = g_PaperRunToOut/4;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
 	p_ListPrease->m_PrintLineHigh  = i;
 	if(i == 0)
 	{
@@ -3481,9 +3481,9 @@ unsigned int __ESC_82_Order(void)
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_83_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_83_Order(void)
 {
@@ -3499,10 +3499,10 @@ unsigned int __ESC_83_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_61_Order(void)
-** Descriptions:       1B 61 n ¶ÔÆë
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 61 n ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_61_Order(void)
 {
@@ -3523,10 +3523,10 @@ unsigned int __ESC_61_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_3D_Order(void)
-** Descriptions:       1B 3D n Çý¶¯´òÓ¡±êÖ¾
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1B 3D n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_3D_Order(void)
 {
@@ -3547,9 +3547,9 @@ unsigned int __ESC_3D_Order(void)
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_32_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_32_Order(void)
 {
@@ -3560,9 +3560,9 @@ unsigned int __ESC_32_Order(void)
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_33_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_33_Order(void)
 {
@@ -3586,29 +3586,29 @@ unsigned int __ESC_33_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_52_Order(void)
-[Ãû³Æ]     Ñ¡Ôñ¹ú¼Ê×Ö·û¼¯
-[¸ñÊ½]     ASCIIÂë         ESC     R    n
-Ê®Áù½øÖÆÂë       1B     52    n
-Ê®½øÖÆÂë         27     82    n
-[·¶Î§]     0 <= n <= 13
-[ÃèÊö]     °´ÕÕÏÂ±íÑ¡ÔñnµÄÖµÉèÖÃ¹ú¼Ê×Ö·û¼¯
-n		×Ö·û¼¯
-0		ÃÀ¹ú
-1		·¨¹ú
-2		µÂ¹ú
-3		Ó¢¹ú
-4		µ¤Âó I
-5		Èðµä
-6		Òâ´óÀû
-7		Î÷°àÑÀI
-8		ÈÕ±¾
-9		Å²Íþ
-10		µ¤Âó II
-11		Î÷°àÑÀ II
-12		À­¶¡ÃÀÖÞ
-13		º«¹ú
-14		Ë¹ÂåÎÄÄáÑÇ
-15		ÖÐ¹ú
+[ï¿½ï¿½ï¿½ï¿½]     Ñ¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½
+[ï¿½ï¿½Ê½]     ASCIIï¿½ï¿½         ESC     R    n
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½       1B     52    n
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½         27     82    n
+[ï¿½ï¿½Î§]     0 <= n <= 13
+[ï¿½ï¿½ï¿½ï¿½]     ï¿½ï¿½ï¿½ï¿½ï¿½Â±ï¿½Ñ¡ï¿½ï¿½nï¿½ï¿½Öµï¿½ï¿½ï¿½Ã¹ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½
+n		ï¿½Ö·ï¿½ï¿½ï¿½
+0		ï¿½ï¿½ï¿½ï¿½
+1		ï¿½ï¿½ï¿½ï¿½
+2		ï¿½Â¹ï¿½
+3		Ó¢ï¿½ï¿½
+4		ï¿½ï¿½ï¿½ï¿½ I
+5		ï¿½ï¿½ï¿½
+6		ï¿½ï¿½ï¿½ï¿½ï¿½
+7		ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½I
+8		ï¿½Õ±ï¿½
+9		Å²ï¿½ï¿½
+10		ï¿½ï¿½ï¿½ï¿½ II
+11		ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ II
+12		ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+13		ï¿½ï¿½ï¿½ï¿½
+14		Ë¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+15		ï¿½Ð¹ï¿½
 *********************************************************************************************************/
 
 
@@ -3627,9 +3627,9 @@ unsigned int __ESC_52_Order(void)
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_74_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_74_Order(void)
 {
@@ -3642,21 +3642,21 @@ unsigned int __ESC_74_Order(void)
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_7B_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-[¸ñÊ½] ASCII Âë ES { n 
-Ê®Áù½øÖÆÂë 1B 7B n 
-Ê®½øÖÆÂë 27 123 n 
-[·¶Î§] 0 ¡Ü n ¡Ü 255 
-[ÃèÊö] Ñ¡Ôñ/È¡Ïûµ¹ÖÃ´òÓ¡Ä£Ê½¡£ 
-µ± n µÄ×îµÍÎ»Îª 0 Ê±£¬È¡Ïûµ¹ÖÃ´òÓ¡Ä£Ê½¡£ 
-µ± n µÄ×îµÍÎ»Îª 1 Ê±£¬Ñ¡Ôñµ¹ÖÃ´òÓ¡Ä£Ê½¡£ 
-[×¢ÊÍ] 
-Ö»ÓÐ n µÄ×îµÍÎ»ÓÐÐ§¡£ 
-¸ÃÃüÁîÖ»ÔÚ±ê×¼Ä£Ê½ÏÂµÄÐÐÊ×ÓÐÐ§¡£ 
-¸ÃÃüÁîÔÚÒ³Ä£Ê½ÏÂ£¬Ö»¸Ä±äÄÚ²¿±êÖ¾Î»¡£ 
-¸ÃÃüÁî¶ÔÒ³Ä£Ê½´òÓ¡ÎÞÓ°Ïì¡£ 
-ÔÚµ¹ÖÃ´òÓ¡Ä£Ê½ÏÂ£¬´òÓ¡»úÏÈ½«Òª´òÓ¡µÄÐÐÐý×ª 180 ¶ÈÈ»ºó´òÓ¡¡£ [Ä¬ÈÏÖµ] n
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+[ï¿½ï¿½Ê½] ASCII ï¿½ï¿½ ES { n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 1B 7B n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 27 123 n 
+[ï¿½ï¿½Î§] 0 ï¿½ï¿½ n ï¿½ï¿½ 255 
+[ï¿½ï¿½ï¿½ï¿½] Ñ¡ï¿½ï¿½/È¡ï¿½ï¿½ï¿½ï¿½ï¿½Ã´ï¿½Ó¡Ä£Ê½ï¿½ï¿½ 
+ï¿½ï¿½ n ï¿½ï¿½ï¿½ï¿½ï¿½Î»Îª 0 Ê±ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½ï¿½Ã´ï¿½Ó¡Ä£Ê½ï¿½ï¿½ 
+ï¿½ï¿½ n ï¿½ï¿½ï¿½ï¿½ï¿½Î»Îª 1 Ê±ï¿½ï¿½Ñ¡ï¿½ï¿½ï¿½Ã´ï¿½Ó¡Ä£Ê½ï¿½ï¿½ 
+[×¢ï¿½ï¿½] 
+Ö»ï¿½ï¿½ n ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½Ð§ï¿½ï¿½ 
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö»ï¿½Ú±ï¿½×¼Ä£Ê½ï¿½Âµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§ï¿½ï¿½ 
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò³Ä£Ê½ï¿½Â£ï¿½Ö»ï¿½Ä±ï¿½ï¿½Ú²ï¿½ï¿½ï¿½Ö¾Î»ï¿½ï¿½ 
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò³Ä£Ê½ï¿½ï¿½Ó¡ï¿½ï¿½Ó°ï¿½ì¡£ 
+ï¿½Úµï¿½ï¿½Ã´ï¿½Ó¡Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½È½ï¿½Òªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×ª 180 ï¿½ï¿½È»ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ [Ä¬ï¿½ï¿½Öµ] n
 *********************************************************************************************************/
 unsigned int __ESC_7B_Order(void)  //It will be printed as { on paper
 {
@@ -3676,7 +3676,7 @@ unsigned int __ESC_7B_Order(void)  //It will be printed as { on paper
 	if(g_CalcPrintPos == g_SavePrintPos)
 	{
 		p_ListPrease->m_PrintDir = s_PrintParameters.m_PrintDir;
-		return PROCESS_START;//Ìø×ªµ½ProcessStart
+		return PROCESS_START;//ï¿½ï¿½×ªï¿½ï¿½ProcessStart
 	}
 	return PROCESS_CONTINUE;
 }
@@ -3685,9 +3685,9 @@ unsigned int __ESC_7B_Order(void)  //It will be printed as { on paper
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_1D_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_1D_Order(void)
 {
@@ -3700,10 +3700,10 @@ unsigned int __ESC_1D_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_A0_Order(void)
-** Descriptions:       ²âÊÔÊ¹ÓÃ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_A0_Order(void)
 {
@@ -3713,20 +3713,20 @@ unsigned int __ESC_A0_Order(void)
 	while(s_PrinterMOTOPar.m_StopPrint != ENABLE_VAR);
 	p_ListPrease->m_MotoRunDir = MOTO_REVERSE;
 	#ifdef DEBUG  //4th Log  PF 16:45
-	p_ListPrease->m_PrintLineHigh = 9/4;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
+	p_ListPrease->m_PrintLineHigh = 9/4;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
 #else 	
-	p_ListPrease->m_PrintLineHigh = s_PrintrConfig.m_HotLineTOOUT/4;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
+	p_ListPrease->m_PrintLineHigh = s_PrintrConfig.m_HotLineTOOUT/4;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
 #endif	
 	return PROCESS_FINISH;
 }
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_BA_Order(void)
-** Descriptions:       °´µØÖ·Ð´ÉÈÇø
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-1B BA 53 AA 35 55 A0 A1 A2 A3 ...... (4KÊý¾Ý)
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½Ö·Ð´ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+1B BA 53 AA 35 55 A0 A1 A2 A3 ...... (4Kï¿½ï¿½ï¿½ï¿½)
 1B BA 53 AA 35 55 00 00 1C 00
 *********************************************************************************************************/
 unsigned int __ESC_BA_Order(void)
@@ -3777,7 +3777,7 @@ unsigned int __ESC_BA_Order(void)
 
 			Buffer_writer_I[m_Reg_R0++] = m_GetData;
 		}
-		PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		AT91F_DataFlashPageWrite (m_GetDataAddrss,Buffer_writer_I);
 		m_GetDataAddrss += 512;
 	}
@@ -3785,16 +3785,16 @@ unsigned int __ESC_BA_Order(void)
 
 
 
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	return PROCESS_CONTINUE;
 
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_BC_Order(void)
-** Descriptions:       ²âÊÔÊ¹ÓÃ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 
 unsigned int __ESC_BC_Order(void)
@@ -3833,7 +3833,7 @@ unsigned int __ESC_BC_Order(void)
 					k += 0x37;
 				}
 				//receive_bufer[(*p_REAndSAcount)++] = k;
-				(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+				(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 				receive_bufer[(*p_SaveDrREcount)++] = k;
 				(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 
@@ -3844,14 +3844,14 @@ unsigned int __ESC_BC_Order(void)
 		//receive_bufer[(*p_REAndSAcount)++] = 0x0D;
 		for(com=0;com<4;com++)
 		{
-			(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+			(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 			receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 			(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 		}
-		s_PrintParameters.m_HoriZoomOut = 2;//ºáÏò·Å´ó±¶ÊýÎª1
-		s_PrintParameters.m_VertZoomOut = 2;//×ÝÏò´òÓ¡·Å´óÎª1
-		s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ÈÏÎª0±íÊ¾´òÓ¡µÄÊÇºº×Ö,Ð¡ÓÚ80µÄ±íÊ¾´òÓ¡µÄÊÇ×Ö·û
-		s_PrintParameters.m_Charlist = 1;//Ä¬ÈÏ´òÓ¡×Ö·û¼¯1
+		s_PrintParameters.m_HoriZoomOut = 2;//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½Îª1
+		s_PrintParameters.m_VertZoomOut = 2;//ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½Å´ï¿½Îª1
+		s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½,Ð¡ï¿½ï¿½80ï¿½Ä±ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+		s_PrintParameters.m_Charlist = 1;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½ï¿½ï¿½1
 
 	}
 	return PROCESS_CONTINUE;
@@ -3859,10 +3859,10 @@ unsigned int __ESC_BC_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_BB_Order(void)
-** Descriptions:       ²âÊÔÊ¹ÓÃ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __ESC_BB_Order(void)
 {
@@ -3886,17 +3886,17 @@ unsigned int __ESC_BB_Order(void)
 
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_BD_Order(void)
-** Descriptions:       ²âÊÔÊ¹ÓÃ,·µ»ØÒ»¸öÉÈÇøµÄÊý¾Ý
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½,ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 1B BD A0 A1 A2 A3
 *********************************************************************************************************/
 unsigned int __ESC_BD_Order(void)
 {
 	unsigned short i,j;
 	unsigned int	m_Reg_R0;
-	Buffer_writer_I = &(s_ListParmeter_B.m_ListBuffer[700]);//ÉèÖÃÖ¸ÕëÎ»ÖÃ
+	Buffer_writer_I = &(s_ListParmeter_B.m_ListBuffer[700]);//ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½Î»ï¿½ï¿½
 
 	m_Reg_R0 = PrinterCore() & 0xff;
 	m_GetDataAddrss = m_Reg_R0 ;
@@ -3911,7 +3911,7 @@ unsigned int __ESC_BD_Order(void)
 #endif
 	for(j=0;j<8;j++)
 	{
-		AT91F_DataFlashADDRRead(m_GetDataAddrss+(256*j) ,256,Buffer_writer_I);//µÃµ½Êý¾Ý
+		AT91F_DataFlashADDRRead(m_GetDataAddrss+(256*j) ,256,Buffer_writer_I);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 		for (i=0;i<256;i++)
 		{
 
@@ -3925,10 +3925,10 @@ unsigned int __ESC_BD_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_BE_Order(void)
-** Descriptions:       ÏÂÔØÊý¾ÝÊ¹ÓÃ,´òÓ¡CRCÖµ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½ï¿½,ï¿½ï¿½Ó¡CRCÖµ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 1B BD A0 A1 A2 A3
 *********************************************************************************************************/
 const char upgrade_list[]={"The upgrade is complete!\r\r\r"};
@@ -3975,11 +3975,11 @@ unsigned int __ESC_BE_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:       unsigned int __ESC_BF_Order(void)
-** Descriptions:      ¼ÆËãfalshÀÛ¼ÓºÍ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-1B BA 53 AA 35 55 A0 A1 A2 A3 ...... (4KÊý¾Ý)
+** Descriptions:      ï¿½ï¿½ï¿½ï¿½falshï¿½Û¼Óºï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+1B BA 53 AA 35 55 A0 A1 A2 A3 ...... (4Kï¿½ï¿½ï¿½ï¿½)
 1B BA 53 AA 35 55 00 00 1C 00
 *********************************************************************************************************/
 unsigned int __ESC_BF_Order(void)
@@ -4026,7 +4026,7 @@ unsigned int __ESC_BF_Order(void)
 #ifdef DEBUG_CODE_L1
 	 MyPrintf("**ESC_BF g_CRCValue=%X\r\n",g_CRCValue);
 #endif
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	return PROCESS_CONTINUE;
 
 }
@@ -4034,7 +4034,7 @@ unsigned int __ESC_BF_Order(void)
 // *********************************************************************************************************
 // *********************************************************************************************************
 // *********************************************************************************************************
-// ******************************ÒÔÏÂÎª1CÃüÁî½âÎöº¯Êý***************************************************************************
+// ******************************ï¿½ï¿½ï¿½ï¿½Îª1Cï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½***************************************************************************
 // *********************************************************************************************************
 // *********************************************************************************************************
 // *********************************************************************************************************
@@ -4042,10 +4042,10 @@ unsigned int __ESC_BF_Order(void)
 
 /* ********************************************************************************************************
 ** Function name:     unsigned int __FS_49_Order(void)
-** Descriptions:       1C 49 n×Ö·ûÐý×ª
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 49 nï¿½Ö·ï¿½ï¿½ï¿½×ª
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 ******************************************************************************************************** */
 unsigned int __FS_49_Order(void)
 {
@@ -4056,10 +4056,10 @@ unsigned int __FS_49_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_72_Order(void)
-** Descriptions:       1C 72  Ñ¡ÔñÉÏÏÂ±ê
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 72  Ñ¡ï¿½ï¿½ï¿½ï¿½ï¿½Â±ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_72_Order(void)
 {
@@ -4073,10 +4073,10 @@ unsigned int __FS_72_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_53_Order(void)
-** Descriptions:       1C 53 n ÉèÖÃÊ±¼ä
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 53 n ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_53_Order(void)
 {
@@ -4094,10 +4094,10 @@ unsigned int __FS_53_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_54_Order(void)
-** Descriptions:       1C 54 n ´òÓ¡Ê±¼ä
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 54 n ï¿½ï¿½Ó¡Ê±ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_54_Order(void)
 {
@@ -4108,16 +4108,16 @@ unsigned int __FS_54_Order(void)
  	m_GetData =  PrinterCore();
 	switch(m_GetData)
 	{
-		case 8:			//¶ÁÄê
+		case 8:			//ï¿½ï¿½ï¿½ï¿½
 			data=CodeBarStr[6];
 			break;
-		case 7:			//¶ÁÔÂ
+		case 7:			//ï¿½ï¿½ï¿½ï¿½
 			data=CodeBarStr[5];
 			break;
-		case 5:			//¶ÁÈÕ
+		case 5:			//ï¿½ï¿½ï¿½ï¿½
 			data=CodeBarStr[4];
 			break;
-		case 4:			//¶ÁÊ±
+		case 4:			//ï¿½ï¿½Ê±
 			data=CodeBarStr[2];
 			break;
 		case 3:
@@ -4150,23 +4150,23 @@ unsigned int __FS_54_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_55_Order(void)
-** Descriptions:       1C 55 n ·µ»ØÊ±¼ä
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 55 n ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_55_Order(void)
 {
 //	unsigned char i;
 #ifdef TIME_PRINTER
 	ReturnTime(CodeBarStr);
-	PRINTER_PDL.RS232._SendChar(CodeBarStr[6]);//Äê
-	PRINTER_PDL.RS232._SendChar(CodeBarStr[5]);//ÔÂ
-	PRINTER_PDL.RS232._SendChar(CodeBarStr[4]);//ÈÕ
+	PRINTER_PDL.RS232._SendChar(CodeBarStr[6]);//ï¿½ï¿½
+	PRINTER_PDL.RS232._SendChar(CodeBarStr[5]);//ï¿½ï¿½
+	PRINTER_PDL.RS232._SendChar(CodeBarStr[4]);//ï¿½ï¿½
 	PRINTER_PDL.RS232._SendChar(CodeBarStr[2]);//Ê±
-	PRINTER_PDL.RS232._SendChar(CodeBarStr[1]);//·Ö
-	PRINTER_PDL.RS232._SendChar(CodeBarStr[0]);//Ãë
-	PRINTER_PDL.RS232._SendChar(CodeBarStr[3]);//ÐÇÆÚ
+	PRINTER_PDL.RS232._SendChar(CodeBarStr[1]);//ï¿½ï¿½
+	PRINTER_PDL.RS232._SendChar(CodeBarStr[0]);//ï¿½ï¿½
+	PRINTER_PDL.RS232._SendChar(CodeBarStr[3]);//ï¿½ï¿½ï¿½ï¿½
 #endif
 	return PROCESS_CONTINUE;
 }
@@ -4175,10 +4175,10 @@ unsigned int __FS_55_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_57_Order(void)
-** Descriptions:       1C 57 n ºá×ÝÏò·Å´ó
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 57 n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_57_Order(void)
 {
@@ -4193,14 +4193,14 @@ unsigned int __FS_57_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_59_Order(void)
-** Descriptions:       1C 59 nL nHÉèÖÃ´òÓ¡unicode±àÂë
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 59 nL nHï¿½ï¿½ï¿½Ã´ï¿½Ó¡unicodeï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_59_Order(void)
 {
-	g_unicodeType = PrinterCore();//µÃµ½³¤¶ÈµÍ8Î»	
+	g_unicodeType = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Èµï¿½8Î»	
 	g_unicodeType |= (PrinterCore() << 8) & 0xff00;
 	return PROCESS_CONTINUE;
 }
@@ -4217,19 +4217,19 @@ void ProUnicodeChar(void)
 	if(g_unicodeType > 0)
 	{
 		g_unicodeType--;
-		m_GetData = PrinterCore();//µÃµ½×Ö·û¸ß8Î»
+		m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½Ö·ï¿½ï¿½ï¿½8Î»
 #ifdef DEBUG_CHAR_PRINTING	
 // MyPrintf("m_GetData=%X\t\t From ProUnicodeChar\r\n",m_GetData);
 #endif		
-		m_CharCodeLow = PrinterCore();//µÃµ½ºº×ÖµÍ8Î»ÄÚÂë
+		m_CharCodeLow = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Öµï¿½8Î»ï¿½ï¿½ï¿½ï¿½
 
 		if(m_GetData == 0)
 		{
-			//µÃµ½asciiÂëµØÖ·
-			m_CharCodeLow = m_CharCodeLow << 1;//¼ÆËãµØÖ·
+			//ï¿½Ãµï¿½asciiï¿½ï¿½ï¿½Ö·
+			m_CharCodeLow = m_CharCodeLow << 1;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·
 			m_GetDataAddrss = 0x110000 + m_CharCodeLow;
 
-			ReadNBytes(m_GetDataAddrss,prounBuffer,2);//¶Á³ö1¸ö×Ö½Ú
+			ReadNBytes(m_GetDataAddrss,prounBuffer,2);//ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½ï¿½Ö½ï¿½
 			m_UnicodeToGBK[0] = prounBuffer[1] & 0xff;
 			s_PrintOrderstr.m_GetdataPos = 1;
 			s_PrintOrderstr.pSpecialposition = m_UnicodeToGBK;
@@ -4240,7 +4240,7 @@ void ProUnicodeChar(void)
 			m_Reg_R0 += m_CharCodeLow;
 			m_Reg_R0 = m_Reg_R0 << 1;
 			m_GetDataAddrss = 0x110000 + m_Reg_R0;
-			ReadNBytes(m_GetDataAddrss,prounBuffer,2);//¶Á³ö1¸ö×Ö½Ú
+			ReadNBytes(m_GetDataAddrss,prounBuffer,2);//ï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½ï¿½Ö½ï¿½
 
 			m_UnicodeToGBK[0] = prounBuffer[0] & 0xff;
 			m_UnicodeToGBK[1] = prounBuffer[1] & 0xff;
@@ -4253,34 +4253,34 @@ void ProUnicodeChar(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_56_Order(void)
-** Descriptions:       1C 56 ´¹Ö±ÖÆ±í²¢´òÓ¡
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-ASCII £ºFS V
-Ê®½øÖÆ £º28 86 m LP1...LPm n IP1...IPn FT1 D11...D1k 0...FTn Dn1...Dnk 0
-Ê®Áù½øÖÆ £º1C 56 m LP1...LPm n IP1...IPn FT1 D11...D1k 0...FTn Dn1...Dnk 0
-m ±í¸ñÊúÏßÊý£º0 ¡Ü m ¡Ü 17£»
-LP1...LPm ±í¸ñÊúÏß×ø±ê£º0 ¡Ü LPm ¡Ü 48£»
-n ±í¸ñÏîÊý£º0 ¡Ü n ¡Ü 16£»
-IP1...IPn ±íÏî×ø±ê£º0 ¡Ü IPn ¡Ü 45£»
-FT1 µÚÒ»¸ö±íÏîµÄ×ÖÌåÀàÐÍ£º£¨×ÖÌå¿É¶àÑ¡£©
-Î» 		¹¦ÄÜ 		Öµ
+** Descriptions:       1C 56 ï¿½ï¿½Ö±ï¿½Æ±ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+ASCII ï¿½ï¿½FS V
+Ê®ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½28 86 m LP1...LPm n IP1...IPn FT1 D11...D1k 0...FTn Dn1...Dnk 0
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½1C 56 m LP1...LPm n IP1...IPn FT1 D11...D1k 0...FTn Dn1...Dnk 0
+m ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½0 ï¿½ï¿½ m ï¿½ï¿½ 17ï¿½ï¿½
+LP1...LPm ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ê£º0 ï¿½ï¿½ LPm ï¿½ï¿½ 48ï¿½ï¿½
+n ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½0 ï¿½ï¿½ n ï¿½ï¿½ 16ï¿½ï¿½
+IP1...IPn ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ê£º0 ï¿½ï¿½ IPn ï¿½ï¿½ 45ï¿½ï¿½
+FT1 ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É¶ï¿½Ñ¡ï¿½ï¿½
+Î» 		ï¿½ï¿½ï¿½ï¿½ 		Öµ
 				0		1
-0 		Õý ³£ 	È¡Ïû 	Éè¶¨
-1 		¼Ó ´Ö 	È¡Ïû 	Éè¶¨
-2 		ÏÂ»®Ïß	È¡Ïû 	Éè¶¨
-3 		·´°×	È¡Ïû	Éè¶¨
-4-7 ±£ Áô
-×¢Òâ£º´Ë´¦µÄ×ÖÌå²»ÊÜESC !ÃüÁî¿ØÖÆ£¬Ò²²»»áÓ°ÏìESC !ÃüÁî£»
-D11...D1k 0 µÚÒ»¸ö±íÏîÄÚÈÝ£¬0x00Îª½áÊø±êÖ¾£º0 ¡Ü k ¡Ü 20£»
-¡­¡­
-FTn µÚn¸ö±íÏîµÄ×ÖÌåÀàÐÍ£¬ËµÃ÷Í¬FT1£»
-Dn1...Dnk 0 µÚn¸ö±íÏîÄÚÈÝ£¬0x00Îª½áÊø±êÖ¾£º0 ¡Ü k ¡Ü 20£»
-×¢£º
-*×ø±êÒÔ´òÓ¡Ö½½øÖ½·½ÏòÓÒ±ßÎª0²Î¿¼£»
-*±íÏî×Ö½ÚÊý²»ÐèÒªÏàµÈ£¬ÒÔ0x00½áÊø¼´¿É£¬Ã¿¸ö±íÏî×î¶à10¸öºº×Ö£¨20¸ö×Ö·û£©£¨¿É½ÓÊÜ¶¨ÖÆ¼Ó´óÔÊÐí×Ö·ûÊý£©£»
-*²»ÐèÒª´òÓ¡±í¸ñ±ß¿òÊ±°Ñm = 0£¬¡°LP1...LPm¡±²»ÐèÒªÌî³ä
+0 		ï¿½ï¿½ ï¿½ï¿½ 	È¡ï¿½ï¿½ 	ï¿½è¶¨
+1 		ï¿½ï¿½ ï¿½ï¿½ 	È¡ï¿½ï¿½ 	ï¿½è¶¨
+2 		ï¿½Â»ï¿½ï¿½ï¿½	È¡ï¿½ï¿½ 	ï¿½è¶¨
+3 		ï¿½ï¿½ï¿½ï¿½	È¡ï¿½ï¿½	ï¿½è¶¨
+4-7 ï¿½ï¿½ ï¿½ï¿½
+×¢ï¿½â£ºï¿½Ë´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½å²»ï¿½ï¿½ESC !ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ£ï¿½Ò²ï¿½ï¿½ï¿½ï¿½Ó°ï¿½ï¿½ESC !ï¿½ï¿½ï¿½î£»
+D11...D1k 0 ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý£ï¿½0x00Îªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾ï¿½ï¿½0 ï¿½ï¿½ k ï¿½ï¿½ 20ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½
+FTn ï¿½ï¿½nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í£ï¿½Ëµï¿½ï¿½Í¬FT1ï¿½ï¿½
+Dn1...Dnk 0 ï¿½ï¿½nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý£ï¿½0x00Îªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾ï¿½ï¿½0 ï¿½ï¿½ k ï¿½ï¿½ 20ï¿½ï¿½
+×¢ï¿½ï¿½
+*ï¿½ï¿½ï¿½ï¿½ï¿½Ô´ï¿½Ó¡Ö½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½Ò±ï¿½Îª0ï¿½Î¿ï¿½ï¿½ï¿½
+*ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½È£ï¿½ï¿½ï¿½0x00ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É£ï¿½Ã¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½10ï¿½ï¿½ï¿½ï¿½ï¿½Ö£ï¿½20ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É½ï¿½ï¿½Ü¶ï¿½ï¿½Æ¼Ó´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+*ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ß¿ï¿½Ê±ï¿½ï¿½m = 0ï¿½ï¿½ï¿½ï¿½LP1...LPmï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½
 1C 56 00
 05
 00 03 06 09 0C
@@ -4291,15 +4291,15 @@ Dn1...Dnk 0 µÚn¸ö±íÏîÄÚÈÝ£¬0x00Îª½áÊø±êÖ¾£º0 ¡Ü k ¡Ü 20£»
 00 4A 4B 4C 4D 4E 00
 0D
 *********************************************************************************************************/
-#define LIST_DATA_LENGTH	30//¶¨Òå´æ´¢Êý¾ÝµÄ³¤¶È
-#define LIST_DATA_STATUE	1//¶¨Òå´æ´¢Êý¾ÝÇ°Êý¾Ý¸ñÊ½µÄ×Ö½Ú¸öÊý
-#define LIST_TERM_COUNT		16//¶¨ÒåµÄ±í¸ñ×î´óÏîÄ¿Êý
-#define LIST_SACOUNT_MAX	8//±í¸ñÊý¾ÝÑ­»·×î´óÊý
-#define LIST_SAVE_LENGTH	((LIST_DATA_LENGTH + LIST_DATA_STATUE)*LIST_TERM_COUNT)//±í¸ñÊý¾ÝµÄ×î´ó³¤¶È
-unsigned short g_ListControlFor;//×Ö·û¿ØÖÆ×Ö¸ñÊ½
-unsigned short g_ListPrintFinish;//ÊÇ·ñ´òÓ¡Íê³É
+#define LIST_DATA_LENGTH	30//ï¿½ï¿½ï¿½ï¿½æ´¢ï¿½ï¿½ï¿½ÝµÄ³ï¿½ï¿½ï¿½
+#define LIST_DATA_STATUE	1//ï¿½ï¿½ï¿½ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½Ç°ï¿½ï¿½ï¿½Ý¸ï¿½Ê½ï¿½ï¿½ï¿½Ö½Ú¸ï¿½ï¿½ï¿½
+#define LIST_TERM_COUNT		16//ï¿½ï¿½ï¿½ï¿½Ä±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä¿ï¿½ï¿½
+#define LIST_SACOUNT_MAX	8//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ñ­ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+#define LIST_SAVE_LENGTH	((LIST_DATA_LENGTH + LIST_DATA_STATUE)*LIST_TERM_COUNT)//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½ó³¤¶ï¿½
+unsigned short g_ListControlFor;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½Ê½
+unsigned short g_ListPrintFinish;//ï¿½Ç·ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½
 
-unsigned char g_ListSaveToFlashCount;//Êý¾Ý´æ´¢µ½FLashÎ»ÖÃÆ«ÒÆÁ¿¼ÆÊý
+unsigned char g_ListSaveToFlashCount;//ï¿½ï¿½ï¿½Ý´æ´¢ï¿½ï¿½FLashÎ»ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 unsigned char g_ListPrintSpace[20];//
 
@@ -4321,17 +4321,17 @@ unsigned int __FS_56_Order(void)
 	{
 		g_Min = 0x00;
 	}
-	//----´òÓ¡ÊúÏß¸öÊý
+	//----ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ß¸ï¿½ï¿½ï¿½
 	for(i=0;i<BUFFER_SHORT_LENGTH;i++)
 	{
 		g_ListTable[i] = 0;
 	}
 	if((m_GetData>0)&&(m_GetData < 18))
 	{
-		//µÃµ½´òÓ¡ÊúÏßµÄ¸öÊý
+		//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ßµÄ¸ï¿½ï¿½ï¿½
 		for(i=0;i<m_GetData;i++)
 		{
-			temp1 = PrinterCore() * 8;//µÃµ½Î»ÖÃ±í
+			temp1 = PrinterCore() * 8;//ï¿½Ãµï¿½Î»ï¿½Ã±ï¿½
 			if(g_Min > temp1)
 			{
 				g_Min = temp1;
@@ -4352,17 +4352,17 @@ unsigned int __FS_56_Order(void)
 			g_ListTable[temp2] |= (1 << (15- temp3));
 		}
 	}
-	temp2 =  PrinterCore();//µÃµ½´òÓ¡ÏîÄ¿Êý
+	temp2 =  PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ä¿ï¿½ï¿½
 	for(i = 0;i<20;i++)
 	{
-		g_ListPrintSpace[i] = 0xFF;//µÃµ½Î»ÖÃ±í
+		g_ListPrintSpace[i] = 0xFF;//ï¿½Ãµï¿½Î»ï¿½Ã±ï¿½
 	}
 	if((temp2>0)&&(temp2 < 17))
 	{
-		//±íÏî×ø±ê
+		//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		for(i = 0;i<temp2;i++)
 		{
-			g_ListPrintSpace[i] = PrinterCore();//µÃµ½Î»ÖÃ±í
+			g_ListPrintSpace[i] = PrinterCore();//ï¿½Ãµï¿½Î»ï¿½Ã±ï¿½
 		}
 	}
 	for(i = 0;i < 256;i++)
@@ -4372,7 +4372,7 @@ unsigned int __FS_56_Order(void)
 	temp1 = 0;
 	if((temp2>0)&&(temp2 < 17))
 	{
-		//´æ´¢±íÏîÊý¾Ý
+		//ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		for(i = 0;i<temp2;i++)
 		{
 			temp1 = i * 16;
@@ -4382,12 +4382,12 @@ unsigned int __FS_56_Order(void)
 				dat_temp[temp3] = 0;
 			}
 			temp3 = 0;
-			m_GetData = PrinterCore();//µÃµ½´òÓ¡ÏîÄ¿Êý¾Ý ¸ñÊ½
+			m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ä¿ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½Ê½
 			dat_temp[temp3++] = m_GetData;
 			while(1)
 			{
-				m_GetData = PrinterCore();//µÃµ½´òÓ¡ÏîÄ¿Êý¾Ý
-				dat_temp[temp3++] = m_GetData;//µÃµ½´òÓ¡ÏîÄ¿Êý¾Ý
+				m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ä¿ï¿½ï¿½ï¿½ï¿½
+				dat_temp[temp3++] = m_GetData;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ä¿ï¿½ï¿½ï¿½ï¿½
 				if(m_GetData ==0)
 				{
 					break;
@@ -4404,12 +4404,12 @@ unsigned int __FS_56_Order(void)
 	}
 	if(g_ListSaveToFlashCount == 0)
 	{
-		ERASE_4K(LIST_DATA_ADDR);//²Á³ý×Ö·û±í´æ·Å»º³åÇø
+		ERASE_4K(LIST_DATA_ADDR);//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½Å»ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 
 
 
-	m_ListSaveAddr = LIST_DATA_ADDR + g_ListSaveToFlashCount * 512;//µÃµ½´æ·ÅÊý¾ÝµØÖ·
+	m_ListSaveAddr = LIST_DATA_ADDR + g_ListSaveToFlashCount * 512;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö·
 	AT91F_DataFlashPageWrite(m_ListSaveAddr,Buffer_writer_I);
 
 
@@ -4417,16 +4417,16 @@ unsigned int __FS_56_Order(void)
 	CodeBarStr[1] = 0xAC;
 	CodeBarStr[2] = 0x12;
 	CodeBarStr[3] = 0xAA;
-	CodeBarStr[4] = g_ListSaveToFlashCount;//´æ´¢ÉÈÇø
-	CodeBarStr[5] = temp2;//´òÓ¡ÏîÊý
-	CodeBarStr[6] = 0;//´òÓ¡µ½µÚ¼¸Ïî
+	CodeBarStr[4] = g_ListSaveToFlashCount;//ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½
+	CodeBarStr[5] = temp2;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+	CodeBarStr[6] = 0;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ú¼ï¿½ï¿½ï¿½
 	CodeBarStr[7] = 0;
 
 	for(i=8;i<40;i++)
 	{
 		CodeBarStr[i] = 0;
 	}
-	g_ListPrintFinish = 0;//×Ü¹²´òÓ¡ÏîÊý
+	g_ListPrintFinish = 0;//ï¿½Ü¹ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 	for(i=0;i<temp2;i++)
 	{
 		g_ListPrintFinish |= (1 << i);
@@ -4449,10 +4449,10 @@ unsigned int __FS_56_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __DC2_AA_Order(void)
-** Descriptions:       °´Ôì±íÎ»ÖÃ´òÓ¡
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½Ã´ï¿½Ó¡
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 
 unsigned int __DC2_AA_Order(void)
@@ -4462,9 +4462,9 @@ unsigned int __DC2_AA_Order(void)
 	unsigned char * p_ParGet;
 	unsigned int  m_ListGetAddr;
 	unsigned char ChaChiBuffer[32];
-	p_ParGet = &CodeBarStr[8];//µÃµ½²ÎÊýÖ¸Õë
+	p_ParGet = &CodeBarStr[8];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 
-	if(s_PrintrConfig.m_ChineseLib == TYPE_GB2312)//ÅÐ¶ÏÏµÍ³×Ö¿â
+	if(s_PrintrConfig.m_ChineseLib == TYPE_GB2312)//ï¿½Ð¶ï¿½ÏµÍ³ï¿½Ö¿ï¿½
 	{
 		m_temp_H = 0xA1;
 		m_temp_M = 0;
@@ -4478,9 +4478,9 @@ unsigned int __DC2_AA_Order(void)
 
 	}
 
-	reg3 = PrinterCore();//µÃµ½´òÓ¡Êý¾Ý´æ´¢µÄÉÈÇø
-	reg0 = PrinterCore();//µÃµ½´òÓ¡µÄ×ÜÏîÊý
-	reg1 = PrinterCore();//µÃµ½´òÓ¡µÄµ±Ç°ÏîÊý
+	reg3 = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ý´æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	reg0 = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	reg1 = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½Äµï¿½Ç°ï¿½ï¿½ï¿½ï¿½
 
 	g_PrintListOrNorm = 0xAA55;
 
@@ -4492,19 +4492,19 @@ unsigned int __DC2_AA_Order(void)
 		{
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+			*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 			*p_ListDataDot++ = m_GetData - g_CalcPrintPos;
 			g_CalcPrintPos = m_GetData;
 		}
 	}
 
 
-	m_ListGetAddr = LIST_DATA_ADDR + reg3 * 512;//¼ÆËã×Ö·û´æ·ÅµÄÇøÓò
+	m_ListGetAddr = LIST_DATA_ADDR + reg3 * 512;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½Åµï¿½ï¿½ï¿½ï¿½ï¿½
 
-	m_ListGetAddr += (reg1 * 32);//¼ÆËãÊý¾ÝËùÔÚµÄÎ»ÖÃ
+	m_ListGetAddr += (reg1 * 32);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Úµï¿½Î»ï¿½ï¿½
 
 
-	ReadNBytes(m_ListGetAddr,ChaChiBuffer,32);//¶Á³ö32¸ö×Ö½Ú
+	ReadNBytes(m_ListGetAddr,ChaChiBuffer,32);//ï¿½ï¿½ï¿½ï¿½32ï¿½ï¿½ï¿½Ö½ï¿½
 /*
 	for(j=0;j<32;j++)
 	{
@@ -4512,14 +4512,14 @@ unsigned int __DC2_AA_Order(void)
 	}*/
 
 
-	p_ParGet += (reg1 * 2);//µÃ±íÏîÊý¾Ý´¦Àí¸ñÊ½
+	p_ParGet += (reg1 * 2);//ï¿½Ã±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ï¿½ï¿½ï¿½Ê½
 
-	j = *p_ParGet;//µÃµ½Êý¾Ý´æ·ÅµÄÆ«ÒÆÁ¿
-	j++;//µÃµ½Êµ¼ÊÊý¾Ý´æ·ÅµÄÆ«ÒÆÁ¿ ÒòÎªµÚÒ»¸ö×Ö½Ú´æ·ÅµÄÊÇÕû¸ö±íÏîµÄÊôÐÔ
+	j = *p_ParGet;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½Æ«ï¿½ï¿½ï¿½ï¿½
+	j++;//ï¿½Ãµï¿½Êµï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½Æ«ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½Îªï¿½ï¿½Ò»ï¿½ï¿½ï¿½Ö½Ú´ï¿½Åµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	temp_H = ChaChiBuffer[j];//µÃµ½Êý¾Ý,ÓÐ¿ÉÄÜÊÇÒ»¸öÐ¡ÓÚ0x80µÄ×Ö·û,Ò²ÓÐ¿ÉÄÜÊÇÒ»¸öºº×Ö
+	temp_H = ChaChiBuffer[j];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½,ï¿½Ð¿ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½Ð¡ï¿½ï¿½0x80ï¿½ï¿½ï¿½Ö·ï¿½,Ò²ï¿½Ð¿ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	g_ListControlFor = (ChaChiBuffer[0] & 0x00FF);//µÃµ½ºº×Ö×Ö·û´òÓ¡µÄ¸ñÊ½
+	g_ListControlFor = (ChaChiBuffer[0] & 0x00FF);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½Ó¡ï¿½Ä¸ï¿½Ê½
 	k = 0;
 	if(temp_H == 0)
 	{
@@ -4530,7 +4530,7 @@ unsigned int __DC2_AA_Order(void)
 
 		if(g_ListPrintFinish == 0x00)
 		{
-			//±íÊ¾´òÓ¡Íê³É
+			//ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½
 			CodeBarStr[0] = 0x12;
 			CodeBarStr[1] = 0xAC;
 			CodeBarStr[2] = 0x12;
@@ -4546,49 +4546,49 @@ unsigned int __DC2_AA_Order(void)
 		if(s_PrintParameters.m_CharType == TYPE_ENGLISH)
 		{
 			CodeBarStr[k++] = temp_H;
-			*p_ParGet += 1;//×Ö·ûÎ»ÖÃ+1
-			*(p_ParGet + 1) = 0;//×Ö·ûÄ¬ÈÏÎª0			
+			*p_ParGet += 1;//ï¿½Ö·ï¿½Î»ï¿½ï¿½+1
+			*(p_ParGet + 1) = 0;//ï¿½Ö·ï¿½Ä¬ï¿½ï¿½Îª0			
 		}
 		else
 		{
-			if(temp_H < m_temp_H)//ÅÐ¶ÏÊÇ·ñÊÇ×Ö·û
+			if(temp_H < m_temp_H)//ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
 			{
-				//±íÊ¾ÊÇ×Ö·û
+				//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½Ö·ï¿½
 				CodeBarStr[k++] = temp_H;
-				*p_ParGet += 1;//×Ö·ûÎ»ÖÃ+1
-				*(p_ParGet + 1) = 0;//×Ö·ûÄ¬ÈÏÎª0
+				*p_ParGet += 1;//ï¿½Ö·ï¿½Î»ï¿½ï¿½+1
+				*(p_ParGet + 1) = 0;//ï¿½Ö·ï¿½Ä¬ï¿½ï¿½Îª0
 			}
 			else
 			{
 				CodeBarStr[k++] = temp_H;
-				//±íÊ¾¿ÉÄÜÊÇºº×Ö,ÐèÒª²é¿´ºóÃæÒ»¸ö×Ö½ÚÊÇ·ñ·ûºÏÒªÇó
+				//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½,ï¿½ï¿½Òªï¿½é¿´ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½Ö½ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½
 				temp_L = ChaChiBuffer[j+1]	  ;
 				if ((temp_L < m_temp_L)||(temp_L == m_temp_M))
 				{
-					//±íÊ¾²»ÊÇºº×Ö
-					CodeBarStr[k++] = 0x00;//²¹0±íÊ¾²»ÊÇºº×Ö
-					*p_ParGet += 1;//×Ö·ûÎ»ÖÃ+1
-					*(p_ParGet + 1) = 0;//×Ö·ûÄ¬ÈÏÎª0
+					//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½
+					CodeBarStr[k++] = 0x00;//ï¿½ï¿½0ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½
+					*p_ParGet += 1;//ï¿½Ö·ï¿½Î»ï¿½ï¿½+1
+					*(p_ParGet + 1) = 0;//ï¿½Ö·ï¿½Ä¬ï¿½ï¿½Îª0
 				}
 				else
 				{
-					CodeBarStr[k++] = temp_L;//µÃµ½ºº×ÖµÄºóÒ»¸ö×Ö·û
-					//ÐèÒªÅÐ¶ÏÊÇ´òÓ¡Ä³Ò»¸öÇøÓò
-					j = *(p_ParGet + 1);//µÃµ½ºº×Ö´òÓ¡ÉÏÏÂ°ëÇø±êÖ¾
+					CodeBarStr[k++] = temp_L;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ÖµÄºï¿½Ò»ï¿½ï¿½ï¿½Ö·ï¿½
+					//ï¿½ï¿½Òªï¿½Ð¶ï¿½ï¿½Ç´ï¿½Ó¡Ä³Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+					j = *(p_ParGet + 1);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ö´ï¿½Ó¡ï¿½ï¿½ï¿½Â°ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾
 					if(j == 0)
 					{
-						//±íÊ¾´òÓ¡µ±Ç°ºº×ÖµÄÉÏ°ëÇø
+						//ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½Ç°ï¿½ï¿½ï¿½Öµï¿½ï¿½Ï°ï¿½ï¿½ï¿½
 
-						//´òÓ¡Êý¾ÝµÄÎ»ÖÃ²»±ä
-						*(p_ParGet + 1) = 1;//ÏÂ´ÎÑ­»·´òÓ¡ÏÂ°ëÇø
+						//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½Î»ï¿½Ã²ï¿½ï¿½ï¿½
+						*(p_ParGet + 1) = 1;//ï¿½Â´ï¿½Ñ­ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½Â°ï¿½ï¿½ï¿½
 
 					}
 					else
 					{
-						g_ListControlFor |= 0x0100;//±íÊ¾´òÓ¡ºº×ÖµÄÏÂ°ëÇø
-						//´òÓ¡µ±Ç°ºº×ÖµÄÏÂ°ëÇøºº×ÖÆ«ÒÆÁ¿ÒªÔö¼Ó2
-						*p_ParGet += 2;//ºº×ÖÎ»ÖÃ¼Ó2
-						*(p_ParGet + 1) = 0;//´òÓ¡ÉÏ°ëÇø
+						g_ListControlFor |= 0x0100;//ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Öµï¿½ï¿½Â°ï¿½ï¿½ï¿½
+						//ï¿½ï¿½Ó¡ï¿½ï¿½Ç°ï¿½ï¿½ï¿½Öµï¿½ï¿½Â°ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½ï¿½ï¿½2
+						*p_ParGet += 2;//ï¿½ï¿½ï¿½ï¿½Î»ï¿½Ã¼ï¿½2
+						*(p_ParGet + 1) = 0;//ï¿½ï¿½Ó¡ï¿½Ï°ï¿½ï¿½ï¿½
 					}
 				}
 
@@ -4604,9 +4604,9 @@ unsigned int __DC2_AA_Order(void)
 	}
 	CodeBarStr[k++] = 0x12;
 	CodeBarStr[k++] = 0xAA;
-	CodeBarStr[k++] = reg3;//´æ´¢ÉÈÇø
-	CodeBarStr[k++] = reg0;//´òÓ¡ÏîÊý
-	CodeBarStr[k++] = reg1;//´òÓ¡µ½µÚ¼¸Ïî
+	CodeBarStr[k++] = reg3;//ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½
+	CodeBarStr[k++] = reg0;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+	CodeBarStr[k++] = reg1;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ú¼ï¿½ï¿½ï¿½
 
 	s_PrintOrderstr.m_GetdataPos = k;
 	s_PrintOrderstr.pSpecialposition = CodeBarStr;
@@ -4615,10 +4615,10 @@ unsigned int __DC2_AA_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __DC2_AD_Order(void)
-** Descriptions:       ÉèÖÃDUMPÄ£Ê½
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½DUMPÄ£Ê½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __DC2_AD_Order(void)
 {
@@ -4627,8 +4627,8 @@ unsigned int __DC2_AD_Order(void)
 	{
 
 	};
-	g_DetPaperNoprint = 0;//ÇåÍ£»ú±êÖ¾
-	g_DetPaperGapSpace = 0;//ÇåÖ½·ìÎ»ÖÃ¼ì²â±êÖ¾
+	g_DetPaperNoprint = 0;//ï¿½ï¿½Í£ï¿½ï¿½ï¿½ï¿½Ö¾
+	g_DetPaperGapSpace = 0;//ï¿½ï¿½Ö½ï¿½ï¿½Î»ï¿½Ã¼ï¿½ï¿½ï¿½Ö¾
 	return PROCESS_CONTINUE;
 }
 unsigned int __DC2_13_Order(void)
@@ -4649,10 +4649,10 @@ unsigned int __DC2_13_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __DC2_AD_Order(void)
-** Descriptions:       ÉèÖÃDUMPÄ£Ê½
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ 12 AE 53 AA 35 55
+** Descriptions:       ï¿½ï¿½ï¿½ï¿½DUMPÄ£Ê½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½ 12 AE 53 AA 35 55
 *********************************************************************************************************/
 unsigned int __DC2_AE_Order(void)
 {
@@ -4688,10 +4688,10 @@ unsigned int __DC2_AE_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_38_Order(void)
-** Descriptions:       ÉèÖÃ´òÓ¡Ó¢ÎÄ×Ö·û
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½Ã´ï¿½Ó¡Ó¢ï¿½ï¿½ï¿½Ö·ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __DC2_AB_Order(void)
 {
@@ -4713,9 +4713,9 @@ unsigned int __DC2_AB_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_38_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __DC2_AC_Order(void)
 {
@@ -4725,11 +4725,11 @@ unsigned int __DC2_AC_Order(void)
 		return PROCESS_CONTINUE;
 	}
 	*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-	*p_ListDataDot++ = PRINT_CURVE;//´òÓ¡Êý¾ÝÍ·
-	//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-	*p_ListDataDot++ = p_ListPrease->m_PrintDir;//´òÓ¡·½Ïò
+	*p_ListDataDot++ = PRINT_CURVE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+	//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+	*p_ListDataDot++ = p_ListPrease->m_PrintDir;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 	p_ListSave = p_ListDataDot;
-	p_ListPrease->m_PrintLineHigh = 1;//×ÝÏò·Å´ó±¶Êý
+	p_ListPrease->m_PrintLineHigh = 1;//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 
 	for (m_Wide=BUFFER_SHORT_LENGTH;m_Wide>0;m_Wide--)
 	{
@@ -4763,17 +4763,17 @@ unsigned int __DC2_AC_Order(void)
 		Crev1_min++;
 
 	}
-	g_CalcPrintPos = s_PrintParameters.m_positions;//¸øÂúµã
+	g_CalcPrintPos = s_PrintParameters.m_positions;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	p_ListDataDot += BUFFER_SHORT_LENGTH;
 	return PROCESS_FINISH;
 }
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_38_Order(void)
-** Descriptions:       ÉèÖÃ´òÓ¡Ó¢ÎÄ×Ö·û
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½ï¿½Ã´ï¿½Ó¡Ó¢ï¿½ï¿½ï¿½Ö·ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_38_Order(void)
 {
@@ -4785,54 +4785,54 @@ unsigned int __FS_38_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_21_Order(void)
 ** Descriptions:       
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 
-Î» 	1/0 	Ê®Áù½øÖÆÂë 	Ê®½øÖÆÂë 	¹¦ÄÜ 
-0,1 	? 	-- 	-- 	Î´¶¨Òå 
-2 	0 	00 	0 	È¡Ïû±¶¿í 
-	1 	04 	4 	Ñ¡Ôñ±¶¿í 
-3 	0 	00 	0 	È¡Ïû±¶¸ß 
-	1 	08 	8 	Ñ¡Ôñ±¶¸ß 
-4-6 	? 	--- 	--- 	Î´¶¨Òå 
-7 	0 	00 	0 	È¡ÏûÏÂ»®Ïß 
-	1 	80 	128 	Ñ¡ÔñÏÂ»®Ïß 
+Î» 	1/0 	Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 	Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 	ï¿½ï¿½ï¿½ï¿½ 
+0,1 	? 	-- 	-- 	Î´ï¿½ï¿½ï¿½ï¿½ 
+2 	0 	00 	0 	È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 
+	1 	04 	4 	Ñ¡ï¿½ñ±¶¿ï¿½ 
+3 	0 	00 	0 	È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 
+	1 	08 	8 	Ñ¡ï¿½ñ±¶¸ï¿½ 
+4-6 	? 	--- 	--- 	Î´ï¿½ï¿½ï¿½ï¿½ 
+7 	0 	00 	0 	È¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½ 
+	1 	80 	128 	Ñ¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½ 
 
 *********************************************************************************************************/
 
 unsigned int __FS_21_Order(void)
 {
 	m_GetData =  PrinterCore();
-	//Ñ¡Ôñ×ÖÌå
+	//Ñ¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	//Ñ¡Ôñ±¶¸ßÄ£Ê½
+	//Ñ¡ï¿½ñ±¶¸ï¿½Ä£Ê½
 	if((m_GetData & 0x8) == 0)
 	{
-		s_PrintParameters.m_VertZoomOut = 1;//È¡Ïû±¸¸ß
+		s_PrintParameters.m_VertZoomOut = 1;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	else
 	{
-		s_PrintParameters.m_VertZoomOut = 2;//Éè±¸±¸¸ß
+		s_PrintParameters.m_VertZoomOut = 2;//ï¿½è±¸ï¿½ï¿½ï¿½ï¿½
 	}
-	//Ñ¡Ôñ±¶¿íÄ£Ê½
+	//Ñ¡ï¿½ñ±¶¿ï¿½Ä£Ê½
 	if((m_GetData & 0x4) == 0)
 	{
-		s_PrintParameters.m_HoriZoomOut = 1;//È¡Ïû±¶¿í
+		s_PrintParameters.m_HoriZoomOut = 1;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 	else
 	{
-		s_PrintParameters.m_HoriZoomOut = 2;//ÉèÖÃ±¶¿í
+		s_PrintParameters.m_HoriZoomOut = 2;//ï¿½ï¿½ï¿½Ã±ï¿½ï¿½ï¿½
 	}
-	//Ñ¡ÔñÏÂ»®Ïß
+	//Ñ¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½
 	if((m_GetData & 0x80) == 0)
 	{
-		s_PrintParameters.m_Score_NOR &= 0x1;//È¡ÏûÏÂ»®Ïß
+		s_PrintParameters.m_Score_NOR &= 0x1;//È¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½
 	}
 	else
 	{
 		s_PrintParameters.m_Score_NOR &= 0x1;
-		s_PrintParameters.m_Score_NOR |= 2;//Ñ¡ÔñÏÂ»®Ïß
+		s_PrintParameters.m_Score_NOR |= 2;//Ñ¡ï¿½ï¿½ï¿½Â»ï¿½ï¿½ï¿½
 	}
 	return PROCESS_CONTINUE;
 }
@@ -4840,9 +4840,9 @@ unsigned int __FS_21_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_26_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_26_Order(void)
 {
@@ -4852,9 +4852,9 @@ unsigned int __FS_26_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_2E_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_2E_Order(void)
 {
@@ -4864,15 +4864,15 @@ unsigned int __FS_2E_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_04_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-//°æÈ¨ËùÓÐ£¬±±¾©ÈÙ´ï´´ÐÂ¿Æ¼¼ÓÐÏÞ¹«Ë¾
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+//ï¿½ï¿½È¨ï¿½ï¿½ï¿½Ð£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ù´ï´´ï¿½Â¿Æ¼ï¿½ï¿½ï¿½ï¿½Þ¹ï¿½Ë¾
 //1C 04 AA 55 A5 5A 11 77 77 77 2E 72 64 2D 63 6E 2E 63 6F 6D 00
 *********************************************************************************************************/
 unsigned int __FS_04_Order(void)
 {
-//´òÓ¡¹«Ë¾ÐÅÏ¢
+//ï¿½ï¿½Ó¡ï¿½ï¿½Ë¾ï¿½ï¿½Ï¢
 unsigned int	m_Reg_R0;
 unsigned short com,i;
 	com = 0;
@@ -4934,25 +4934,25 @@ unsigned short com,i;
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __FS_70_Order(void)
-** Descriptions:       1C 70 ´òÓ¡NVÎ»Í¼
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 70 ï¿½ï¿½Ó¡NVÎ»Í¼
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_70_Order(void)
 {
-	if (g_CalcPrintPos > g_SavePrintPos)////ÅÐ¶ÏÊÇ·ñ´óÓÚÆðÊ¼Î»ÖÃ
+	if (g_CalcPrintPos > g_SavePrintPos)////ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 	{
 		__SETPRIMASK();
 		Receive_count += 2;
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-		//m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+		//m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		return PROCESS_FINISH;
 	}
-	//ÕýÊ½´¦ÀíÍ¼ÐÎ
-	m_GetData = PrinterCore();//µÃµ½Í¼ÐÎ±àºÅ
+	//ï¿½ï¿½Ê½ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î±ï¿½ï¿½
 	Buffer_writer_I = &(p_ListPrease->m_ListBuffer[700]);
 	if(m_GetData == 0)
 	{
@@ -4960,7 +4960,7 @@ unsigned int __FS_70_Order(void)
 		return PROCESS_IN_LOOP;
 	}
 	m_GetData -= 1;
-	m_GetData = m_GetData * 4;//µÃµ½µØÖ·Æ«ÒÆÁ¿
+	m_GetData = m_GetData * 4;//ï¿½Ãµï¿½ï¿½ï¿½Ö·Æ«ï¿½ï¿½ï¿½ï¿½
 
 //	Getdata_ok = 0;
 	AT91F_DataFlashADDRRead(NV_MAP_LIST_ADDR + m_GetData,2,Buffer_writer_I);
@@ -4971,29 +4971,29 @@ unsigned int __FS_70_Order(void)
 	{
 		return PROCESS_IN_LOOP;
 	}
-	m_GetData = PrinterCore();//µÃµ½Í¼ÐÎ¸ñÊ½¿ØÖÆ×Ö
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î¸ï¿½Ê½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 	if((m_GetData == 0) || (m_GetData == 48))
 	{
-		m_charType = 0x11;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x11;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	else if((m_GetData == 1) || (m_GetData == 49))
 	{
-		m_charType = 0x21;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x21;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	else if((m_GetData == 2) || (m_GetData == 50))
 	{
-		m_charType = 0x12;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x12;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	else
 	{
-		m_charType = 0x22;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x22;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 
 	AT91F_DataFlashADDRRead(g_NVMapPrintAddr,2,Buffer_writer_I);
 
 
-	m_len = Buffer_writer_I[0];//µÃµ½×Ü¿í¶È
+	m_len = Buffer_writer_I[0];//ï¿½Ãµï¿½ï¿½Ü¿ï¿½ï¿½ï¿½
 	m_high = Buffer_writer_I[1] * 8;
 	
 
@@ -5026,15 +5026,15 @@ unsigned int __FS_70_Order(void)
 		m_Wide = m_len;
 	}
 
-	g_NVMapPrintAddr += 4;//ÊÕ¾Ý´æ·ÅµØÖ·
+	g_NVMapPrintAddr += 4;//ï¿½Õ¾Ý´ï¿½Åµï¿½Ö·
 
 	CodeBarStr[0] = 0x1D;
 	CodeBarStr[1] = 0xFA;
 	CodeBarStr[2] = m_charType;
-	CodeBarStr[3] = m_len;//Êµ¼ÊÊý¾Ý´æ·Å¿í¶È×Ö½ÚÊý
-	CodeBarStr[4] = m_Wide;//´òÓ¡¿í¶È×Ö½ÚÊý
-	CodeBarStr[5] = (m_high >> 8) & 0xff;//´òÓ¡¸ß¶È
-	CodeBarStr[6] = m_high & 0xff;//´òÓ¡¸ß¶È
+	CodeBarStr[3] = m_len;//Êµï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Å¿ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½
+	CodeBarStr[4] = m_Wide;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½
+	CodeBarStr[5] = (m_high >> 8) & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
+	CodeBarStr[6] = m_high & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
 	m_GetData = 0;
 	s_PrintOrderstr.m_GetdataPos = 7;
 	s_PrintOrderstr.pSpecialposition = CodeBarStr;
@@ -5043,10 +5043,10 @@ unsigned int __FS_70_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:    unsigned int __FS_71_Order(void)
-** Descriptions:       1C 71ÏÂÔØ¶à¸öNVÎ»Í¼
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1C 71ï¿½ï¿½ï¿½Ø¶ï¿½ï¿½NVÎ»Í¼
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __FS_71_Order(void)
 {
@@ -5055,16 +5055,16 @@ unsigned int __FS_71_Order(void)
 	FS q n [xL xH yL yH d1...dk]1...[ xL xH yL yH d1...dk]n
 	1C 71 n [xL xH yL yH d1...dk]1...[ xL xH yL yH d1...dk]n
 	Total defined data area = 150K bytes
-	n ÏÂÔØÍ¼ÐÎ×Ü¸öÊý
-	xL xH ºáÏò¿í¶È ×Ö½Ú  ¿í¶ÈµÈÓÚ (xH*256 + xL)*8;
-	 yL yH ×ÝÏò¸ß¶È ×Ö½Ú ¸ß¶ÈµÈÓÚ (yH*256 + yL)*8;
+	n ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½Ü¸ï¿½ï¿½ï¿½
+	xL xH ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Ö½ï¿½  ï¿½ï¿½ï¿½Èµï¿½ï¿½ï¿½ (xH*256 + xL)*8;
+	 yL yH ï¿½ï¿½ï¿½ï¿½ß¶ï¿½ ï¿½Ö½ï¿½ ï¿½ß¶Èµï¿½ï¿½ï¿½ (yH*256 + yL)*8;
 
 	*/
 	unsigned int	m_Reg_R0;
 	unsigned short k,i,com;
 	Buffer_writer_I = &(p_ListPrease->m_ListBuffer[700]);
 	Erase_Sector = 0;
-	k = PrinterCore();//Í¼ÐÎ¸öÊý
+	k = PrinterCore();//Í¼ï¿½Î¸ï¿½ï¿½ï¿½
 	for (i=0;i<256;i++)
 	{
 		Buffer_writer_I[i]= 0;
@@ -5072,7 +5072,7 @@ unsigned int __FS_71_Order(void)
 	if(k == 0)
 	{
 
-		AT91F_DataFlashPageWrite (NV_MAP_LIST_ADDR,Buffer_writer_I);//±£´æNVMAPµØÖ·ÐÅÏ¢
+		AT91F_DataFlashPageWrite (NV_MAP_LIST_ADDR,Buffer_writer_I);//ï¿½ï¿½ï¿½ï¿½NVMAPï¿½ï¿½Ö·ï¿½ï¿½Ï¢
 		return PROCESS_IN_LOOP;
 	}
 	m_GetDataAddrss = (U32)NV_MAP_TEMP_BUFF;
@@ -5081,20 +5081,20 @@ unsigned int __FS_71_Order(void)
 	{
 		//NVMAP_TEMP_Addr NVMAP_SAVE_Addr
 
-		NVMAP_TEMP_Addr[mapHigh] = m_GetDataAddrss;//Êý¾Ý±£´æÁÙÊ±µØÖ·
+		NVMAP_TEMP_Addr[mapHigh] = m_GetDataAddrss;//ï¿½ï¿½ï¿½Ý±ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½Ö·
 
-		m_Wide = PrinterCore();//µÃµ½Í¼ÐÎµÄ¿í¶È ¿í¶È £½ m_Wide ¡Á 8;
+		m_Wide = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ m_Wide ï¿½ï¿½ 8;
 		m_Wide += PrinterCore() << 8;
 
-		m_high = PrinterCore();//µÃµ½¸ß¶È×Ö½ÚÊý¸ß¶ÈµÄµãÊýÎª m_high ¡Á 8
+		m_high = PrinterCore();//ï¿½Ãµï¿½ï¿½ß¶ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ß¶ÈµÄµï¿½ï¿½ï¿½Îª m_high ï¿½ï¿½ 8
 		m_high += PrinterCore() << 8;
 
-		NVMAP_WL_List[mapHigh*2] = m_Wide;//¿í¶È
-		NVMAP_WL_List[mapHigh*2+1] = m_high;//¸ß¶È
+		NVMAP_WL_List[mapHigh*2] = m_Wide;//ï¿½ï¿½ï¿½ï¿½
+		NVMAP_WL_List[mapHigh*2+1] = m_high;//ï¿½ß¶ï¿½
 
 
-		m_len = m_Wide * m_high * 8;//µÃµ½×Ö½Ú×Ü³¤¶È
-		m_CharWide = m_Wide * 8;//µÃµ½Í¼ÐÎ¿í¶È
+		m_len = m_Wide * m_high * 8;//ï¿½Ãµï¿½ï¿½Ö½ï¿½ï¿½Ü³ï¿½ï¿½ï¿½
+		m_CharWide = m_Wide * 8;//ï¿½Ãµï¿½Í¼ï¿½Î¿ï¿½ï¿½ï¿½
 
 
 		m_Reg_R0 = 0;
@@ -5123,7 +5123,7 @@ unsigned int __FS_71_Order(void)
 					
 					m_Reg_R0 = 0;
 					AT91F_DataFlashPageWrite (m_GetDataAddrss,Buffer_writer_I);
-					//for(i=0;i<0x13BFF;i++);//ÔÚµÈÓÚ0x13BFFÑÓÊ±Ô¼µÈÓÚ50ms
+					//for(i=0;i<0x13BFF;i++);//ï¿½Úµï¿½ï¿½ï¿½0x13BFFï¿½ï¿½Ê±Ô¼ï¿½ï¿½ï¿½ï¿½50ms
 					m_GetDataAddrss += 0x200;
 				}
 			}
@@ -5133,7 +5133,7 @@ unsigned int __FS_71_Order(void)
 
 			PRINTER_PDL.SYS._LED_Stauts_Trig();
 			AT91F_DataFlashPageWrite (m_GetDataAddrss,Buffer_writer_I);
-			//for(i=0;i<0x13BFF;i++);//ÔÚµÈÓÚ0x13BFFÑÓÊ±Ô¼µÈÓÚ50ms
+			//for(i=0;i<0x13BFF;i++);//ï¿½Úµï¿½ï¿½ï¿½0x13BFFï¿½ï¿½Ê±Ô¼ï¿½ï¿½ï¿½ï¿½50ms
 			m_GetDataAddrss += 0x200;
 		}
 	}
@@ -5143,14 +5143,14 @@ unsigned int __FS_71_Order(void)
 	for(mapHigh=0;mapHigh < k;mapHigh++ )
 	{
 
-		m_Wide = NVMAP_WL_List[mapHigh*2];//¿í¶È
-		m_high = NVMAP_WL_List[mapHigh*2+1];//¸ß¶È
+		m_Wide = NVMAP_WL_List[mapHigh*2];//ï¿½ï¿½ï¿½ï¿½
+		m_high = NVMAP_WL_List[mapHigh*2+1];//ï¿½ß¶ï¿½
 
 		if((m_Wide * 8)  > PRINT_HEAD_LENGTH)
 		{
 			m_Wide = 48;
 		}
-		//================Êý¾ÝÕûÀí======================================
+		//================ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½======================================
 		NVMAP_SAVE_Addr[mapHigh] = g_MAP_ADDR_G;
 
 		m_GetDataAddrss = NVMAP_TEMP_Addr[mapHigh];
@@ -5158,7 +5158,7 @@ unsigned int __FS_71_Order(void)
 		PRINTER_PDL.SYS._LED_Stauts_Trig();
 		ProcessNVBitMap(m_GetDataAddrss,g_MAP_ADDR_G,m_Wide,m_high,&(p_ListPrease->m_ListBuffer[0]));
 	}
-	//±£´æÍ¼ÐÎÊý¾ÝÆðÊ¼µØÖ·
+	//ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
 	for (i=0;i<256;i++)
 	{
 		Buffer_writer_I[i]= 0;
@@ -5170,9 +5170,9 @@ unsigned int __FS_71_Order(void)
 		Buffer_writer_I[i++] = NVMAP_SAVE_Addr[mapHigh] & 0xffff;
 	}
 	PRINTER_PDL.SYS._LED_Stauts_Trig();
-	AT91F_DataFlashPageWrite (NV_MAP_LIST_ADDR,Buffer_writer_I);//±£´æNVMAPµØÖ·ÐÅÏ¢
+	AT91F_DataFlashPageWrite (NV_MAP_LIST_ADDR,Buffer_writer_I);//ï¿½ï¿½ï¿½ï¿½NVMAPï¿½ï¿½Ö·ï¿½ï¿½Ï¢
 //	AT91F_WDTRestart(pWDTC) ;
-	//for(i=0;i<0x13BFF;i++);//ÔÚµÈÓÚ0x13BFFÑÓÊ±Ô¼µÈÓÚ50ms
+	//for(i=0;i<0x13BFF;i++);//ï¿½Úµï¿½ï¿½ï¿½0x13BFFï¿½ï¿½Ê±Ô¼ï¿½ï¿½ï¿½ï¿½50ms
 //	AT91F_WDTRestart(pWDTC) ;
 	//SET_H_LED;						// turn LED1 (DS1) on
 
@@ -5185,35 +5185,35 @@ unsigned int __FS_71_Order(void)
 // *********************************************************************************************************
 // *********************************************************************************************************
 // *********************************************************************************************************
-// ******************************ÒÔÏÂÎª1DÃüÁî½âÎöº¯Êý***************************************************************************
+// ******************************ï¿½ï¿½ï¿½ï¿½Îª1Dï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½***************************************************************************
 // *********************************************************************************************************
 // *********************************************************************************************************
 // *********************************************************************************************************
 /*
 *******************************************************************************************************************
-[¸ñÊ½]	ASCIIÂë		GS ! n
-		Ê®Áù½øÖÆÂë	1D 21 n
-		Ê®½øÖÆÂë		29 33 n
-[·¶Î§] 0 ¡Ü n ¡Ü 255 £¨1 ¡Ü ×ÝÏò·Å´ó±¶Êý ¡Ü 8£¬1 ¡Ü ºáÏò·Å´ó±¶Êý ¡Ü 8£© 
-[ÃèÊö] Ò»¸ö byte ÓÐ 8 Î»£¬ÓÃ 0 µ½ 2 Î»Ñ¡Ôñ×Ö·û¸ß¶È£¬4 µ½ 6 Î»Ñ¡Ôñ×Ö·û¿í¶È
+[ï¿½ï¿½Ê½]	ASCIIï¿½ï¿½		GS ! n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½	1D 21 n
+		Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½		29 33 n
+[ï¿½ï¿½Î§] 0 ï¿½ï¿½ n ï¿½ï¿½ 255 ï¿½ï¿½1 ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ ï¿½ï¿½ 8ï¿½ï¿½1 ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ ï¿½ï¿½ 8ï¿½ï¿½ 
+[ï¿½ï¿½ï¿½ï¿½] Ò»ï¿½ï¿½ byte ï¿½ï¿½ 8 Î»ï¿½ï¿½ï¿½ï¿½ 0 ï¿½ï¿½ 2 Î»Ñ¡ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ß¶È£ï¿½4 ï¿½ï¿½ 6 Î»Ñ¡ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½
 
 
 
 *******************************************************************************************************************
 **/
-//1B 21 n Ñ¡Ôñ´òÓ¡Ä£Ê½
+//1B 21 n Ñ¡ï¿½ï¿½ï¿½Ó¡Ä£Ê½
 
 unsigned int __GS_21_Order(void)
 {
 	m_GetData =  PrinterCore();
 
-	//Ñ¡Ôñ¸ß
+	//Ñ¡ï¿½ï¿½ï¿½
 
-	s_PrintParameters.m_VertZoomOut = (m_GetData&0x7) + 1;//Éè±¸±¸¸ß
+	s_PrintParameters.m_VertZoomOut = (m_GetData&0x7) + 1;//ï¿½è±¸ï¿½ï¿½ï¿½ï¿½
 
-	//Ñ¡Ôñ¿í
+	//Ñ¡ï¿½ï¿½ï¿½
 
-	s_PrintParameters.m_HoriZoomOut = ((m_GetData >> 4)&0x7) + 1;//È¡Ïû±¶¿í
+	s_PrintParameters.m_HoriZoomOut = ((m_GetData >> 4)&0x7) + 1;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 
 	return PROCESS_CONTINUE;
@@ -5222,10 +5222,10 @@ unsigned int __GS_21_Order(void)
 
 /* ********************************************************************************************************
 ** Function name:     unsigned int __GS_76_Order(void)
-** Descriptions:       ´òÓ¡¹âÕ¤Í¼ÐÎ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡ï¿½ï¿½Õ¤Í¼ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 ******************************************************************************************************** */
 unsigned int __GS_76_Order(void)
 {
@@ -5236,7 +5236,7 @@ unsigned int __GS_76_Order(void)
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-	//	m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+	//	m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		return PROCESS_FINISH;
 		//goto ProcessEnd;
 	}
@@ -5244,29 +5244,29 @@ unsigned int __GS_76_Order(void)
 
 	if(m_GetData == 0x30)
 	{
-		//ÕýÊ½´¦ÀíÍ¼ÐÎ
+		//ï¿½ï¿½Ê½ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
 
-		m_GetData = PrinterCore();//µÃµ½Í¼ÐÎ¸ñÊ½¿ØÖÆ×Ö
+		m_GetData = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î¸ï¿½Ê½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		if((m_GetData == 0) || (m_GetData == 48))
 		{
-			m_charType = 0x11;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+			m_charType = 0x11;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 		}
 		else if((m_GetData == 1) || (m_GetData == 49))
 		{
-			m_charType = 0x21;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+			m_charType = 0x21;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 		}
 		else if((m_GetData == 2) || (m_GetData == 50))
 		{
-			m_charType = 0x12;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+			m_charType = 0x12;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 		}
 		else
 		{
-			m_charType = 0x22;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+			m_charType = 0x22;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 		}
 
-		m_len = PrinterCore();//¿í¶ÈµÍ8Î»
-		m_Wide = PrinterCore() ;//¿í¶È¸ß8Î»
-		m_len += m_Wide << 8;//µÃµ½×Ü¿í¶È
+		m_len = PrinterCore();//ï¿½ï¿½ï¿½Èµï¿½8Î»
+		m_Wide = PrinterCore() ;//ï¿½ï¿½ï¿½È¸ï¿½8Î»
+		m_len += m_Wide << 8;//ï¿½Ãµï¿½ï¿½Ü¿ï¿½ï¿½ï¿½
 		m_Wide = BUFFER_SHORT_LENGTH * 2 ;
 		if((m_charType & 0xf0) == 0x20)
 		{
@@ -5286,10 +5286,10 @@ unsigned int __GS_76_Order(void)
 		CodeBarStr[0] = 0x1D;
 		CodeBarStr[1] = 0xAA;
 		CodeBarStr[2] = m_charType;
-		CodeBarStr[3] = m_len;//´òÓ¡¿í¶È
-		CodeBarStr[4] = m_Wide;//¶àÓà×Ö½Ú
-		CodeBarStr[5] = PrinterCore();//´òÓ¡¸ß¶È
-		CodeBarStr[6] = PrinterCore();//´òÓ¡¸ß¶È
+		CodeBarStr[3] = m_len;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+		CodeBarStr[4] = m_Wide;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½
+		CodeBarStr[5] = PrinterCore();//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
+		CodeBarStr[6] = PrinterCore();//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
 		m_GetData = 0;
 		s_PrintOrderstr.m_GetdataPos = 7;
 		s_PrintOrderstr.pSpecialposition = CodeBarStr;
@@ -5298,10 +5298,10 @@ unsigned int __GS_76_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_AA_Order(void)
-** Descriptions:       ´òÓ¡Î»Í¼
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡Î»Í¼
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_AA_Order(void)
 {
@@ -5310,19 +5310,19 @@ unsigned int __GS_AA_Order(void)
 	unsigned char m_Bydat;
 	//**************************************************************************
 	*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-	*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-	//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-	m_charType = PrinterCore();//µÃµ½·Å´óÏµÊý
-	m_len =  PrinterCore();//µÃµ½´òÓ¡¿í¶ÈÏµÊý
+	*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+	//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+	m_charType = PrinterCore();//ï¿½Ãµï¿½ï¿½Å´ï¿½Ïµï¿½ï¿½
+	m_len =  PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ïµï¿½ï¿½
 	m_Reg_R0 = m_len * 8;
 	p_ListPrease->m_MapFlag = 0xAA;
 	m_Wide = (m_charType >> 4) & 0xf;
 	k = m_Wide;
-	*p_ListDataDot++ = (m_Reg_R0 << 4) | m_Wide;//×Ö·û¿í¶È·Å´ó
-	m_Wide = PrinterCore();//µÃµ½¶àÓà×Ö½Ú
+	*p_ListDataDot++ = (m_Reg_R0 << 4) | m_Wide;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+	m_Wide = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½
 
-	mapHigh = PrinterCore();//¸ß¶ÈµÍ8Î»
-	mapHigh += (PrinterCore() << 8);//¸ß¶È¸ß8Î»
+	mapHigh = PrinterCore();//ï¿½ß¶Èµï¿½8Î»
+	mapHigh += (PrinterCore() << 8);//ï¿½ß¶È¸ï¿½8Î»
 
 	if (mapHigh > 24)
 	{
@@ -5342,9 +5342,9 @@ unsigned int __GS_AA_Order(void)
 	}
 	m_high = mapHigh - g_mapCount;
 
-	m_charType = m_charType & 0xf;//¸ß¶È·Å´ó±¶Êý
+	m_charType = m_charType & 0xf;//ï¿½ß¶È·Å´ï¿½ï¿½ï¿½
 
-	*p_ListDataDot++ = ((g_mapCount) << 4) | m_charType;//Í¼ÐÎµÄ¸ß¶È²»·¢Éú±ä»¯
+	*p_ListDataDot++ = ((g_mapCount) << 4) | m_charType;//Í¼ï¿½ÎµÄ¸ß¶È²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ä»¯
 	*p_ListDataDot++ = 0;
 	//-------------
 
@@ -5390,8 +5390,8 @@ unsigned int __GS_AA_Order(void)
 	}
 	if (m_high != 0)
 	{
-		CodeBarStr[5] = m_high & 0xff;//´òÓ¡¸ß¶È
-		CodeBarStr[6] = (m_high>>8) & 0xff;//´òÓ¡¸ß¶È
+		CodeBarStr[5] = m_high & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
+		CodeBarStr[6] = (m_high>>8) & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
 		m_GetData = 0;
 		s_PrintOrderstr.m_GetdataPos = 7;
 		s_PrintOrderstr.pSpecialposition = CodeBarStr;
@@ -5411,18 +5411,18 @@ unsigned int __GS_AA_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_28_Order(void)
-** Descriptions:       ´òÓ¡QRÌõÂë
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
- ASCII£º GS ( 1 ml mh v e [d] 
-Ê®½øÖÆ£º 29 40 49 ml mh v e [d] 
-Ê®Áù½øÖÆ£º 1D 28 31 ml mh v e [d] 
-ËµÃ÷£º1¡¢mh¡Á256+ml Êý¾Ý×Ö½ÚÊý£¨º¬ v,e£© 2¡¢v=1¡«9£¬QR Âë°æ±¾ºÅ£¨0 ±íÊ¾×Ô¶¯Ñ¡Ôñ°æ±¾£©
-3¡¢e=0¡«3£¬ECC ¾À´í¼¶±ð(ÒÀ´Î¶ÔÓ¦ L:7%, M:15%,Q:25%,H:30%) 
-4¡¢[d] Êý¾Ý(ÈÎÒâÄÚÈÝ)£» 5¡¢QR Âë·ûºÅÄ£¿éµÄ´óÐ¡ÎªÒ»Î¬ÌõÂëÕ­Ìõ³ß´çµÄ 3 ±¶¡£
+** Descriptions:       ï¿½ï¿½Ó¡QRï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+ ASCIIï¿½ï¿½ GS ( 1 ml mh v e [d] 
+Ê®ï¿½ï¿½ï¿½Æ£ï¿½ 29 40 49 ml mh v e [d] 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½Æ£ï¿½ 1D 28 31 ml mh v e [d] 
+Ëµï¿½ï¿½ï¿½ï¿½1ï¿½ï¿½mhï¿½ï¿½256+ml ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ v,eï¿½ï¿½ 2ï¿½ï¿½v=1ï¿½ï¿½9ï¿½ï¿½QR ï¿½ï¿½æ±¾ï¿½Å£ï¿½0 ï¿½ï¿½Ê¾ï¿½Ô¶ï¿½Ñ¡ï¿½ï¿½æ±¾ï¿½ï¿½
+3ï¿½ï¿½e=0ï¿½ï¿½3ï¿½ï¿½ECC ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(ï¿½ï¿½ï¿½Î¶ï¿½Ó¦ L:7%, M:15%,Q:25%,H:30%) 
+4ï¿½ï¿½[d] ï¿½ï¿½ï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)ï¿½ï¿½ 5ï¿½ï¿½QR ï¿½ï¿½ï¿½ï¿½ï¿½Ä£ï¿½ï¿½Ä´ï¿½Ð¡ÎªÒ»Î¬ï¿½ï¿½ï¿½ï¿½Õ­ï¿½ï¿½ï¿½ß´ï¿½ï¿½ 3 ï¿½ï¿½ï¿½ï¿½
 *********************************************************************************************************/
-char	QRStrBuffer[1024];//ÌõÂë»º³åÇø
+char	QRStrBuffer[1024];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½
 unsigned char g_QRLevel,g_Version;
 unsigned short g_QRLen;
 QRcode *qrcode=NULL;
@@ -5436,14 +5436,14 @@ unsigned int __GS_28_Order(void)
 	unsigned char m_pL,m_pH,m_cn,m_fn;
 	
 	
-	if (g_CalcPrintPos > g_SavePrintPos)////ÅÐ¶ÏÊÇ·ñ´óÓÚÆðÊ¼Î»ÖÃ
+	if (g_CalcPrintPos > g_SavePrintPos)////ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 	{
 		__SETPRIMASK();
 		Receive_count += 2;
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-	//	m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+	//	m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		return  PROCESS_FINISH;
 	}
 	m_charType = PrinterCore();
@@ -5462,8 +5462,8 @@ unsigned int __GS_28_Order(void)
 		//{
 		//	QRStrBuffer[i] = 0;
 		//}
-		m_Reg_R0 = PrinterCore();//µÃµ½°æ±¾ºÅ
-		mapHigh  = PrinterCore();//µÃµ½¾À´íµÈ¼¶
+		m_Reg_R0 = PrinterCore();//ï¿½Ãµï¿½ï¿½æ±¾ï¿½ï¿½
+		mapHigh  = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È¼ï¿½
 
 
 		//m_Wide -= 2;
@@ -5482,16 +5482,16 @@ unsigned int __GS_28_Order(void)
 			if(s_CodeBarCon.m_BarSpace > g_CalcPrintPos)
 			{
 				*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-				*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+				*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 				*p_ListDataDot++ = s_CodeBarCon.m_BarSpace - g_CalcPrintPos;
 				g_CalcPrintPos = s_CodeBarCon.m_BarSpace;
 			}
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-			//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-			*p_ListDataDot++ = (qrcode->width << 4) | s_PrintParameters.m_QRZoom;//×Ö·û¿í¶È·Å´ó
-			*p_ListDataDot++ = ((qrcode->width+4) << 4) | s_PrintParameters.m_QRZoom;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+			*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+			//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+			*p_ListDataDot++ = (qrcode->width << 4) | s_PrintParameters.m_QRZoom;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+			*p_ListDataDot++ = ((qrcode->width+4) << 4) | s_PrintParameters.m_QRZoom;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 			//-------------
 			*p_ListDataDot++ = 0;
 			if (p_ListPrease->m_PrintLineHigh < ((qrcode->width+4)  * s_PrintParameters.m_QRZoom) )
@@ -5514,7 +5514,7 @@ unsigned int __GS_28_Order(void)
 			g_CalcPrintPos += qrcode->width *  s_PrintParameters.m_QRZoom;
 
 			if (p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
-			{//Ì¨Ðò
+			{//Ì¨ï¿½ï¿½
 				for (i = 0; i < qrcode->width; ++i)
 				{
 					for (k = 0; k < qrcode->width; ++k)
@@ -5542,7 +5542,7 @@ unsigned int __GS_28_Order(void)
 				}
 			}
 			else
-			{//Ãæ°åÐò
+			{//ï¿½ï¿½ï¿½ï¿½ï¿½
 				for (i = 0; i < qrcode->width; ++i)
 				{
 					for (k = 0; k < qrcode->width; ++k)
@@ -5623,14 +5623,14 @@ unsigned int __GS_28_Order(void)
 		m_cn = PrinterCore();//cn
 		m_fn = PrinterCore();//fn
 		
-		//QRÂë£ºÑ¡ÔñÐÍºÅ (cn = 49 , fn = 65)
+		//QRï¿½ë£ºÑ¡ï¿½ï¿½ï¿½Íºï¿½ (cn = 49 , fn = 65)
 		if((m_cn==49)&&(m_fn == 65))
 		{
 			
 			PrinterCore();//n1
 			PrinterCore();//n2
 		}
-		//QRÂë£ºÉè¶¨Ä£¿é´óÐ¡ (cn = 49 , fn = 67)
+		//QRï¿½ë£ºï¿½è¶¨Ä£ï¿½ï¿½ï¿½Ð¡ (cn = 49 , fn = 67)
 		else if((m_cn==49)&&(m_fn == 67))
 		{
 			
@@ -5641,14 +5641,14 @@ unsigned int __GS_28_Order(void)
 			}
 			s_PrintParameters.m_QRZoom = m_Reg_R0;
 		}
-		//QRÂë£ºÑ¡Ôñ´íÎóÐ£ÕýµÈ¼¶ (cn = 49 , fn = 69)
+		//QRï¿½ë£ºÑ¡ï¿½ï¿½ï¿½ï¿½ï¿½Ð£ï¿½ï¿½ï¿½È¼ï¿½ (cn = 49 , fn = 69)
 		else if((m_cn==49)&&(m_fn == 69))
 		{
 			
 			g_QRLevel = PrinterCore() & 3;//n
 			g_Version = 0;
 		}		
-		//QRÂë£º±£´æ·ûºÅ´æ´¢ÇøÓòµÄÊý¾Ý (cn = 49 , fn = 80)
+		//QRï¿½ë£ºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (cn = 49 , fn = 80)
 		else if((m_cn==49)&&(m_fn == 80))
 		{
 			if(PrinterCore() != 48)
@@ -5662,7 +5662,7 @@ unsigned int __GS_28_Order(void)
 			{
 				QRStrBuffer[i] = PrinterCore();
 			}
-			//´¦Àí¶þÎ¬Âë
+			//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î¬ï¿½ï¿½
 
 			
 			QRcode_free(qrcode);
@@ -5676,14 +5676,14 @@ unsigned int __GS_28_Order(void)
 			}				
 			
 		}
-		//QRÂë£º´òÓ¡·ûºÅ´æ´¢ÇøÓòµÄ·ûºÅÊý¾Ý (cn = 49 , fn = 81)
+		//QRï¿½ë£ºï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Å´æ´¢ï¿½ï¿½ï¿½ï¿½Ä·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (cn = 49 , fn = 81)
 		else if((m_cn==49)&&(m_fn == 81))
 		{
 			if(PrinterCore() != 48)
 			{
 				return PROCESS_CONTINUE;
 			}
-			//´òÓ¡¶þÎ¬Âë
+			//ï¿½ï¿½Ó¡ï¿½ï¿½Î¬ï¿½ï¿½
 		//	g_QR_enable |= 0xA000;
 		//	g_QR_SpaceCount = 0;
 			if(g_QR_enable == 0x123)
@@ -5693,16 +5693,16 @@ unsigned int __GS_28_Order(void)
 				if(s_CodeBarCon.m_BarSpace > g_CalcPrintPos)
 				{
 					*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-					*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+					*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 					*p_ListDataDot++ = s_CodeBarCon.m_BarSpace - g_CalcPrintPos;
 					g_CalcPrintPos = s_CodeBarCon.m_BarSpace;
 				}
 				//**************************************************************************
 				*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-				*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-				//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-				*p_ListDataDot++ = (qrcode->width << 4) | s_PrintParameters.m_QRZoom;//×Ö·û¿í¶È·Å´ó
-				*p_ListDataDot++ = ((qrcode->width+4) << 4) | s_PrintParameters.m_QRZoom;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+				*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+				//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+				*p_ListDataDot++ = (qrcode->width << 4) | s_PrintParameters.m_QRZoom;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+				*p_ListDataDot++ = ((qrcode->width+4) << 4) | s_PrintParameters.m_QRZoom;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 				//-------------
 				*p_ListDataDot++ = 0;
 				if (p_ListPrease->m_PrintLineHigh < ((qrcode->width+4)  * s_PrintParameters.m_QRZoom) )
@@ -5725,7 +5725,7 @@ unsigned int __GS_28_Order(void)
 				g_CalcPrintPos += qrcode->width *  s_PrintParameters.m_QRZoom;
 
 				if (p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
-				{//Ì¨Ðò
+				{//Ì¨ï¿½ï¿½
 					for (i = 0; i < qrcode->width; ++i)
 					{
 						for (k = 0; k < qrcode->width; ++k)
@@ -5753,7 +5753,7 @@ unsigned int __GS_28_Order(void)
 					}
 				}
 				else
-				{//Ãæ°åÐò
+				{//ï¿½ï¿½ï¿½ï¿½ï¿½
 					for (i = 0; i < qrcode->width; ++i)
 					{
 						for (k = 0; k < qrcode->width; ++k)
@@ -5788,14 +5788,14 @@ unsigned int __GS_28_Order(void)
 			}			
 			
 		}
-		//QRÂë£º´«ËÍ·ûºÅ´æ´¢ÇøÓòµÄ·ûºÅÊý¾Ý´óÐ¡ÐÅÏ¢ (cn = 49 , fn = 82)
+		//QRï¿½ë£ºï¿½ï¿½ï¿½Í·ï¿½ï¿½Å´æ´¢ï¿½ï¿½ï¿½ï¿½Ä·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Ð¡ï¿½ï¿½Ï¢ (cn = 49 , fn = 82)
 		else if((m_cn==49)&&(m_fn == 82))
 		{
 			if(PrinterCore() != 48)
 			{
 				return PROCESS_CONTINUE;
 			}
-			//´¦Àí¶þÎ¬Âë
+			//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î¬ï¿½ï¿½
 			QRcode_free(qrcode);
 			qrcode = QRcode_encodeString(QRStrBuffer, g_Version, (QRecLevel)g_QRLevel, QR_MODE_8, 1);
 			if(qrcode != NULL)
@@ -5816,16 +5816,16 @@ unsigned int __GS_28_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_6B_Order(void)
-** Descriptions:       ´òÓ¡Ò»Î¬ÌõÂë
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡Ò»Î¬ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_6B_Order(void)
 {
 #ifdef QR_ENCODE_ENABLE
 	int i,k;
-	char	QRStrBuffer[1024];//ÌõÂë»º³åÇø
+	char	QRStrBuffer[1024];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½
 
 	unsigned int	m_Reg_R0;
 #endif
@@ -5834,21 +5834,21 @@ unsigned int __GS_6B_Order(void)
 	int i,k,m,m_pdfSize;
 	int cols;
 	pdf417param p;
-	char	PDFStrBuffer[1024];//ÌõÂë»º³åÇø
+	char	PDFStrBuffer[1024];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½
 #endif
 
-	if (g_CalcPrintPos > g_SavePrintPos)////ÅÐ¶ÏÊÇ·ñ´óÓÚÆðÊ¼Î»ÖÃ
+	if (g_CalcPrintPos > g_SavePrintPos)////ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 	{
 		__SETPRIMASK();
 		Receive_count += 2;
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-	//	m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+	//	m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		return  PROCESS_FINISH;
 	}
 //	s_CodeBarCon.m_CharSpace;
-	m_charType = PrinterCore();//µÃµ½ÌõÂëÇø±ðÂë
+	m_charType = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	if (m_charType == 0x49)//code128
 	{
 //		CODE128_encode
@@ -5952,38 +5952,38 @@ unsigned int __GS_6B_Order(void)
 		}
 	}
 
-	if (m_charType == 0xAA)//ÌõÂë´¦Àí
+	if (m_charType == 0xAA)//ï¿½ï¿½ï¿½ë´¦ï¿½ï¿½
 	{
 		m_charType = s_CodeBarCon.m_CharSpace ;
 		if (p_ListPrease->m_PrintDir ==PRINT_DIRECT_FX)
 		{
 			m_charType = 3 - m_charType;
 		}
-		if(m_charType == 1)//ÏÈ´òÓ¡ÌõÂë×Ö·û
+		if(m_charType == 1)//ï¿½È´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
 		{
 			CodeBarStr[s_PrintOrderstr.m_GetdataPos++] = 0x1D;
 			CodeBarStr[s_PrintOrderstr.m_GetdataPos++] = 0x6B;
 			CodeBarStr[s_PrintOrderstr.m_GetdataPos++] = 0xFF;
 		}
-		else if(m_charType == 2)//ºó´òÓ¡ÌõÂë×Ö·û
+		else if(m_charType == 2)//ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
 		{
 			m_charType = 0xff;
 
 		}
-		else//²»´òÓ¡ÌõÂë×Ö·û
+		else//ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
 		{
 			s_PrintOrderstr.m_GetdataPos = 0;
 			m_charType = 0xff;
 		}
 
 	}
-	if (m_charType == 0xff)//´òÓ¡ÌõÂë
+	if (m_charType == 0xff)//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 	{
 		*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-		*p_ListDataDot++ = PRINT_CURVE;//´òÓ¡Êý¾ÝÍ·
-		//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-		*p_ListDataDot++ = p_ListPrease->m_PrintDir;//´òÓ¡·½Ïò
-		p_ListPrease->m_PrintLineHigh =  s_CodeBarCon.m_BarHigh;//×ÝÏò·Å´ó±¶Êý
+		*p_ListDataDot++ = PRINT_CURVE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+		//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+		*p_ListDataDot++ = p_ListPrease->m_PrintDir;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+		p_ListPrease->m_PrintLineHigh =  s_CodeBarCon.m_BarHigh;//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 
 		if(p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
 		{
@@ -6002,7 +6002,7 @@ unsigned int __GS_6B_Order(void)
 
 		}
 
-		g_CalcPrintPos = s_PrintParameters.m_positions;//¸øÂúµã
+		g_CalcPrintPos = s_PrintParameters.m_positions;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		return PROCESS_FINISH;
 	}
 #ifdef QR_ENCODE_ENABLE
@@ -6015,8 +6015,8 @@ unsigned int __GS_6B_Order(void)
 		//{
 		//	QRStrBuffer[i] = 0;
 		//}
-		m_Reg_R0 = PrinterCore();//µÃµ½°æ±¾ºÅ
-		mapHigh  = PrinterCore();//µÃµ½¾À´íµÈ¼¶
+		m_Reg_R0 = PrinterCore();//ï¿½Ãµï¿½ï¿½æ±¾ï¿½ï¿½
+		mapHigh  = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È¼ï¿½
 
 
 		if(m_charType == 32)
@@ -6050,16 +6050,16 @@ unsigned int __GS_6B_Order(void)
 			if(s_CodeBarCon.m_BarSpace > g_CalcPrintPos)
 			{
 				*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-				*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+				*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 				*p_ListDataDot++ = s_CodeBarCon.m_BarSpace - g_CalcPrintPos;
 				g_CalcPrintPos = s_CodeBarCon.m_BarSpace;
 			}
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-			//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-			*p_ListDataDot++ = (qrcode->width << 4) | s_PrintParameters.m_QRZoom;//×Ö·û¿í¶È·Å´ó
-			*p_ListDataDot++ = ((qrcode->width+4) << 4) | s_PrintParameters.m_QRZoom;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+			*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+			//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+			*p_ListDataDot++ = (qrcode->width << 4) | s_PrintParameters.m_QRZoom;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+			*p_ListDataDot++ = ((qrcode->width+4) << 4) | s_PrintParameters.m_QRZoom;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 			//-------------
 			*p_ListDataDot++ = 0;
 			if (p_ListPrease->m_PrintLineHigh < ((qrcode->width+4)  * s_PrintParameters.m_QRZoom) )
@@ -6082,7 +6082,7 @@ unsigned int __GS_6B_Order(void)
 			g_CalcPrintPos += qrcode->width *  s_PrintParameters.m_QRZoom;
 
 			if (p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
-			{//Ì¨Ðò
+			{//Ì¨ï¿½ï¿½
 				for (i = 0; i < qrcode->width; ++i)
 				{
 					for (k = 0; k < qrcode->width; ++k)
@@ -6110,7 +6110,7 @@ unsigned int __GS_6B_Order(void)
 				}
 			}
 			else
-			{//Ãæ°åÐò
+			{//ï¿½ï¿½ï¿½ï¿½ï¿½
 				for (i = 0; i < qrcode->width; ++i)
 				{
 					for (k = 0; k < qrcode->width; ++k)
@@ -6204,16 +6204,16 @@ unsigned int __GS_6B_Order(void)
 			if(s_CodeBarCon.m_BarSpace > g_CalcPrintPos)
 			{
 				*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-				*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+				*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 				*p_ListDataDot++ = s_CodeBarCon.m_BarSpace - g_CalcPrintPos;
 				g_CalcPrintPos = s_CodeBarCon.m_BarSpace;
 			}
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-			//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-			*p_ListDataDot++ = (m_pdfSize << 4) | 2;//×Ö·û¿í¶È·Å´ó
-			*p_ListDataDot++ = (m_high << 4) | 8;//¸ß¶È¸úËæ·Å´ó±¶Êý±ä»¯
+			*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+			//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+			*p_ListDataDot++ = (m_pdfSize << 4) | 2;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+			*p_ListDataDot++ = (m_high << 4) | 8;//ï¿½ß¶È¸ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ä»¯
 			//-------------
 			*p_ListDataDot++ = 0;
 			if (p_ListPrease->m_PrintLineHigh < (m_high  * 8) )
@@ -6262,10 +6262,10 @@ unsigned int __GS_6B_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __DC2_6A_Order(void)
-** Descriptions:      Ðý×ª
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      ï¿½ï¿½×ª
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 
 0 --- 0
 1 --- 90
@@ -6285,10 +6285,10 @@ unsigned int __DC2_6A_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_6B_Order(void)
-** Descriptions:      ÉèÖÃ×ø±ê
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 
 
@@ -6313,10 +6313,10 @@ unsigned int __DC2_6B_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_6C_Order(void)
-** Descriptions:      ÉèÖÃ×ø±ê
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 
 
@@ -6341,10 +6341,10 @@ unsigned int __GS_6C_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_6B_Order(void)
-** Descriptions:       ´òÓ¡Ò»Î¬ÌõÂë
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡Ò»Î¬ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 1B 73 2D 18 1D 48 01 12 6A 03 12 6B 20 00 00 00 1D 6E 49 0E 7B 41 34 30 30 30 2D 38 35 30 2D 38 38 30 0D 0D 0D 0D 0D 0D 0D 0D 0D 0D 0D 0D 0D 0D 0D 
 
 1D 48 02 12 6A 00 12 6B 00 00 00 00 1D 6E 49 0E 7B 41 34 30 30 30 2D 38 35 30 2D 38 38 30 0D
@@ -6358,12 +6358,12 @@ unsigned int __GS_6E_Order(void)
 	unsigned short m_alignType;
 #ifdef QR_ENCODE_ENABLE
 	int i;
-	char	QRStrBuffer[1024];//ÌõÂë»º³åÇø
+	char	QRStrBuffer[1024];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½
 
 	unsigned int	m_Reg_R0;
 #endif
 	s_CodeBarCon.m_BarSpace = 0;
-	m_charType = PrinterCore();//µÃµ½ÌõÂëÇø±ðÂë
+	m_charType = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	while(s_PrinterMOTOPar.m_StopPrint != ENABLE_VAR);
 	m_alignType = g_alignType;
 	g_alignType = 0;
@@ -6536,8 +6536,8 @@ unsigned int __GS_6E_Order(void)
 #ifdef QR_ENCODE_ENABLE
 	if((m_charType == 32) ||(m_charType == 97))//CODABAR
 	{
-		m_Reg_R0 = PrinterCore();//µÃµ½°æ±¾ºÅ
-		mapHigh  = PrinterCore();//µÃµ½¾À´íµÈ¼¶
+		m_Reg_R0 = PrinterCore();//ï¿½Ãµï¿½ï¿½æ±¾ï¿½ï¿½
+		mapHigh  = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È¼ï¿½
 
 		if(m_charType == 32)
 		{
@@ -6584,10 +6584,10 @@ unsigned int __GS_6E_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_42_Order(void)
-** Descriptions:      1D 42  n  ´òÓ¡·´°×
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      1D 42  n  ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_42_Order(void)
 {
@@ -6600,22 +6600,22 @@ unsigned int __GS_42_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_48_Order(void)
-** Descriptions:      1D 48  n  ´òÓ¡ÌõÂë×Ö·û
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      1D 48  n  ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 
-[¸ñÊ½] ASCII Âë GS H n 
-Ê®Áù½øÖÆÂë 1D 48 n 
-Ê®½øÖÆÂë 29 72 n 
-[·¶Î§] 0 ¡Ü n ¡Ü 3, 48 ¡Ü n ¡Ü 51 
-[ÃèÊö] ´òÓ¡ÌõÂëÊ±£¬Îª HRI ×Ö·ûÑ¡Ôñ´òÓ¡Î»ÖÃ¡£ 
-n Ö¸¶¨ HRI ´òÓ¡Î»ÖÃ£º 
-n ´òÓ¡Î»ÖÃ 
-0, 48 ²»´òÓ¡ 
-1, 49 ÌõÂëÉÏ·½ 
-2, 50 ÌõÂëÏÂ·½ 
-3, 51 ÌõÂëÉÏ¡¢ÏÂ·½¶¼´òÓ¡
+[ï¿½ï¿½Ê½] ASCII ï¿½ï¿½ GS H n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 1D 48 n 
+Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 29 72 n 
+[ï¿½ï¿½Î§] 0 ï¿½ï¿½ n ï¿½ï¿½ 3, 48 ï¿½ï¿½ n ï¿½ï¿½ 51 
+[ï¿½ï¿½ï¿½ï¿½] ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½Îª HRI ï¿½Ö·ï¿½Ñ¡ï¿½ï¿½ï¿½Ó¡Î»ï¿½Ã¡ï¿½ 
+n Ö¸ï¿½ï¿½ HRI ï¿½ï¿½Ó¡Î»ï¿½Ã£ï¿½ 
+n ï¿½ï¿½Ó¡Î»ï¿½ï¿½ 
+0, 48 ï¿½ï¿½ï¿½ï¿½Ó¡ 
+1, 49 ï¿½ï¿½ï¿½ï¿½ï¿½Ï·ï¿½ 
+2, 50 ï¿½ï¿½ï¿½ï¿½ï¿½Â·ï¿½ 
+3, 51 ï¿½ï¿½ï¿½ï¿½ï¿½Ï¡ï¿½ï¿½Â·ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡
 
 *********************************************************************************************************/
 unsigned int __GS_48_Order(void)
@@ -6641,15 +6641,15 @@ unsigned int __GS_48_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_4C_Order(void)
-** Descriptions:      1D 4C  nL nH ÉèÖÃ×ó²à¿Õ°×µã
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
-ÓÃ nL ºÍ nH ÉèÖÃ×ó±ß¾à£» 
-×ó±ß¾àÉèÖÃÎª[(nL + nH ¡Á 256) 
-ÔÚ±ê×¼Ä£Ê½ÏÂ£¬¸ÃÃüÁîÖ»ÓÐÔÚÐÐÊ×²ÅÓÐÐ§¡£ 
-Èç¹ûÉèÖÃ³¬³öÁË×î´ó¿ÉÓÃ´òÓ¡¿í¶È£¬ÔòÈ¡×î´ó¿ÉÓÃ´òÓ¡¿í¶È¡£ 
-ºáÏòºÍ×ÝÏòÒÆ¶¯µ¥Î»ÊÇÓÉ GS P ÃüÁîÉèÖÃµÄ£¬¸Ä±ä×ÝÏòºÍºáÏòÒÆ¶¯µ¥Î»²»Ó°Ïìµ± Ç°µÄ×ó±ß¾à¡£
+** Descriptions:      1D 4C  nL nH ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õ°×µï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
+ï¿½ï¿½ nL ï¿½ï¿½ nH ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ß¾à£» 
+ï¿½ï¿½ß¾ï¿½ï¿½ï¿½ï¿½ï¿½Îª[(nL + nH ï¿½ï¿½ 256) 
+ï¿½Ú±ï¿½×¼Ä£Ê½ï¿½Â£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×²ï¿½ï¿½ï¿½Ð§ï¿½ï¿½ 
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã³ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½È£ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½È¡ï¿½ 
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ GS P ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÃµÄ£ï¿½ï¿½Ä±ï¿½ï¿½ï¿½ï¿½ï¿½Íºï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î»ï¿½ï¿½Ó°ï¿½ìµ± Ç°ï¿½ï¿½ï¿½ï¿½ß¾à¡£
 *********************************************************************************************************/
 unsigned int __GS_4C_Order(void)
 {
@@ -6664,10 +6664,10 @@ unsigned int __GS_4C_Order(void)
 		{
 			//**************************************************************************
 			*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-			*p_ListDataDot++ = PRINT_SPACE;//´òÓ¡Êý¾ÝÍ·
+			*p_ListDataDot++ = PRINT_SPACE;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
 			*p_ListDataDot++ = m_GetData - g_CalcPrintPos;
 			g_CalcPrintPos = m_GetData;
-			p_ListPrease->m_PrintLineHigh = 24;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8;
+			p_ListPrease->m_PrintLineHigh = 24;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8;
 			s_PrintParameters.m_Liftpos = m_GetData;
 		}
 
@@ -6676,7 +6676,7 @@ unsigned int __GS_4C_Order(void)
 	{
 
 		p_ListPrease->m_LeftFreeDot = s_PrintParameters.m_Liftpos;
-		g_CalcPrintPos = s_PrintParameters.m_Liftpos;//´òÓ¡Êý¾ÝµÄÆðÊ¼Î»ÖÃ
+		g_CalcPrintPos = s_PrintParameters.m_Liftpos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 		g_SavePrintPos = g_CalcPrintPos;		
 
 	}
@@ -6689,10 +6689,10 @@ unsigned int __GS_4C_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_57_Order(void)
-** Descriptions:      1D 48  n  ´òÓ¡ÌõÂë×Ö·û
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      1D 48  n  ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_57_Order(void)
 {
@@ -6705,10 +6705,10 @@ unsigned int __GS_57_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_51_Order(void)
-** Descriptions:      ÉèÖÃºáÏòºÍ×ÝÏòÒÆ¶¯µ¥Î» 
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      ï¿½ï¿½ï¿½Ãºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¶ï¿½ï¿½ï¿½Î» 
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_50_Order(void)
 {
@@ -6720,10 +6720,10 @@ unsigned int __GS_50_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_51_Order(void)
-** Descriptions:      1D 51  n  ´òÓ¡ÌõÂëÎ»ÖÃ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      1D 51  n  ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_51_Order(void)
 {
@@ -6734,10 +6734,10 @@ unsigned int __GS_51_Order(void)
 
 /*********************************************************************************************************
 ** Function name:    unsigned int __GS_77_Order(void)
-** Descriptions:      1D 77  n  ´òÓ¡ÌõÂë¿í¶È
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:      1D 77  n  ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_77_Order(void)
 {
@@ -6752,10 +6752,10 @@ unsigned int __GS_77_Order(void)
 }
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_68_Order(void)
-** Descriptions:       1D 68  n  ´òÓ¡ÌõÂë¸ß¶È
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1D 68  n  ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ß¶ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_68_Order(void)
 {
@@ -6770,10 +6770,10 @@ unsigned int __GS_68_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_56_Order(void)
-** Descriptions:       ×ßÖ½ÇÐÖ½
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ö½ï¿½ï¿½Ö½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_56_Order(void)
 {
@@ -6790,9 +6790,9 @@ unsigned int __GS_56_Order(void)
 /*********************************************************************************************************
 ** Function name:    unsigned int __GS_74_Order(void)
 ** Descriptions:     1D 74
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 Specification A
 n	Code Page 													n 	Code Page
 0 	Normal* 													32 	Codepage 1252 (Windows Latin-1)
@@ -6862,9 +6862,9 @@ unsigned int __GS_74_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_62_Order(void)
 ** Descriptions:       1D 62
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_62_Order(void)
 {
@@ -6876,9 +6876,9 @@ unsigned int __GS_62_Order(void)
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_45_Order(void)
 ** Descriptions:
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_45_Order(void)
 {
@@ -6889,46 +6889,46 @@ unsigned int __GS_45_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_2F_Order(void)
-** Descriptions:       ´òÓ¡×Ô¶¨ÒåÍ¼ÐÎ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡ï¿½Ô¶ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_2F_Order(void)
 {
-	if (g_CalcPrintPos > g_SavePrintPos)////ÅÐ¶ÏÊÇ·ñ´óÓÚÆðÊ¼Î»ÖÃ
+	if (g_CalcPrintPos > g_SavePrintPos)////ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 	{
 		__SETPRIMASK();
 		Receive_count += 2;
 		//g_Order_count = m_OrderSave ;
 		(*p_OcAndGDAdr) = m_OrderSave;
 		__RESETPRIMASK();
-	//	m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+	//	m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		return PROCESS_FINISH;
 	}
 	Buffer_writer_I = &(p_ListPrease->m_ListBuffer[700]);
-	//ÕýÊ½´¦ÀíÍ¼ÐÎ
-	m_GetData = PrinterCore();//µÃµ½Í¼ÐÎ¸ñÊ½¿ØÖÆ×Ö
+	//ï¿½ï¿½Ê½ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
+	m_GetData = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½Î¸ï¿½Ê½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	if((m_GetData == 0) || (m_GetData == 48))
 	{
-		m_charType = 0x11;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x11;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	else if((m_GetData == 1) || (m_GetData == 49))
 	{
-		m_charType = 0x21;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x21;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	else if((m_GetData == 2) || (m_GetData == 50))
 	{
-		m_charType = 0x12;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x12;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	else
 	{
-		m_charType = 0x22;//¸ß4Î»Îª¿í µÍ 4Î»Îª¸ß
+		m_charType = 0x22;//ï¿½ï¿½4Î»Îªï¿½ï¿½ ï¿½ï¿½ 4Î»Îªï¿½ï¿½
 	}
 	AT91F_DataFlashADDRRead(TEMP_MAP_BUFF_ADDR,2,Buffer_writer_I);
 
 
-	m_len = Buffer_writer_I[0];//µÃµ½×Ü¿í¶È
+	m_len = Buffer_writer_I[0];//ï¿½Ãµï¿½ï¿½Ü¿ï¿½ï¿½ï¿½
 	m_high = Buffer_writer_I[1] * 8;
 
 	if((m_len == 0) ||(m_high == 0))
@@ -6959,15 +6959,15 @@ unsigned int __GS_2F_Order(void)
 		m_Wide = m_len;
 	}
 
-	g_NVMapPrintAddr = TEMP_MAP_BUFF_ADDR + 4;//ÊÕ¾Ý´æ·ÅµØÖ·
+	g_NVMapPrintAddr = TEMP_MAP_BUFF_ADDR + 4;//ï¿½Õ¾Ý´ï¿½Åµï¿½Ö·
 
 	CodeBarStr[0] = 0x1D;
 	CodeBarStr[1] = 0xFA;
 	CodeBarStr[2] = m_charType;
-	CodeBarStr[3] = m_len;//Êµ¼ÊÊý¾Ý´æ·Å¿í¶È×Ö½ÚÊý
-	CodeBarStr[4] = m_Wide;//´òÓ¡¿í¶È×Ö½ÚÊý
-	CodeBarStr[5] = (m_high >> 8) & 0xff;//´òÓ¡¸ß¶È
-	CodeBarStr[6] = m_high & 0xff;//´òÓ¡¸ß¶È
+	CodeBarStr[3] = m_len;//Êµï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Å¿ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½
+	CodeBarStr[4] = m_Wide;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½
+	CodeBarStr[5] = (m_high >> 8) & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
+	CodeBarStr[6] = m_high & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
 	m_GetData = 0;
 	s_PrintOrderstr.m_GetdataPos = 7;
 	s_PrintOrderstr.pSpecialposition = CodeBarStr;
@@ -6977,33 +6977,33 @@ unsigned int __GS_2F_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_FA_Order(void)
-** Descriptions:       ´òÓ¡´æ´¢Í¼ÐÎ
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡ï¿½æ´¢Í¼ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_FA_Order(void)
 {
 	unsigned short i;
 	unsigned int	m_Reg_R0;
 	*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer;
-	*p_ListDataDot++ = PRINT_MAP;//´òÓ¡Êý¾ÝÍ·
-	//-------------Í¼ÐÎµÄ¿í¶ÈÊÇÓÐ¿ÉÄÜ³¬¹ý255µÄ
-	m_charType = PrinterCore();//µÃµ½·Å´óÏµÊý
+	*p_ListDataDot++ = PRINT_MAP;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+	//-------------Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¿ï¿½ï¿½Ü³ï¿½ï¿½ï¿½255ï¿½ï¿½
+	m_charType = PrinterCore();//ï¿½Ãµï¿½ï¿½Å´ï¿½Ïµï¿½ï¿½
 	Buffer_writer_I = &(p_ListPrease->m_ListBuffer[700]);
-	m_len =  PrinterCore();//µÃµ½Ò»ÐÐÊý¾ÝµÄ¿í¶È ×Ö½ÚÊý
+	m_len =  PrinterCore();//ï¿½Ãµï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ÝµÄ¿ï¿½ï¿½ï¿½ ï¿½Ö½ï¿½ï¿½ï¿½
 
 	m_CharWide = m_len >> 1;
 	m_CharWide += m_len & 1;
-	m_Wide = PrinterCore();//´òÓ¡µÄÊµ¼Ê¿í¶È£¬ ×Ö½ÚÊý
+	m_Wide = PrinterCore();//ï¿½ï¿½Ó¡ï¿½ï¿½Êµï¿½Ê¿ï¿½ï¿½È£ï¿½ ï¿½Ö½ï¿½ï¿½ï¿½
 
-	m_Reg_R0 = m_Wide * 8;//µÃµ½´òÓ¡¿í¶ÈµÄÊµ¼Ê¿í¶È
+	m_Reg_R0 = m_Wide * 8;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Èµï¿½Êµï¿½Ê¿ï¿½ï¿½ï¿½
 
-	*p_ListDataDot++ = (m_Reg_R0 << 4) | ((m_charType >> 4) & 0xf);//×Ö·û¿í¶È·Å´ó
+	*p_ListDataDot++ = (m_Reg_R0 << 4) | ((m_charType >> 4) & 0xf);//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
 
 
-	mapHigh = (PrinterCore() << 8);//¸ß¶È¸ß8Î»
-	mapHigh += PrinterCore();//¸ß¶ÈµÍ8Î»
+	mapHigh = (PrinterCore() << 8);//ï¿½ß¶È¸ï¿½8Î»
+	mapHigh += PrinterCore();//ï¿½ß¶Èµï¿½8Î»
 
 	if (mapHigh > 30)//56
 	{
@@ -7023,9 +7023,9 @@ unsigned int __GS_FA_Order(void)
 	m_high = mapHigh - g_mapCount;
 
 	g_CalcPrintPos += m_Reg_R0 * ((m_charType >> 4) & 0xf);
-	m_charType = m_charType & 0xf;//¸ß¶È·Å´ó±¶Êý
+	m_charType = m_charType & 0xf;//ï¿½ß¶È·Å´ï¿½ï¿½ï¿½
 
-	*p_ListDataDot++ = ((g_mapCount) << 4) | m_charType;//Í¼ÐÎµÄ¸ß¶È²»·¢Éú±ä»¯
+	*p_ListDataDot++ = ((g_mapCount) << 4) | m_charType;//Í¼ï¿½ÎµÄ¸ß¶È²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ä»¯
 	*p_ListDataDot++ = 0;
 	//-------------
 
@@ -7056,8 +7056,8 @@ unsigned int __GS_FA_Order(void)
 
 	if (m_high != 0)
 	{
-		CodeBarStr[5] = (m_high>>8) & 0xff;//´òÓ¡¸ß¶È
-		CodeBarStr[6] = (m_high) & 0xff;//´òÓ¡¸ß¶È
+		CodeBarStr[5] = (m_high>>8) & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
+		CodeBarStr[6] = (m_high) & 0xff;//ï¿½ï¿½Ó¡ï¿½ß¶ï¿½
 		m_GetData = 0;
 		s_PrintOrderstr.m_GetdataPos = 7;
 		s_PrintOrderstr.pSpecialposition = CodeBarStr;
@@ -7070,40 +7070,40 @@ unsigned int __GS_FA_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned int __GS_2A_Order(void)
-** Descriptions:       1D 2A  n  Í¼ÐÎÏÂÔØ³ÌÐò
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       1D 2A  n  Í¼ï¿½ï¿½ï¿½ï¿½ï¿½Ø³ï¿½ï¿½ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 *********************************************************************************************************/
 unsigned int __GS_2A_Order(void)
 {
 	/*
-	[Ãû³Æ] ¶¨ÒåÏÂ´«Î»Í¼
-	[¸ñÊ½] ASCIIÂë GS * x y d1¡­dk
-	Ê®Áù½øÖÆÂë 1D 2A x y d1¡­dk
-	Ê®½øÖÆÂë 29 42 x y d1¡­dk
-	[·¶Î§] 1 ¡Ü x ¡Ü 255
-	1 ¡Ü y ¡Ü 8
-	x ¡Á y ¡Ü 1536
-	0 ¡Ü d ¡Ü 255
-	k=x*y*8 ¡Ü0x3000
-	[ÃèÊö] ÓÃx ºÍy Ö¸¶¨µÄµãÊý¶¨ÒåÏÂ´«Î»Í¼¡£
-	. x*8 ÎªË®Æ½·½ÏòµãÊý¡£
-	. y*8 Îª´¹Ö±·½ÏòµãÊý¡£
-	[×¢Òâ] . Èç¹ûx . y ³¬³öÁËÖ¸¶¨·¶Î§£¬Ôò½ûÖ¹¸ÃÃüÁî¡£
-	. d ±íÊ¾Î»Í¼Êý¾Ý¡£Êý¾Ý(d) Ö¸¶¨´òÓ¡Î»Îª1£¬²»´òÓ¡Î»Îª0¡£
+	[ï¿½ï¿½ï¿½ï¿½] ï¿½ï¿½ï¿½ï¿½ï¿½Â´ï¿½Î»Í¼
+	[ï¿½ï¿½Ê½] ASCIIï¿½ï¿½ GS * x y d1ï¿½ï¿½dk
+	Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 1D 2A x y d1ï¿½ï¿½dk
+	Ê®ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 29 42 x y d1ï¿½ï¿½dk
+	[ï¿½ï¿½Î§] 1 ï¿½ï¿½ x ï¿½ï¿½ 255
+	1 ï¿½ï¿½ y ï¿½ï¿½ 8
+	x ï¿½ï¿½ y ï¿½ï¿½ 1536
+	0 ï¿½ï¿½ d ï¿½ï¿½ 255
+	k=x*y*8 ï¿½ï¿½0x3000
+	[ï¿½ï¿½ï¿½ï¿½] ï¿½ï¿½x ï¿½ï¿½y Ö¸ï¿½ï¿½ï¿½Äµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Â´ï¿½Î»Í¼ï¿½ï¿½
+	. x*8 ÎªË®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	. y*8 Îªï¿½ï¿½Ö±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	[×¢ï¿½ï¿½] . ï¿½ï¿½ï¿½x . y ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½Î§ï¿½ï¿½ï¿½ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½ï¿½î¡£
+	. d ï¿½ï¿½Ê¾Î»Í¼ï¿½ï¿½ï¿½Ý¡ï¿½ï¿½ï¿½ï¿½ï¿½(d) Ö¸ï¿½ï¿½ï¿½ï¿½Ó¡Î»Îª1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Î»Îª0ï¿½ï¿½
 	m_charType
 	m_Reg_R0
 	m_Reg_R0
 	*/
 	unsigned int	m_Reg_R0;
 	 unsigned short i,com;
-	m_Wide = PrinterCore();//µÃµ½Í¼ÐÎµÄ¿í¶È ¿í¶È £½ m_Wide ¡Á 8;
-	m_high = PrinterCore();//µÃµ½¸ß¶È×Ö½ÚÊý¸ß¶ÈµÄµãÊýÎª m_high ¡Á 8
-	m_len = m_Wide * m_high * 8;//µÃµ½×Ö½Ú×Ü³¤¶È
-	m_CharWide = m_Wide * 8;//µÃµ½Í¼ÐÎ¿í¶È
+	m_Wide = PrinterCore();//ï¿½Ãµï¿½Í¼ï¿½ÎµÄ¿ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ m_Wide ï¿½ï¿½ 8;
+	m_high = PrinterCore();//ï¿½Ãµï¿½ï¿½ß¶ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ß¶ÈµÄµï¿½ï¿½ï¿½Îª m_high ï¿½ï¿½ 8
+	m_len = m_Wide * m_high * 8;//ï¿½Ãµï¿½ï¿½Ö½ï¿½ï¿½Ü³ï¿½ï¿½ï¿½
+	m_CharWide = m_Wide * 8;//ï¿½Ãµï¿½Í¼ï¿½Î¿ï¿½ï¿½ï¿½
 	Buffer_writer_I = &(p_ListPrease->m_ListBuffer[700]);
-	//=½«Í¼ÐÎË÷Òý±£´æÁíÍâÒ»¸öË÷ÒýÇø====================
+	//=ï¿½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½====================
 	Erase_Sector = 0;
 	for (i=0;i<256;i++)
 	{
@@ -7111,20 +7111,20 @@ unsigned int __GS_2A_Order(void)
 	}
 	if((m_Wide == 0) || (m_high == 0) )
 	{
-		AT91F_DataFlashPageWrite (TEMP_MAP_BUFF_ADDR,Buffer_writer_I);//±£´æNVMAPµØÖ·ÐÅÏ¢
-		//for(i=0;i<0x13BFF;i++);//ÔÚµÈÓÚ0x13BFFÑÓÊ±Ô¼µÈÓÚ50ms
+		AT91F_DataFlashPageWrite (TEMP_MAP_BUFF_ADDR,Buffer_writer_I);//ï¿½ï¿½ï¿½ï¿½NVMAPï¿½ï¿½Ö·ï¿½ï¿½Ï¢
+		//for(i=0;i<0x13BFF;i++);//ï¿½Úµï¿½ï¿½ï¿½0x13BFFï¿½ï¿½Ê±Ô¼ï¿½ï¿½ï¿½ï¿½50ms
 		return PROCESS_IN_LOOP;
 	}
 
 	//=================================================
 
 
-	//======´óÓÚ12.5KÊý¾Ý ºöÂÔ´ËÃüÁî============================================
+	//======ï¿½ï¿½ï¿½ï¿½12.5Kï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½============================================
 	if(m_len > 0x3100)
 	{
 		while(m_len > 0)
 		{
-			PrinterCore();//¶ªµôÊý¾Ý
+			PrinterCore();//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 	}
 	else
@@ -7173,7 +7173,7 @@ unsigned int __GS_2A_Order(void)
 			m_Wide = 48;
 		}
 
-		//================Êý¾ÝÕûÀí======================================
+		//================ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½======================================
 		ProcessNVBitMap(NV_MAP_TEMP_BUFF,TEMP_MAP_BUFF_ADDR,m_Wide,m_high,&(p_ListPrease->m_ListBuffer[0]));
 
 	}
@@ -7182,13 +7182,13 @@ unsigned int __GS_2A_Order(void)
 
 /*********************************************************************************************************
 ** Function name:     unsigned unsigned int __PrcessCharCh(void)
-** Descriptions:       ´òÓ¡×Ö·û
-** input parameters:    ÎÞ
-** output parameters:   ÎÞ
-** Returned value:      ÎÞ
+** Descriptions:       ï¿½ï¿½Ó¡ï¿½Ö·ï¿½
+** input parameters:    ï¿½ï¿½
+** output parameters:   ï¿½ï¿½
+** Returned value:      ï¿½ï¿½
 Description:
 1)Reads one character from print data
-2)Determines font type (9×17, 12×24, 6×8, Chinese)
+2)Determines font type (9ï¿½17, 12ï¿½24, 6ï¿½8, Chinese)
 3)Loads dot-matrix bitmap from font tables
 4)Applies user settings:
    Bold
@@ -7206,19 +7206,19 @@ unsigned int __PrcessCharCh(void)
 {
 
 	/*
-		×Ö·ûÍ¼ÐÎ´æ·Å¸ñÊ½
-	WORD-0		´òÓ¡ÃüÁîÀàÐÍ±êÊ¶
-	WORD-1		Í¼ÐÎ·Å´óºó¿í¶È
-	WORD-2		Í¼ÐÎµÄ¸ß¶È      ¸ß8Î»Í¼ÐÎÔ­Ê¼¸ß¶È,µÍ8Î»Í¼ÐÎ·Å´ó±¶Êý
-	WORD-3		ÉÏÏÂ¶ÔÆë ×Ö¼ä¾à ×î¸ßÎ»ÎªÉÍÎö¶ÔÆë±êÖ¾ µÍ15Î»Îª×Ö¼ä¾à
-	WORD-4		µãÕóÊý¾Ý´æ·Å °´ÕÕ·Å´óºóµÄÊý¾ÝÅÅÁÐ
+		ï¿½Ö·ï¿½Í¼ï¿½Î´ï¿½Å¸ï¿½Ê½
+	WORD-0		ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í±ï¿½Ê¶
+	WORD-1		Í¼ï¿½Î·Å´ï¿½ï¿½ï¿½ï¿½ï¿½
+	WORD-2		Í¼ï¿½ÎµÄ¸ß¶ï¿½      ï¿½ï¿½8Î»Í¼ï¿½ï¿½Ô­Ê¼ï¿½ß¶ï¿½,ï¿½ï¿½8Î»Í¼ï¿½Î·Å´ï¿½ï¿½ï¿½
+	WORD-3		ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ ï¿½Ö¼ï¿½ï¿½ ï¿½ï¿½ï¿½Î»Îªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾ ï¿½ï¿½15Î»Îªï¿½Ö¼ï¿½ï¿½
+	WORD-4		ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ ï¿½ï¿½ï¿½Õ·Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	*/
 	unsigned int i,m_CharIndexAddr;
 	unsigned int DotArry[32];
 	unsigned short m_HoriZoomOut,m_VertZoomOut,m_temp_H,m_temp_M,m_temp_L;
 	unsigned short m_Score,m_CharSpace,m_ChineseCharType,m_CharRepertoire,m_ChineseLib,m_boldface,m_Inverse,m_ListScore;
 	unsigned short*	p_S_ListDataDot;
-	unsigned short*	p_T_ListDataDot;//±£´æÁ´±íÖÐ×Ö·ûÍ¼ÐÎµÄ´æ·ÅÎ»ÖÃ
+	unsigned short*	p_T_ListDataDot;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½Í¼ï¿½ÎµÄ´ï¿½ï¿½Î»ï¿½ï¿½
 	unsigned char ReadData[3];
 	unsigned int	m_Reg_R0;
 	unsigned char m_flagflashl;
@@ -7249,7 +7249,7 @@ unsigned int __PrcessCharCh(void)
 		m_VertZoomOut = s_PrintParameters.m_VertZoomOut;//
 		m_HoriZoomOut = s_PrintParameters.m_HoriZoomOut;
 		m_ChineseLib = s_PrintrConfig.m_ChineseLib;
-		m_charType = s_PrintParameters.m_CharType;//µÃµ½×Ö·ûÀàÐÍ
+		m_charType = s_PrintParameters.m_CharType;//ï¿½Ãµï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½
 		m_Score = 0;
 		if(s_PrintParameters.m_PrintDir == PRINT_DIRECT_FX)
 		{
@@ -7271,12 +7271,12 @@ unsigned int __PrcessCharCh(void)
 	else //List-mode printing 
 	{
 		/*
-Î» 		¹¦ÄÜ 		Öµ
+Î» 		ï¿½ï¿½ï¿½ï¿½ 		Öµ
 				0		1
-0 		Õý ³£ 	È¡Ïû 	Éè¶¨
-1 		¼Ó ´Ö 	È¡Ïû 	Éè¶¨
-2 		ÏÂ»®Ïß	È¡Ïû 	Éè¶¨
-3 		·´°×	È¡Ïû	Éè¶¨
+0 		ï¿½ï¿½ ï¿½ï¿½ 	È¡ï¿½ï¿½ 	ï¿½è¶¨
+1 		ï¿½ï¿½ ï¿½ï¿½ 	È¡ï¿½ï¿½ 	ï¿½è¶¨
+2 		ï¿½Â»ï¿½ï¿½ï¿½	È¡ï¿½ï¿½ 	ï¿½è¶¨
+3 		ï¿½ï¿½ï¿½ï¿½	È¡ï¿½ï¿½	ï¿½è¶¨
 		*/ //Simplified bold,inverse,underline from g_ListControlFor
 		m_Score = 0;
 		g_Char24_17 = 0;
@@ -7309,7 +7309,7 @@ unsigned int __PrcessCharCh(void)
 		m_VertZoomOut = 1;// Fined zoom
 		m_HoriZoomOut = 1;
 		m_ChineseLib = s_PrintrConfig.m_ChineseLib;
-		m_charType = s_PrintParameters.m_CharType;//µÃµ½×Ö·ûÀàÐÍ
+		m_charType = s_PrintParameters.m_CharType;//ï¿½Ãµï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½
 	}
 
 	if(g_Char24_17 == 1) //Select font size //(Font size modification control from here)
@@ -7384,10 +7384,10 @@ unsigned int __PrcessCharCh(void)
 	}
 	if (p_ListPrease->m_PrintDir == PRINT_DIRECT_FX)
 	{
-		//ËùÓÐ½Ç¶ÈÒÔÌ¨Ðò´òÓ¡·½ÏòÎª×¼
-		//Ãæ°å´òÓ¡·½ÏòÓëÌ¨ÐòÏà²î180¶È
+		//ï¿½ï¿½ï¿½Ð½Ç¶ï¿½ï¿½ï¿½Ì¨ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Îª×¼
+		//ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ì¨ï¿½ï¿½ï¿½ï¿½ï¿½180ï¿½ï¿½
 		m_CharDegree = (m_CharDegree + 2) & 3; //if printer direction is reverse rotate 180 degree
-	}   //If final degree is 90° or 270°, swap width/height.
+	}   //If final degree is 90ï¿½ or 270ï¿½, swap width/height.
 	if ((m_CharDegree & 1) == 1)
 	{
 		m_Reg_R0 = m_Charhigh ;
@@ -7410,7 +7410,7 @@ unsigned int __PrcessCharCh(void)
 			(*p_OcAndGDAdr) = m_OrderSave;
 			__RESETPRIMASK();
 
-			//m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+			//m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			//goto ProcessEnd;
  
 			return PROCESS_FINISH;   //If adding this character exceeds print line width ? stop printing and return from function
@@ -7429,7 +7429,7 @@ unsigned int __PrcessCharCh(void)
 				s_PrintOrderstr.m_GetdataPos += 1;
 			}
 
-			//m_ProcessFlag = PROCESS_FINISH;//´òÓ¡Ò»ÐÐÊý¾Ý
+			//m_ProcessFlag = PROCESS_FINISH;//ï¿½ï¿½Ó¡Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			//goto ProcessEnd;
 
 			return PROCESS_FINISH;
@@ -7437,7 +7437,7 @@ unsigned int __PrcessCharCh(void)
 
 	}
 	g_CalcPrintPos += m_CharWide * m_HoriZoomOut; //Update horizontal cursor so after printing 12 dots x 14 chars = 168 dots used (here [Printer Info] example to be consider)
-	//*******µÃµ½µãÕóÊý¾Ý************************************************
+	//*******ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½************************************************
 #ifdef DEBUG_CHAR_PRINTING
 		// MyPrintf((char *)"*_PrcChar m_charType=%X & m_CharRepertoire=%X\r\n",m_charType,m_CharRepertoire);
 #endif
@@ -7453,18 +7453,18 @@ unsigned int __PrcessCharCh(void)
 		}
 	}
 codep30:
-	//============¸ß¶ÈÉèÖÃ
+	//============ï¿½ß¶ï¿½ï¿½ï¿½ï¿½ï¿½
 	m_Reg_R0 = m_Charhigh;
 	if(m_Score & 3) 
 	{
-	//	m_Reg_R0++; //Èç¹ûÓÐ»®ÏßÔ¤ÏÈÔö¼Ó×Ö·ûµÄ¸ß¶È
+	//	m_Reg_R0++; //ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ô¤ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½Ä¸ß¶ï¿½
 		m_Reg_R0 += (m_Score>>4)&3;
 	}
 	i = m_VertZoomOut * m_Reg_R0;
-	//********´¦Àí±í¸ñ***************************************
+	//********ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½***************************************
 	if(g_PrintListOrNorm == 0xAA55)
 	{
-		i = 12;//°ë¸öºº×Ö¸ß¶È
+		i = 12;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ß¶ï¿½
 	}
 
 
@@ -7473,29 +7473,29 @@ codep30:
 		p_ListPrease->m_PrintLineHigh = i;
 	}
 
-	//********ÐÎ³ÉÁ´±í***************************************
-	//±£´æË÷Òý    This is the location where print buffer is built
+	//********ï¿½Î³ï¿½ï¿½ï¿½ï¿½ï¿½***************************************
+	//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½    This is the location where print buffer is built
 	*p_IndexListData++ = p_ListDataDot - p_ListPrease->m_ListBuffer; //Each character start offset is recorded
 	//This tells the printer about width,height,zoom & spacing
-	*p_ListDataDot++ = PRINT_DATA;//´òÓ¡Êý¾ÝÍ·
-	*p_ListDataDot++ = (m_CharWide << 4) | m_HoriZoomOut;//×Ö·û¿í¶È·Å´ó
-	*p_ListDataDot++ = (m_Reg_R0 << 4) | (m_VertZoomOut);//¸ß¶ÈºÍ×ÝÏò·Å´ó±¶Êý
+	*p_ListDataDot++ = PRINT_DATA;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·
+	*p_ListDataDot++ = (m_CharWide << 4) | m_HoriZoomOut;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½È·Å´ï¿½
+	*p_ListDataDot++ = (m_Reg_R0 << 4) | (m_VertZoomOut);//ï¿½ß¶Èºï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 	if ((g_CalcPrintPos + m_CharSpace) <= m_SaverightPos)
 	{
-		*p_ListDataDot++ = m_UPDown | m_CharSpace;//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown | m_CharSpace;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CalcPrintPos += m_CharSpace;
 	}
 	else
 	{
 		g_finishFlag = PROCESS_FINISH;
-		*p_ListDataDot++ = m_UPDown |(m_SaverightPos - g_CalcPrintPos);//ÉÏÏÂ¶ÔÆëºÍ×Ö·û¼ä¾à
+		*p_ListDataDot++ = m_UPDown |(m_SaverightPos - g_CalcPrintPos);//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½
 		g_CalcPrintPos = m_SaverightPos;
 	}
 	p_S_ListDataDot = p_ListDataDot;   //Save into p_S_ListDataDot
 	p_T_ListDataDot = p_ListDataDot;
-	//************Êý¾Ý´¦Àí***********************************
-	//while (Getdata_ok == 0);//µÈ´ýµãÕóÊý¾Ý½ÓÊÕÍê³É
-	if(m_boldface == VALUE_ENABLE)//È¡Ïû¼Ó´ÖÄ£Ê½
+	//************ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ï¿½***********************************
+	//while (Getdata_ok == 0);//ï¿½È´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	if(m_boldface == VALUE_ENABLE)//È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½
 	{
 		if(m_CharSpro != 0x6D)
 		{
@@ -7527,7 +7527,7 @@ codep30:
 		}
 	}
 
-	//************°´ÕÕÐý×ªºÍ·Å´ó±¶Êý´¦ÀíµãÕóÊý¾Ý***********************************
+	//************ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×ªï¿½Í·Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½***********************************
 	m_Reg_R0 = (m_high << 8) | m_Wide;
 	m_CharDegree &= 3;
 	if((m_Score & 1) == 1)
@@ -7547,7 +7547,7 @@ codep30:
 		}		
 		
 	}
-	//´¦ÀíµãÕóÊý¾Ý
+	//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	//This converts the glyph rows into head-ready bit patterns, and appends them into:p_ListPrease->m_ListBuffer[]
 	CharProDotPro(m_Wide,m_high,m_CharDegree,DotArry);
 	//******************************************************************************
@@ -7614,13 +7614,13 @@ codep30:
 
 
 /****************************************************************************
-* º¯ÊýÃû£ºProcessNVBitMap()
-* ¹¦  ÄÜ£º½«ÏÂÔØflashÖÐµÄÊý¾Ý×ª»»³É±ê×¼Î»Í¼¸ñÊ½
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ProcessNVBitMap()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½flashï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½×ªï¿½ï¿½ï¿½É±ï¿½×¼Î»Í¼ï¿½ï¿½Ê½
 *
-* Ëµ  Ã÷£ºunsigned int TempBufferNV Êý¾ÝÔ¤´æÆðÊ¼µØÖ·
-		  unsigned int NVmapStarAddr NVÎ»Í¼±ê×¼¸ñÊ½´æ·ÅÆðÊ¼µØÖ·
-		  unsigned int NVmapWide Î»Í¼¿í¶ÈNVmapWide * 8
-		  unsigned int NVmaphigh Î»Í¼¸ß¶ÈNVmaphigh * 8
+* Ëµ  ï¿½ï¿½ï¿½ï¿½unsigned int TempBufferNV ï¿½ï¿½ï¿½ï¿½Ô¤ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
+		  unsigned int NVmapStarAddr NVÎ»Í¼ï¿½ï¿½×¼ï¿½ï¿½Ê½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
+		  unsigned int NVmapWide Î»Í¼ï¿½ï¿½ï¿½ï¿½NVmapWide * 8
+		  unsigned int NVmaphigh Î»Í¼ï¿½ß¶ï¿½NVmaphigh * 8
 
 
 ****************************************************************************/
@@ -7650,16 +7650,16 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 
 	unsigned short m_NVprohig,m_NVhigh,m_NVwide,m_SaveSpaceCount;
 	unsigned short m_shortcount,m_NVHLen,m_Space,m_NVcount;
-	unsigned short *p_ListNVMap,*p_ListNV_TEMP;//NVMAPÊý¾ÝÖ¸Õë
-	m_NVwide = NVmapWide * 8;//Í¼ÐÎµÄÊµ¼Ê¿í¶È ÏñËØµã
+	unsigned short *p_ListNVMap,*p_ListNV_TEMP;//NVMAPï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
+	m_NVwide = NVmapWide * 8;//Í¼ï¿½Îµï¿½Êµï¿½Ê¿ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Øµï¿½
 
 	m_NVHLen = NVmapWide >> 1;
 	m_NVHLen += NVmapWide & 1;
 
-	m_NVprohig = NVmaphigh;//Í¼ÐÎµÄ¸ß¶È  °´×Ö½ÚËã
+	m_NVprohig = NVmaphigh;//Í¼ï¿½ÎµÄ¸ß¶ï¿½  ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½
 
-	m_NVhigh = m_NVprohig >> 1;//Í¼ÐÎµÄ¸ß¶È °´×ÖËã
-	m_NVhigh += m_NVprohig & 1;//µÃµ½Êý¾Ý´æ·ÅÇø¼ä³¤¶È  ²»×ãÒ»¸ö×Ö °´ÕÕÒ»¸ö×ÖËã
+	m_NVhigh = m_NVprohig >> 1;//Í¼ï¿½ÎµÄ¸ß¶ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	m_NVhigh += m_NVprohig & 1;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ï¿½ï¿½ï¿½ä³¤ï¿½ï¿½  ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 	m_SAVENVAddr = NVmapStarAddr;
 
@@ -7667,18 +7667,18 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 	p_ListNV_TEMP = Data_Temp_Buffer;
 	m_NVcount = 0;
 
-	*p_ListNVMap++ = NVmapWide;//Í¼ÐÎ¿í¶È°´×Ö½Ú
-	*p_ListNVMap++ = NVmaphigh;//Í¼ÐÎ¸ß¶È°´×Ö½Ú
+	*p_ListNVMap++ = NVmapWide;//Í¼ï¿½Î¿ï¿½ï¿½È°ï¿½ï¿½Ö½ï¿½
+	*p_ListNVMap++ = NVmaphigh;//Í¼ï¿½Î¸ß¶È°ï¿½ï¿½Ö½ï¿½
 
-	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	m_SaveSpaceCount = 2;
 //Table of Contents
 
 	while(m_NVprohig > 0)
 	{
-		m_TempNVAddr = TempBufferNV + m_NVcount;//µÃµ½Êý¾ÝµÄÆðÊ¼µØÖ·
+		m_TempNVAddr = TempBufferNV + m_NVcount;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
 
-		m_NVcount += 2;//Ö¸ÏòÏÂ¸ö×ÖµØÖ·
+		m_NVcount += 2;//Ö¸ï¿½ï¿½ï¿½Â¸ï¿½ï¿½Öµï¿½Ö·
 
 		m_shortcount = 0;
 		m_Space = 0;
@@ -7702,7 +7702,7 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 
 		for(i=0;i<m_NVwide;i++)
 		{
-			AT91F_DataFlashADDRRead(m_TempNVAddr,1,Buffer_Dataflash);//µÃµ½Êý¾Ý
+			AT91F_DataFlashADDRRead(m_TempNVAddr,1,Buffer_Dataflash);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 			Byte_Src = Buffer_Dataflash[0];
 //8888888888888888
 //		*AT91C_US1_THR = Byte_Src >> 8;
@@ -7805,7 +7805,7 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 				Byte_Process15 = 0;
 				Byte_Process16 = 0;
 			}
-			m_TempNVAddr += m_NVhigh * 2;//ÁÐÆ«ÒÆÁ¿
+			m_TempNVAddr += m_NVhigh * 2;//ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½
 		}//for
 		if(m_shortcount > 16)
 		{
@@ -7903,8 +7903,8 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 
 		}
 		//**********************************************************************
-		//È¡ÍêÒ»ÕûÐÐ Êý¾Ý´æÈëflash
-		//m_NVHLen Ò»ÐÐËùÕ¼×Ö½ÚÊý  ¸ù¾Ý m_NVprohig ÅÐ¶Ï¸ß¶È
+		//È¡ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ï¿½flash
+		//m_NVHLen Ò»ï¿½ï¿½ï¿½ï¿½Õ¼ï¿½Ö½ï¿½ï¿½ï¿½  ï¿½ï¿½ï¿½ï¿½ m_NVprohig ï¿½Ð¶Ï¸ß¶ï¿½
 		if(m_NVprohig > 1)
 		{
 			counter = m_NVHLen * 16;
@@ -7924,7 +7924,7 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 				PRINTER_PDL.SYS._LED_Stauts_Trig();
 
 				AT91F_DataFlashPageWrite (m_SAVENVAddr,p_ListNVMap);
-				//for(i=0;i<0x9E00;i++);//ÔÚµÈÓÚ0x9E00ÑÓÊ±Ô¼µÈÓÚ50ms
+				//for(i=0;i<0x9E00;i++);//ï¿½Úµï¿½ï¿½ï¿½0x9E00ï¿½ï¿½Ê±Ô¼ï¿½ï¿½ï¿½ï¿½50ms
 				p_ListNVMap += 256;
 				counter -= 256;
 				m_SAVENVAddr += 512;
@@ -7949,7 +7949,7 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 			m_NVprohig -= 1;
 		}
 		m_NVprohig -= 1;
-		PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter();  // reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	}
 	if(m_SaveSpaceCount > 0)
 	{
@@ -7957,7 +7957,7 @@ void ProcessNVBitMap(unsigned int TempBufferNV,unsigned int NVmapStarAddr,unsign
 		PRINTER_PDL.SYS._LED_Stauts_Trig();
 		p_ListNVMap = Data_Temp_Buffer;
 		AT91F_DataFlashPageWrite (m_SAVENVAddr,p_ListNVMap);
-		//for(i=0;i<0x9E00;i++);//ÔÚµÈÓÚ0x9E00ÑÓÊ±Ô¼µÈÓÚ50ms
+		//for(i=0;i<0x9E00;i++);//ï¿½Úµï¿½ï¿½ï¿½0x9E00ï¿½ï¿½Ê±Ô¼ï¿½ï¿½ï¿½ï¿½50ms
 		m_SAVENVAddr += 512;
 	}
 	g_MAP_ADDR_G = m_SAVENVAddr;

@@ -21,7 +21,7 @@ Description  : Register and hardware information.
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *

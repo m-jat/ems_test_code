@@ -1,6 +1,6 @@
 /*
  * File Name    : ems_test_code.h
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Version      : EMS V1.0
  * Date         : 30-12-2026
  * Description  : SR588 guided EMS test interface.
@@ -13,7 +13,7 @@
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  *
@@ -29,7 +29,7 @@ void EMS_Init(void);
 void EMS_Tick1ms(void);
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  * Logic Explanation:

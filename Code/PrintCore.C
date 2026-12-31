@@ -8,7 +8,7 @@
 #include "macros.h"
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  *
@@ -24,7 +24,7 @@ extern uint8_t EMS_ReadPrintByte(uint8_t *l_byte);
 #include "system.h"
 
 
-//Èí¼þÑÓÊ±³ÌÐò£¬²»ÊÇ¾«È·µÄÑÓÊ±
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ò£¬²ï¿½ï¿½Ç¾ï¿½È·ï¿½ï¿½ï¿½ï¿½Ê±
 #define U8	unsigned  char
 #define U16	unsigned  short
 #define U32	unsigned  int
@@ -40,11 +40,11 @@ extern uint8_t EMS_ReadPrintByte(uint8_t *l_byte);
 //*****************************************************************************
 extern _PDL		PRINTER_PDL;
 //extern void  MyPrintf(char *format, ...);
-//***************¼ÆËã²ÎÊý±í**************************************************************
+//***************ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½**************************************************************
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -72,7 +72,7 @@ const char Model_Arry[]={"Model:serial\r"};
 #endif
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -90,7 +90,7 @@ const char CompileTime[] = __TIME__;
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -114,13 +114,13 @@ const char SelfTestD_230400[]={"serial Baud:230400"};
 const char Setenergy[]={"energy consumption:"};
 const char Setresort[]={"Restore default Settings\r"};
 
-//8 ÎÞÐ£Ñé
+//8 ï¿½ï¿½Ð£ï¿½ï¿½
 const char SelfTestD_8N1[]={",N,8,1\r"};
-//8 ÆæÐ£Ñé
+//8 ï¿½ï¿½Ð£ï¿½ï¿½
 const char SelfTestD_8O1[]={",O,8,1\r"};
-//8 Å¼Ð£Ñé
+//8 Å¼Ð£ï¿½ï¿½
 const char SelfTestD_8E1[]={",E,8,1\r"};
-//7 Å¼Ð£Ñé
+//7 Å¼Ð£ï¿½ï¿½
 const char SelfTestD_7E1[]={",E,7,1\r"};
 
 const char Self_Reverse[]={"Reverse printing\r"};
@@ -258,7 +258,7 @@ const U32 Config_zoom[128]={
 							0x00000000,0x000000FF,0x0000FF00,0x0000FFFF,0x00FF0000,0x00FF00FF,0x00FFFF00,0x00FFFFFF,0xFF000000,0xFF0000FF,0xFF00FF00,0xFF00FFFF,0xFFFF0000,0xFFFF00FF,0xFFFFFF00,0xFFFFFFFF,
 							};
 
-//***************µç»ú²ÎÊý¼ÓÈÈ²ÎÊý**************************************************************
+//***************ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È²ï¿½ï¿½ï¿½**************************************************************
 
 extern const U32 PrintMotoHalfStep[8];
 
@@ -294,49 +294,49 @@ extern uint32_t g_Boot_Flash_Checksum;
 //uint8_t checksumPage[1] = {0xFF}; 
 #endif		
 	
-//************È«¾Ö±äÁ¿*****************************************************************
-extern unsigned int   Getdata_ok;//ÅÐ¶ÏISPÊý¾ÝÊÇ·ñ½ÓÊÕÍê³É
+//************È«ï¿½Ö±ï¿½ï¿½ï¿½*****************************************************************
+extern unsigned int   Getdata_ok;//ï¿½Ð¶ï¿½ISPï¿½ï¿½ï¿½ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 extern	unsigned short g_printChar;
 
-//------------Êý¾Ý»º³åÇø------------------------------------------------------------------------
+//------------ï¿½ï¿½ï¿½Ý»ï¿½ï¿½ï¿½ï¿½ï¿½------------------------------------------------------------------------
 unsigned char  receive_bufer[BUFFERSIZE]={0};
 
 extern unsigned int Receive_count;
-extern unsigned int	g_Receive_count;//Êý¾Ý½ÓÊÕ
-extern unsigned int	g_Order_count;//È¡ÃüÁî¼ÆÊýÆ÷
+extern unsigned int	g_Receive_count;//ï¿½ï¿½ï¿½Ý½ï¿½ï¿½ï¿½
+extern unsigned int	g_Order_count;//È¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 unsigned short g_ProFlagVelue;
-extern unsigned int *p_OcAndGDAdr;//µÃµ½Êý¾ÝµÄÖ¸Õë
+extern unsigned int *p_OcAndGDAdr;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö¸ï¿½ï¿½
 
-extern  unsigned int *p_REAndSAcount;//±£´æÊý¾ÝµÄÖ¸Õë Pointer to the data to be saved
-extern unsigned int *p_SaveDrREcount;//´æ´¢Êý¾Ýµ½»º³åÇøµÄÆ«ÒÆÁ¿ Amount of data moved to the buffer
+extern  unsigned int *p_REAndSAcount;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Ö¸ï¿½ï¿½ Pointer to the data to be saved
+extern unsigned int *p_SaveDrREcount;//ï¿½æ´¢ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½ Amount of data moved to the buffer
 //------------------------------------------------------------------------------------
-unsigned short	g_CalcPrintPos;//´òÓ¡Êý¾Ýµ±Ç°µÄÎ»ÖÃ
-unsigned short	g_PrintLineCount;//´òÓ¡ÐÐÊý¼ÆÊýÆ÷
-unsigned short	g_MotoAll;//µç»ú×ß²½Ë÷Òý
-//unsigned short	g_BufferLength;//½ÓÊÜÊý¾Ý³¤¶È
-//unsigned short	g_MotoSTBStatus;//¼ÓÈÈÊ¹ÄÜ±êÖ¾
-unsigned short	g_BufferSwitch;//Á´±í»º³åÇøÇÐ»»±êÖ¾
+unsigned short	g_CalcPrintPos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½Ç°ï¿½ï¿½Î»ï¿½ï¿½
+unsigned short	g_PrintLineCount;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+unsigned short	g_MotoAll;//ï¿½ï¿½ï¿½ï¿½ß²ï¿½ï¿½ï¿½ï¿½ï¿½
+//unsigned short	g_BufferLength;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý³ï¿½ï¿½ï¿½
+//unsigned short	g_MotoSTBStatus;//ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½Ü±ï¿½Ö¾
+unsigned short	g_BufferSwitch;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
 
 #define DATA_IN_SEND				0x5A67
 #define DATA_SEND_OK				0x57A9
-unsigned short	g_SendFlag;//Á´±í»º³åÇøÇÐ»»±êÖ¾
+unsigned short	g_SendFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
 
-unsigned short	g_mapCount;//Í¼ÐÎÊý¾Ý¼ÆÊýÆ÷
+unsigned short	g_mapCount;//Í¼ï¿½ï¿½ï¿½ï¿½ï¿½Ý¼ï¿½ï¿½ï¿½ï¿½ï¿½
 unsigned char 	CodeBarStr[40];
-unsigned char	HTValue[20];//±£´æË®Æ½Ôì±íÖµ
-unsigned char	HTCount;//Ë®Æ½Ôì±í¼ÆÊýÆ÷
-unsigned short	g_0D0AFlag;//0D0A´òÓ¡±êÖ¾
-extern unsigned char	g_0D0AHigh;//»Ø³µ×ßÖ½¸ß¶È
+unsigned char	HTValue[20];//ï¿½ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½ï¿½Öµ
+unsigned char	HTCount;//Ë®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+unsigned short	g_0D0AFlag;//0D0Aï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
+extern unsigned char	g_0D0AHigh;//ï¿½Ø³ï¿½ï¿½ï¿½Ö½ï¿½ß¶ï¿½
 //-----------------------------------------------------------------------------
-unsigned short	g_PrintStatusReg;//ÃüÁîÁ´±í½âÎöÍê³É×´Ì¬
+unsigned short	g_PrintStatusReg;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×´Ì¬
 //****************************************************************************
-GetOrderPoint	s_PrintOrderstr;//È¡ÃüÁî½á¹¹
-PrinterStruct	s_PrintParameters;//´òÓ¡»ú²ÎÊý
-PrintControl	s_PrinterMOTOPar;//´òÓ¡»ú²½½øµç»ú²ÎÊý
-CodeBarCon		s_CodeBarCon;//ÌõÂë¿ØÖÆ²ÎÊý
+GetOrderPoint	s_PrintOrderstr;//È¡ï¿½ï¿½ï¿½ï¿½á¹¹
+PrinterStruct	s_PrintParameters;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+PrintControl	s_PrinterMOTOPar;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+CodeBarCon		s_CodeBarCon;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ²ï¿½ï¿½ï¿½
 
-PrintrConfig	s_PrintrConfig;//´òÓ¡»úÅäÖÃ²ÎÊý
+PrintrConfig	s_PrintrConfig;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½
 
 unsigned short g_DetPaperGapSpace;
 unsigned short g_DetPaperNoprint;
@@ -345,30 +345,30 @@ unsigned short g_NotStbFlag;
 
 extern unsigned short g_PaperType;
 
-unsigned int	m_OrderSave;//±£ÁôÈ¡ÊýÖ¸Õë
+unsigned int	m_OrderSave;//ï¿½ï¿½ï¿½ï¿½È¡ï¿½ï¿½Ö¸ï¿½ï¿½
 
 //	unsigned short	m_flag;//
-extern unsigned int   Getdata_ok;//ÅÐ¶ÏISPÊý¾ÝÊÇ·ñ½ÓÊÕÍê³É
+extern unsigned int   Getdata_ok;//ï¿½Ð¶ï¿½ISPï¿½ï¿½ï¿½ï¿½ï¿½Ç·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-PrintListPar		s_ListParmeter_A;//»º³åÇøA
-PrintListPar		s_ListParmeter_B;//»º³åÇøB
+PrintListPar		s_ListParmeter_A;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½A
+PrintListPar		s_ListParmeter_B;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½B
 
 unsigned short	Buffer_Dataflash[36];
-unsigned short	Buffer_CodeBar[BUFFER_SHORT_LENGTH];//ÌõÂë»º³åÇø
+unsigned short	Buffer_CodeBar[BUFFER_SHORT_LENGTH];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½
 
-unsigned short	g_alignType;//×óÓÒÖÐ ¶ÔÆë·½Ê½
+unsigned short	g_alignType;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ë·½Ê½
 extern unsigned short g_ReturnEp;
-unsigned short	g_SpeedChoice;//ÉèÖÃ´òÓ¡»úÔËÐÐËÙ¶È
-unsigned short	g_DriverAFlag;//Çý¶¯´òÓ¡±êÖ¾
+unsigned short	g_SpeedChoice;//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ù¶ï¿½
+unsigned short	g_DriverAFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
 //	unsigned short	g_CutterErr;//
-//	unsigned int	g_BUSYFlag;//Busy ±êÖ¾
-extern unsigned short*	Buffer_writer_I;//[10];//ÌõÂë»º³åÇø ¿ÉÒÔ¹«ÓÃ
-p_PrintListPar			p_ListParmeters	;//Á´±í½á¹¹Ö¸Õë
+//	unsigned int	g_BUSYFlag;//Busy ï¿½ï¿½Ö¾
+extern unsigned short*	Buffer_writer_I;//[10];//ï¿½ï¿½ï¿½ë»ºï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ô¹ï¿½ï¿½ï¿½
+p_PrintListPar			p_ListParmeters	;//ï¿½ï¿½ï¿½ï¿½ï¿½á¹¹Ö¸ï¿½ï¿½
 //int dd;
-unsigned short*	p_ListDataDot;//Á´±íÖÐ×Ö·ûÍ¼ÐÎµÄ´æ·ÅÎ»ÖÃ
-unsigned int FlowFlag;//²¨ÌØÂÊ
+unsigned short*	p_ListDataDot;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½Í¼ï¿½ÎµÄ´ï¿½ï¿½Î»ï¿½ï¿½
+unsigned int FlowFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-unsigned short	g_dotSwitch;//Ô¤ÁôµãÊýÇÐ»»
+unsigned short	g_dotSwitch;//Ô¤ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½
 unsigned int 	print_head_length;//			384
 
 unsigned short g_StandbyPar;
@@ -376,28 +376,28 @@ unsigned short g_StandbyPar;
 unsigned short g_CutterErr;
 
 unsigned short g_Char24_17;
-unsigned short	m_charType;//×Ö·ûÀàÐÍ
-unsigned short*	p_MapCurListDataDot;//Í¼ÐÎÇúÏßÖ¸ÕëÎ»ÖÃ
+unsigned short	m_charType;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½
+unsigned short*	p_MapCurListDataDot;//Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½Î»ï¿½ï¿½
 extern unsigned short g_CurveCountFlag;
 
 extern	unsigned short g_pinrtStb;
-unsigned short	m_high;//×Ö·û¸ß
-unsigned short	m_Wide;//×Ö·û¿í
+unsigned short	m_high;//ï¿½Ö·ï¿½ï¿½ï¿½
+unsigned short	m_Wide;//ï¿½Ö·ï¿½ï¿½ï¿½
 
-unsigned short	m_CharWide;//×Ö·û¿í
-unsigned short	m_SaverightPos;//ÓÒ¿í¶È
-unsigned short	m_UPDown;//ÉÏÏÂ¶ÔÆë
+unsigned short	m_CharWide;//ï¿½Ö·ï¿½ï¿½ï¿½
+unsigned short	m_SaverightPos;//ï¿½Ò¿ï¿½ï¿½ï¿½
+unsigned short	m_UPDown;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½
 
-unsigned short	m_len;//µãÕóÊý¾Ý³¤¶È
-unsigned short	g_SavePrintPos;//±£´æ×óÏÞ
-unsigned short*	p_ListSave;//Á´±í±£´æÖ¸Õë
+unsigned short	m_len;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý³ï¿½ï¿½ï¿½
+unsigned short	g_SavePrintPos;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+unsigned short*	p_ListSave;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 unsigned short	m_GetData;
-p_PrintListPar	p_ListPrease;//Á´±í½á¹¹Ö¸Õë
-unsigned short*	p_IndexListData;//Á´±íµ¥ÔªË÷ÒýµØÖ·
-unsigned short	m_ProcessFlag;//ÃüÁî´¦Àí±êÖ¾
+p_PrintListPar	p_ListPrease;//ï¿½ï¿½ï¿½ï¿½ï¿½á¹¹Ö¸ï¿½ï¿½
+unsigned short*	p_IndexListData;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ôªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·
+unsigned short	m_ProcessFlag;//ï¿½ï¿½ï¿½î´¦ï¿½ï¿½ï¿½ï¿½Ö¾
 unsigned int	m_ProcessStatus;
 
-unsigned int	g_THDeep;//Ôö¼Ó¼ÓÈÈÖµ
+unsigned int	g_THDeep;//ï¿½ï¿½ï¿½Ó¼ï¿½ï¿½ï¿½Öµ
 
 unsigned short	g_PaperEnd;//È±Ö½
 unsigned short g_PaperOutAD,g_PaperGapAD;
@@ -407,48 +407,48 @@ unsigned short g_PaperOutAD,g_PaperGapAD;
 extern unsigned short AD_Value[3];
 /****************************************************************************/
 unsigned short g_TimeOutFlag;
-unsigned int			g_lineBitCount,g_S_lineBitCount;//¼ÆËãµãÐÐÖÐ¼ÓÈÈµãÊý
-unsigned short			g_RunFlag;//¼ÓÈÈÔËÐÐ±êÖ¾
+unsigned int			g_lineBitCount,g_S_lineBitCount;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¼ï¿½ï¿½Èµï¿½ï¿½ï¿½
+unsigned short			g_RunFlag;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð±ï¿½Ö¾
 unsigned short			SendBufferToSPI[BUFFER_SHORT_LENGTH];
 unsigned short			SaveToBuffer[BUFFER_SHORT_LENGTH];
 unsigned int			SendBuffer_counter;
 unsigned int			SendToSPI_counter;
-unsigned short			g_LPSStatus,g_PE_Standard;//È±Ö½¼ì²âÆ÷×´Ì¬
+unsigned short			g_LPSStatus,g_PE_Standard;//È±Ö½ï¿½ï¿½ï¿½ï¿½ï¿½×´Ì¬
 
 unsigned short			g_RunLTime;
 
-extern  unsigned short g_CodePage;//¹ú¼Ê×Ö·û´úÂëÒ³
-extern unsigned short g_InternationChar;//¹ú¼Ê×Ö·û¼¯
+extern  unsigned short g_CodePage;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½Ò³
+extern unsigned short g_InternationChar;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½
 
  //****************************************************************************
 unsigned short g_ConfigRCC;
-extern unsigned short	g_unicodeType;//unicode¼ÆÊýÆ÷
+extern unsigned short	g_unicodeType;//unicodeï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 extern  unsigned int	Erase_Sector;
 extern  unsigned int	Order_Erase_Sector;
 
 unsigned short g_BarCharHigh;
-extern unsigned int		g_SaveDataToFlashAddr;//´æ´¢Êý¾ÝµÄµ±Ç°µØÖ·
-extern unsigned int		g_GetDataFromFlashAddr;//´ÓflashÖÐÈ¡Êý¾ÝµÄµØÖ·
+extern unsigned int		g_SaveDataToFlashAddr;//ï¿½æ´¢ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°ï¿½ï¿½Ö·
+extern unsigned int		g_GetDataFromFlashAddr;//ï¿½ï¿½flashï¿½ï¿½È¡ï¿½ï¿½ï¿½ÝµÄµï¿½Ö·
 
-extern unsigned int		g_SaveDataOffset;//´æ´¢Êý¾ÝµÄµ±Ç°Æ«ÒÆÁ¿
-extern unsigned int		g_GetDataOffset;//µÃµ½´¢Êý¾ÝµÄµ±Ç°Æ«ÒÆÁ¿
+extern unsigned int		g_SaveDataOffset;//ï¿½æ´¢ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°Æ«ï¿½ï¿½ï¿½ï¿½
+extern unsigned int		g_GetDataOffset;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÝµÄµï¿½Ç°Æ«ï¿½ï¿½ï¿½ï¿½
 
-extern unsigned short	g_InterFaceBufferCount;//¶Ë¿Ú½ÓÊÕÊý¾Ý»º³åÇø½ÓÊÕµ½µÄÊý¾Ý¸öÊý
-extern unsigned short	g_ThType;//¼ÓÈÈÀàÐÍ
+extern unsigned short	g_InterFaceBufferCount;//ï¿½Ë¿Ú½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
+extern unsigned short	g_ThType;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 extern unsigned short	g_cruve_arry[20];
 extern unsigned short	g_cruvefalg;
-extern unsigned short	g_PrinterDip;//´òÓ¡DIP
-extern unsigned char	g_HTCharSpace;//Ë®Æ½Ôì±í¼ÆËãÖµ
+extern unsigned short	g_PrinterDip;//ï¿½ï¿½Ó¡DIP
+extern unsigned char	g_HTCharSpace;//Ë®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 
-unsigned short			g_ParTypeValue;//·ÖÇøÀàÐÍÖµ
-unsigned short* p_PrCon;//´òÓ¡»úÅäÖÃÖ¸Õë
+unsigned short			g_ParTypeValue;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
+unsigned short* p_PrCon;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 
-extern unsigned short g_ListControlFor;//×Ö·û¿ØÖÆ×Ö¸ñÊ½
+extern unsigned short g_ListControlFor;//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½Ê½
 extern unsigned short 	g_ReturnStatusFlag;
-extern unsigned short g_ListPrintFinish;//ÊÇ·ñ´òÓ¡Íê³É
-extern unsigned short g_PaperRunToOut;//³öÖ½²½Êý
-extern unsigned char g_ListSaveToFlashCount;//Êý¾Ý´æ´¢µ½FLashÎ»ÖÃÆ«ÒÆÁ¿¼ÆÊý
-extern unsigned short	g_PrintListOrNorm;//ÊÇ·ñÊÇ´òÓ¡±í¸ñ»òÕßÕý³£Êý¾Ý
+extern unsigned short g_ListPrintFinish;//ï¿½Ç·ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½
+extern unsigned short g_PaperRunToOut;//ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½
+extern unsigned char g_ListSaveToFlashCount;//ï¿½ï¿½ï¿½Ý´æ´¢ï¿½ï¿½FLashÎ»ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+extern unsigned short	g_PrintListOrNorm;//ï¿½Ç·ï¿½ï¿½Ç´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 void SendParData(unsigned short u16_anddata);
 void SendDICLK(unsigned short u16_data);
 void  PrinterParameterInt(void);
@@ -473,7 +473,7 @@ extern void NpReturnStatus(unsigned char mdatOr);
 extern void returnstatus(unsigned char flag);
 #endif
 extern unsigned short g_ListTable[BUFFER_SHORT_LENGTH];//
-extern unsigned char(*PrinterCore)(void);//Íâ²¿¶¨ÒåµÄº¯ÊýÖ¸Õë
+extern unsigned char(*PrinterCore)(void);//ï¿½â²¿ï¿½ï¿½ï¿½ï¿½Äºï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
 extern unsigned short	g_receiveFlage;
 unsigned short	g_DumpReceiveFlage;
 unsigned short g_ProFuncValue;
@@ -483,7 +483,7 @@ void  Delay1ms(unsigned short mdelay);
 
 
 
-unsigned char g_SelfRunFlag;//×Ô¼ìÔËÐÐ±êÖ¾
+unsigned char g_SelfRunFlag;//ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½Ð±ï¿½Ö¾
 //unsigned char Trg,Cont;
 
 unsigned short GetPaper(void);
@@ -528,13 +528,13 @@ void PrintLineTest(void)
 unsigned short g_ChineseEnco = 0;
 
 /****************************************************************************
-* º¯ÊýÃû£ºProcessCode128()
-* ¹¦  ÄÜ£ºÖ÷³ÌÐò
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ProcessCode128()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 *
-* Ëµ  Ã÷£º
+* Ëµ  ï¿½ï¿½ï¿½ï¿½
 
 ****************************************************************************/
-#define BARBUF_MARK			0x7F//±íÊ¾»º³å²»³¬¹ý48 ²»³¬¹ýÈÈÃôÆ¬×î´ó¿í¶È
+#define BARBUF_MARK			0x7F//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½å²»ï¿½ï¿½ï¿½ï¿½48 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 unsigned short g_DotProlen,g_DotBuf,g_Dotcount;
 unsigned short g_QRCodeBuffer[128];
 
@@ -579,7 +579,7 @@ void SetQRCodeBuffLine(unsigned short mLine)
 
 	if(s_PrintParameters.m_PrintDir == PRINT_DIRECT_NOR)
 	{
-		//Ì¨Ðò
+		//Ì¨ï¿½ï¿½
 		
 		g_Dotcount = g_QR_x/16;
 		g_DotProlen =  g_QR_x%16;
@@ -666,7 +666,7 @@ void BarCodeZoom(unsigned short m_InData,unsigned short m_len)
 
 extern unsigned short g_BarLen;
 unsigned short g_BarCodeLen,g_BarCodeHigh,g_BarCodeHigh_Pro;
-//Ò»Î¬ÂëÉèÖÃÊý¾Ý
+//Ò»Î¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 /*
 Function name: void SetBarCodeBuffLine(unsigned short mLine)
@@ -674,7 +674,7 @@ Input parameter: unsigned short mLine
 Output parameter: void
 Description:
 Generate ONE horizontal print row of a barcode and place it into
-g_BarCodeBuffer[ ] (48 × 16 = 384 dots)
+g_BarCodeBuffer[ ] (48 ï¿½ 16 = 384 dots)
 This function is called once per paper row while barcode printing is active.
 
 (This function converts barcode geometry into one 384-dot print row by sampling barcode pixels, 
@@ -689,8 +689,8 @@ void SetBarCodeBuffLine(unsigned short mLine)
 
 	if(s_PrintParameters.m_PrintDir == PRINT_DIRECT_NOR) //Normal direction (left ? right)
 	{
-		//Ì¨Ðò
-		if(g_BarCodeDegree == 0)  //(0° rotation) Barcode rotation handling for normal direction 
+		//Ì¨ï¿½ï¿½
+		if(g_BarCodeDegree == 0)  //(0ï¿½ rotation) Barcode rotation handling for normal direction 
 		{	
 			g_Barcount = g_BarCode_x/16;   // Convert pixel X position ? 16-bit word index  
 			g_BarProlen =  g_BarCode_x%16;	//Example: 	g_BarCode_x = 48 then, g_Barcount = 3, g_BarProlen = 0
@@ -819,7 +819,7 @@ void SetBarCodeBuffLine(unsigned short mLine)
 	}
 	else //Else branch handles mirrored printing (right ---> left)
 	{   
-		//Ãæ°å   Calculate mirrored X position from right edge (384 dots) & prevent overflow beyond printable width
+		//ï¿½ï¿½ï¿½   Calculate mirrored X position from right edge (384 dots) & prevent overflow beyond printable width
 		if((g_BarCode_x + g_BarCodeLen) > 382) 
 		{
 			m_barx = 0;
@@ -974,7 +974,7 @@ void SetBarCodeBuffLine(unsigned short mLine)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1002,43 +1002,43 @@ void ProTraehdat(unsigned short rule)
 #endif	
 	if(rule == 0)
 	{
-		//ÅäÖÃÊý¾Ýµ½Êý×é
-		//ÅäÖÃ²¨ÌØÂÊ
+		//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½ï¿½ï¿½
+		//ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½ï¿½ï¿½
 		g_cruve_arry[1] = s_PrintrConfig.m_BaudRate &  0x0F;
 
 		if((s_PrintrConfig.m_BaudRate&0x30) == 0x00)
 		{
-			//ÎÞÐ£Ñé
+			//ï¿½ï¿½Ð£ï¿½ï¿½
 			g_cruve_arry[2] = 0;
 		}
 		if((s_PrintrConfig.m_BaudRate&0x30) == 0x20)
-		{	//Odd ÆæÐ§Ñé
+		{	//Odd ï¿½ï¿½Ð§ï¿½ï¿½
 			g_cruve_arry[2] = 1;
 		}
 		if((s_PrintrConfig.m_BaudRate&0x30) == 0x10)
-		{	//Even Å¼Ð§Ñé
+		{	//Even Å¼Ð§ï¿½ï¿½
 			g_cruve_arry[2] = 2;
 		}
 		if((s_PrintrConfig.m_BaudRate&0x30) == 0x30)
-		{//7Î»Å¼Ð§Ñé
+		{//7Î»Å¼Ð§ï¿½ï¿½
 			g_cruve_arry[2] = 3;
 		}
 		if((s_PrintrConfig.m_BaudRate & 0x40) == 0)
 		{
-			g_cruve_arry[3] = 0;//Ó²¼þÁ÷¿Ø
+			g_cruve_arry[3] = 0;//Ó²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 		else
 		{
-			g_cruve_arry[3] = 1;//Èí¼þÁ÷¿Ø
+			g_cruve_arry[3] = 1;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 		if(s_PrintrConfig.m_PrintDir == PRINT_DIRECT_NOR)
 		{
-			g_cruve_arry[4] = 0;//ÕýÏòÎª0
+			g_cruve_arry[4] = 0;//ï¿½ï¿½ï¿½ï¿½Îª0
 
 		}
 		else
 		{
-			g_cruve_arry[4] = 1;//·´ÏòÎª1
+			g_cruve_arry[4] = 1;//ï¿½ï¿½ï¿½ï¿½Îª1
 		}
 		if(s_PrintrConfig.m_SoftwarePart < 13)
 		{
@@ -1081,46 +1081,46 @@ GB18030_16x16 --3
 	}
 	else
 	{
-		//Êý×éµ½ÅäÖÃÊý¾Ý
+		//ï¿½ï¿½ï¿½éµ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		s_PrintrConfig.m_BaudRate = g_cruve_arry[1];
 
 		if(g_cruve_arry[2] == 0x00)
 		{
-			//ÎÞÐ£Ñé
+			//ï¿½ï¿½Ð£ï¿½ï¿½
 			s_PrintrConfig.m_BaudRate &= 0xCF;
 		}
 		if(g_cruve_arry[2] == 0x01)
-		{	//Odd ÆæÐ§Ñé
+		{	//Odd ï¿½ï¿½Ð§ï¿½ï¿½
 			s_PrintrConfig.m_BaudRate &= 0xCF;
 			s_PrintrConfig.m_BaudRate |= 0x20;
 		}
 		if(g_cruve_arry[2] == 0x2)
-		{	//Even Å¼Ð§Ñé
+		{	//Even Å¼Ð§ï¿½ï¿½
 			s_PrintrConfig.m_BaudRate &= 0xCF;
 			s_PrintrConfig.m_BaudRate |= 0x10;
 		}
 		if(g_cruve_arry[2] == 3)
-		{//7Î»Å¼Ð§Ñé
+		{//7Î»Å¼Ð§ï¿½ï¿½
 			s_PrintrConfig.m_BaudRate |= 0x30;
 		}
 		if(g_cruve_arry[3] == 0)
 		{
-			//Ó²¼þÁ÷¿Ø
+			//Ó²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			s_PrintrConfig.m_BaudRate &= 0x3F;
 		}
 		else
 		{
-			s_PrintrConfig.m_BaudRate |= 0x40;//Èí¼þÁ÷¿Ø
+			s_PrintrConfig.m_BaudRate |= 0x40;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		}
 		if(g_cruve_arry[4] == 0)
 		{
-			//ÕýÏòÎª0
+			//ï¿½ï¿½ï¿½ï¿½Îª0
 			s_PrintrConfig.m_PrintDir = PRINT_DIRECT_NOR;
 
 		}
 		else
 		{
-			//·´ÏòÎª1
+			//ï¿½ï¿½ï¿½ï¿½Îª1
 			s_PrintrConfig.m_PrintDir = PRINT_DIRECT_FX;
 		}
 		if(g_cruve_arry[5] < 6)
@@ -1135,26 +1135,26 @@ GB18030_16x16 --3
 		{
 			if(g_cruve_arry[6] == 0)
 			{
-				s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ÈÏ¹ú±êÒ»¶þ¼¶
+				s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ï¿½Ï¹ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
 			}
 			else
 			{
-				s_PrintrConfig.m_ChineseLib = TYPE_GBK;//Ä¬ÈÏ¹ú±êÒ»¶þ¼¶
+				s_PrintrConfig.m_ChineseLib = TYPE_GBK;//Ä¬ï¿½Ï¹ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
 			}
-			s_PrintrConfig.m_ChineseFont = PRINTTYPE_24;//Ä¬ÈÏ24µãÕó»úÐÍ
-			s_PrintrConfig.m_DefaultChar = TYPE_ASC12X24;//Ä¬ÈÏ´òÓ¡×Ö·û
-			s_PrintrConfig.m_DefaultChinese = TYPE_CHIN24X24;//Ä¬ÈÏ´òÓ¡ºº×Ö
-			s_PrintrConfig.m_HoriZoomOut = 1;//Ä¬ÈÏºáÏò·Å´ó±¶Êý
-			s_PrintrConfig.m_VertZoomOut = 1;//Ä¬ÈÏ×ÝÏò·Å´ó±¶Êý
+			s_PrintrConfig.m_ChineseFont = PRINTTYPE_24;//Ä¬ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_DefaultChar = TYPE_ASC12X24;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½
+			s_PrintrConfig.m_DefaultChinese = TYPE_CHIN24X24;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_HoriZoomOut = 1;//Ä¬ï¿½Ïºï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_VertZoomOut = 1;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 		}
 		if(g_cruve_arry[6] == 2)
 		{
-			s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ÈÏ¹ú±êÒ»¶þ¼¶
-			s_PrintrConfig.m_ChineseFont = PRINTTYPE_16;//Ä¬ÈÏ24µãÕó»úÐÍ
-			s_PrintrConfig.m_DefaultChar = TYPE_ASC8X16;//Ä¬ÈÏ´òÓ¡×Ö·û
-			s_PrintrConfig.m_DefaultChinese = TYPE_CHIN16X16;//Ä¬ÈÏ´òÓ¡ºº×Ö
-			s_PrintrConfig.m_HoriZoomOut = 2;//Ä¬ÈÏºáÏò·Å´ó±¶Êý
-			s_PrintrConfig.m_VertZoomOut = 2;//Ä¬ÈÏ×ÝÏò·Å´ó±¶Êý
+			s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ï¿½Ï¹ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_ChineseFont = PRINTTYPE_16;//Ä¬ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_DefaultChar = TYPE_ASC8X16;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½
+			s_PrintrConfig.m_DefaultChinese = TYPE_CHIN16X16;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_HoriZoomOut = 2;//Ä¬ï¿½Ïºï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+			s_PrintrConfig.m_VertZoomOut = 2;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 		}
 
 	}
@@ -1201,7 +1201,7 @@ void SysTickProFun(void)
 {
 	/*
 	 * Change Annotation
-	 * Author       : jatmukesh
+	 * Author       : Mukesh Jat
 	 * Change Type  : Addition
 	 * Date         : 30-12-2026
 	 *
@@ -1224,7 +1224,7 @@ void SysTickProFun(void)
 	g_CharCount++;
 	g_BeepCount++;
 	g_BatDisCount++;
-		//Ê®·ÖÖÓ¹Ø»ú
+		//Ê®ï¿½ï¿½ï¿½Ó¹Ø»ï¿½
 
 //	if(gPowerOFFCount > MAX_OFF_TIME)
 //	{
@@ -1253,7 +1253,7 @@ void SysTickProFun(void)
 	
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1282,22 +1282,22 @@ void SysTickProFun(void)
 			
 		}
 	}
-		//¿ª»ú×´Ì¬ÏÂÊ¹ÄÜµçÁ¿Ö¸Ê¾
+		//ï¿½ï¿½ï¿½ï¿½×´Ì¬ï¿½ï¿½Ê¹ï¿½Üµï¿½ï¿½ï¿½Ö¸Ê¾
 		//SetChargeLedStatus(g_PowerVol);
 		if(PRINTER_PDL.USB._GetUSBDet())
 		{
 			gPowerOFFCount = 0;
 			//if((PRINTER_PDL.SYS._GetChargeNCHRG()) || (PRINTER_PDL.SYS._GetChargeNSTDBY() == 0))
 			if(PRINTER_PDL.SYS._GetChargeNCHRG())
-			{//³äÂú
-				//PRINTER_PDL.SYS._GetChargeNCHRG() µÈÓÚ¸ß²»³äµç 
-				//PRINTER_PDL.SYS._GetChargeNSTDBY() = 0 ³äÂú
+			{//ï¿½ï¿½ï¿½ï¿½
+				//PRINTER_PDL.SYS._GetChargeNCHRG() ï¿½ï¿½ï¿½Ú¸ß²ï¿½ï¿½ï¿½ï¿½ 
+				//PRINTER_PDL.SYS._GetChargeNSTDBY() = 0 ï¿½ï¿½ï¿½ï¿½
 				g_BatDisCount = 0;
-				SetChargeLedStatus(g_PowerVol);//ÉèÖÃµçÁ¿Ö¸Ê¾
+				SetChargeLedStatus(g_PowerVol);//ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½Ö¸Ê¾
 				g_battL = 0x8;
 			}
 			else
-			{//ÏÔÊ¾³äµçÍ¼±ê
+			{//ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
 				if(g_CharCount > 500)
 				{
 					g_CharCount = 0;
@@ -1312,16 +1312,16 @@ void SysTickProFun(void)
 		}	
 		else		
 		{
-			//Î´²åusb
+			//Î´ï¿½ï¿½usb
 			g_battL = 0x8;
 			#ifndef EMS_VENDOR_TEST_CODE ////Modification for EMS vendor Test Code (Kajal: 08/12/2025)
-				SetChargeLedStatus(g_PowerVol);//ÉèÖÃµçÁ¿Ö¸Ê¾
+				SetChargeLedStatus(g_PowerVol);//ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½Ö¸Ê¾
 			#endif
 			
 #endif
 			if(g_PowerVol <= BATTERY_POWER_00)
 			{
-				//µçÁ¿µÍ×Ô¶¯¹Ø»ú
+				//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô¶ï¿½ï¿½Ø»ï¿½
 				g_BatteryCount++;
 				if(g_BatteryCount > 10000)
 				{
@@ -1329,7 +1329,7 @@ void SysTickProFun(void)
 					{
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1365,7 +1365,7 @@ void SysTickProFun(void)
 	
 	/*
 	 * Change Annotation
-	 * Author       : jatmukesh
+	 * Author       : Mukesh Jat
 	 * Change Type  : Modification
 	 * Date         : 30-12-2026
 	 *
@@ -1420,7 +1420,7 @@ void SysTickProFun(void)
 				
 				while( PRINTER_PDL.SYS._GetKey_POW() == 0)
 				{
-					PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+					PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 				}
 				Power_off(); 
 				soft_reset();
@@ -1450,13 +1450,13 @@ void SysTickProFun(void)
 		gTimer_cutter1ms++;
 		
 } // end SysTick_Handler
-//µÚÒ»Ïî±íÊ¾×Ü¹²µÄÏîÄ¿Êý
+//ï¿½ï¿½Ò»ï¿½ï¿½ï¿½Ê¾ï¿½Ü¹ï¿½ï¿½ï¿½ï¿½ï¿½Ä¿ï¿½ï¿½
 //const unsigned char ParSetlist[]={2,4,6,8,10,12,16};
 const unsigned char ItemIndexCount[]={6,11,4,2,2,7,3};
 unsigned short m_ProKeyValue;
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -1479,30 +1479,30 @@ void ProKeySetModel(void)
 		g_TimeOutFlag = 0;
 		__RESETPRIMASK();
 	//	TIM_DISABLE(TIM6);
-	//	TIM_ENABLE(TIM6,6000);//ÑÝÊ¾400ms
+	//	TIM_ENABLE(TIM6,6000);//ï¿½ï¿½Ê¾400ms
 	}
 	if(g_TimeOutFlag != 0)
 	{
 		//SendChar(m_ProKeyValue);
-		g_TimeOutFlag = 0;//Çå¶¨Ê±±êÖ¾
+		g_TimeOutFlag = 0;//ï¿½å¶¨Ê±ï¿½ï¿½Ö¾
 		SysTickFlag = 0;
 		if(g_ProFuncValue == 0)
 		{
-			s_PrintParameters.m_HoriZoomOut = 2;//ºáÏò·Å´ó±¶ÊýÎª1
-			s_PrintParameters.m_VertZoomOut = 2;//×ÝÏò´òÓ¡·Å´óÎª1
-			s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ÈÏÎª0±íÊ¾´òÓ¡µÄÊÇºº×Ö,Ð¡ÓÚ80µÄ±íÊ¾´òÓ¡µÄÊÇ×Ö·û
-			s_PrintParameters.m_Charlist = 1;//Ä¬ÈÏ´òÓ¡×Ö·û¼¯1
+			s_PrintParameters.m_HoriZoomOut = 2;//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½Îª1
+			s_PrintParameters.m_VertZoomOut = 2;//ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½Å´ï¿½Îª1
+			s_PrintParameters.m_CharType = TYPE_LITTLECHAR;//Ä¬ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½,Ð¡ï¿½ï¿½80ï¿½Ä±ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½
+			s_PrintParameters.m_Charlist = 1;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½ï¿½ï¿½1
 
 			ProTraehdat(0);
-		//µÚÒ»´Î½øÈëÅÐ¶Ï°´¼üÖµÊÇ·ñ´óÓÚµÈÓÚ9,ÊÇ±íÊ¾½øÈëÉèÖÃ×´Ì¬
+		//ï¿½ï¿½Ò»ï¿½Î½ï¿½ï¿½ï¿½ï¿½Ð¶Ï°ï¿½ï¿½ï¿½Öµï¿½Ç·ï¿½ï¿½ï¿½Úµï¿½ï¿½ï¿½9,ï¿½Ç±ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×´Ì¬
 			if(m_ProKeyValue > 9)
 			{
-				g_ProFuncValue = 0x0100 ;//µÚÒ»ÏîÄ¬ÈÏÊÇ²¨ÌØÂÊ
+				g_ProFuncValue = 0x0100 ;//ï¿½ï¿½Ò»ï¿½ï¿½Ä¬ï¿½ï¿½ï¿½Ç²ï¿½ï¿½ï¿½ï¿½ï¿½
 				#ifdef RD_TYPE_PARALLEL
-				g_ProFuncValue = 0x0400 ;//µÚÒ»ÏîÄ¬ÈÏÊÇ²¨ÌØÂÊ
+				g_ProFuncValue = 0x0400 ;//ï¿½ï¿½Ò»ï¿½ï¿½Ä¬ï¿½ï¿½ï¿½Ç²ï¿½ï¿½ï¿½ï¿½ï¿½
 				#endif
 
-				i = (g_ProFuncValue >> 8) & 0xFF;//µÃµ½ÏîÄ¿Öµ
+				i = (g_ProFuncValue >> 8) & 0xFF;//ï¿½Ãµï¿½ï¿½ï¿½Ä¿Öµ
 
 				g_ProFuncValue |= g_cruve_arry[i];
 
@@ -1519,7 +1519,7 @@ void ProKeySetModel(void)
 		{
 			g_ProFuncValue++;
 
-			i = (g_ProFuncValue >> 8) & 0xFF;//µÃµ½ÏîÄ¿Öµ
+			i = (g_ProFuncValue >> 8) & 0xFF;//ï¿½Ãµï¿½ï¿½ï¿½Ä¿Öµ
 			m_itemMax = ItemIndexCount[i];
 			j =  g_ProFuncValue & 0xFF;
 			if(j >= m_itemMax)
@@ -1530,23 +1530,23 @@ void ProKeySetModel(void)
 		}
 		if(m_ProKeyValue == 2)
 		{
-			g_ProFuncValue += 0x0100;//ÏîÄ¿ÀÛ¼Ó
-			i = (g_ProFuncValue >> 8) & 0xFF;//µÃµ½ÏîÄ¿Öµ
+			g_ProFuncValue += 0x0100;//ï¿½ï¿½Ä¿ï¿½Û¼ï¿½
+			i = (g_ProFuncValue >> 8) & 0xFF;//ï¿½Ãµï¿½ï¿½ï¿½Ä¿Öµ
 			if(i> ItemIndexCount[0])
 			{
-				g_ProFuncValue = 0x0100;//´óÓÚ×î´óÏî»áµ½µÚÒ»Ïî
+				g_ProFuncValue = 0x0100;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½áµ½ï¿½ï¿½Ò»ï¿½ï¿½
 				#ifdef RD_TYPE_PARALLEL
-				g_ProFuncValue = 0x0400 ;//µÚÒ»ÏîÄ¬ÈÏÊÇ²¨ÌØÂÊ
+				g_ProFuncValue = 0x0400 ;//ï¿½ï¿½Ò»ï¿½ï¿½Ä¬ï¿½ï¿½ï¿½Ç²ï¿½ï¿½ï¿½ï¿½ï¿½
 				#endif
 			}
 			g_ProFuncValue &= 0xFF00;
-			i = (g_ProFuncValue >> 8) & 0xFF;//µÃµ½ÏîÄ¿Öµ
+			i = (g_ProFuncValue >> 8) & 0xFF;//ï¿½Ãµï¿½ï¿½ï¿½Ä¿Öµ
 			g_ProFuncValue |= g_cruve_arry[i];
 
 		}
 		if(m_ProKeyValue > 5)
 		{
-			//»Ø¸´Ä¬ÈÏÖµ
+			//ï¿½Ø¸ï¿½Ä¬ï¿½ï¿½Öµ
 			PrinterConfigInt();
 #ifdef PF_ISSUE_SOLUTION_CR3_RELEASE		//SavePrinterConfig() is commented out, as saving printer configuration to flash is not required and the paper feed issue is resolved.								
 			//	SavePrinterConfig();      //(Modify: 28 Mar 2026)
@@ -1556,7 +1556,7 @@ void ProKeySetModel(void)
 		}
 		if(m_ProKeyValue < 3)
 		{
-			i = (g_ProFuncValue >> 8) & 0xFF;//µÃµ½ÏîÄ¿Öµ
+			i = (g_ProFuncValue >> 8) & 0xFF;//ï¿½Ãµï¿½ï¿½ï¿½Ä¿Öµ
 			j = g_ProFuncValue & 0xFF;
 			ProTraehdat(1);
 #ifdef PF_ISSUE_SOLUTION_CR3_RELEASE		//SavePrinterConfig() is commented out, as saving printer configuration to flash is not required and the paper feed issue is resolved.								
@@ -1582,7 +1582,7 @@ void  Delay1ms(unsigned short mdelay)
 	__RESETPRIMASK();
 	while(gDelay1ms <mdelay )
 	{
-		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
 	}
 
@@ -1593,94 +1593,94 @@ void  Delay1ms(unsigned short mdelay)
 
 
 /****************************************************************************
-* º¯ÊýÃû£ºPrinterConfigInt()
-* ¹¦  ÄÜ£º´òÓ¡»ú²ÎÊý³õÊ¼»¯
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½PrinterConfigInt()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½
 *
-* Ëµ  Ã÷£º
+* Ëµ  ï¿½ï¿½ï¿½ï¿½
 ****************************************************************************/
 void PrinterConfigInt(void)
 {
 #ifdef DEBUG_BT_MESSAGE_ENABLE	
 	MyPrintf("-----------PrinterConfigInt--------------\r\n");
 #endif	
-		s_PrintrConfig.m_InterFace = 1;//Á¬ÐøÖ½
+		s_PrintrConfig.m_InterFace = 1;//ï¿½ï¿½ï¿½ï¿½Ö½
 		#ifndef PRINTER_LABEL
-		 s_PrintrConfig.m_InterFace = 1;//Èí¼þ¹Ì¶¨½Ó¿Ú·½Ê½; 
+		 s_PrintrConfig.m_InterFace = 1;//ï¿½ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½Ó¿Ú·ï¿½Ê½; 
 		#endif
 		#ifdef PRINTER_LABEL
-			s_PrintrConfig.m_InterFace = 0;//Èí¼þ¹Ì¶¨½Ó¿Ú·½Ê½;
+			s_PrintrConfig.m_InterFace = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½Ó¿Ú·ï¿½Ê½;
 			#ifdef PAPER_LABEL
-			 s_PrintrConfig.m_InterFace = 0;//Èí¼þ¹Ì¶¨½Ó¿Ú·½Ê½; 
+			 s_PrintrConfig.m_InterFace = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½Ó¿Ú·ï¿½Ê½; 
 			#endif
 			#ifdef PAPER_CONTINUE
-			 s_PrintrConfig.m_InterFace = 1;//Èí¼þ¹Ì¶¨½Ó¿Ú·½Ê½; 
+			 s_PrintrConfig.m_InterFace = 1;//ï¿½ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½Ó¿Ú·ï¿½Ê½; 
 			#endif	
 		#endif	
 	
-//	s_PrintrConfig.m_InterFace = 0;//Èí¼þ¹Ì¶¨½Ó¿Ú·½Ê½
-	s_PrintrConfig.m_CharSpace = 0;//×Ö¼ä¾àÄ¬ÈÏÎª0
+//	s_PrintrConfig.m_InterFace = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½Ó¿Ú·ï¿½Ê½
+	s_PrintrConfig.m_CharSpace = 0;//ï¿½Ö¼ï¿½ï¿½Ä¬ï¿½ï¿½Îª0
 
-	s_PrintrConfig.m_LineSpace = 6;//Ä¬ÈÏÐÐ¼ä¾à0
+	s_PrintrConfig.m_LineSpace = 6;//Ä¬ï¿½ï¿½ï¿½Ð¼ï¿½ï¿½0
 
 #ifdef PRINTER_GB2312
-	s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ÈÏ¹ú±êÒ»¶þ¼¶
+	s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ï¿½Ï¹ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
 #endif
 #ifdef PRINTER_GBK
-	s_PrintrConfig.m_ChineseLib = TYPE_GBK;//Ä¬ÈÏGBK
+	s_PrintrConfig.m_ChineseLib = TYPE_GBK;//Ä¬ï¿½ï¿½GBK
 #endif
 
 #ifdef PRINTER_CHINESE_24
-	s_PrintrConfig.m_ChineseFont = PRINTTYPE_24;//Ä¬ÈÏ24µãÕó»úÐÍ
-	s_PrintrConfig.m_DefaultChar = TYPE_ASC12X24;//Ä¬ÈÏ´òÓ¡×Ö·û
-	s_PrintrConfig.m_DefaultChinese = TYPE_CHIN24X24;//Ä¬ÈÏ´òÓ¡ºº×Ö
+	s_PrintrConfig.m_ChineseFont = PRINTTYPE_24;//Ä¬ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	s_PrintrConfig.m_DefaultChar = TYPE_ASC12X24;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½
+	s_PrintrConfig.m_DefaultChinese = TYPE_CHIN24X24;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #endif
 #ifdef PRINTER_CHINESE_16
-	s_PrintrConfig.m_ChineseFont = PRINTTYPE_16;//Ä¬ÈÏ24µãÕó»úÐÍ
-	s_PrintrConfig.m_DefaultChar = TYPE_ASC8X16;//Ä¬ÈÏ´òÓ¡×Ö·û
-	s_PrintrConfig.m_DefaultChinese = TYPE_CHIN16X16;//Ä¬ÈÏ´òÓ¡ºº×Ö
+	s_PrintrConfig.m_ChineseFont = PRINTTYPE_16;//Ä¬ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	s_PrintrConfig.m_DefaultChar = TYPE_ASC8X16;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½
+	s_PrintrConfig.m_DefaultChinese = TYPE_CHIN16X16;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 #endif
 
 #ifdef SOLUTION_REVERSE_PRINT
    s_PrintrConfig.m_PrintDir = PRINT_DIRECT_NOR;
 #else
-	s_PrintrConfig.m_PrintDir = PRINT_DIRECT_FX;//´òÓ¡»ú´òÓ¡·½Ïò Ì¨Ê½ Ãæ°å
+	s_PrintrConfig.m_PrintDir = PRINT_DIRECT_FX;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ Ì¨Ê½ ï¿½ï¿½ï¿½
 
 #ifdef PRINTER_DIRECT_NOR
 
-	s_PrintrConfig.m_PrintDir = PRINT_DIRECT_NOR;//´òÓ¡»ú´òÓ¡·½Ïò Ì¨Ê½ Ãæ°å
+	s_PrintrConfig.m_PrintDir = PRINT_DIRECT_NOR;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ Ì¨Ê½ ï¿½ï¿½ï¿½
 
 #endif
 #endif
 
-	s_PrintrConfig.m_HoriZoomOut = 1;//Ä¬ÈÏºáÏò·Å´ó±¶Êý
-	s_PrintrConfig.m_VertZoomOut = 1;//Ä¬ÈÏ×ÝÏò·Å´ó±¶Êý
+	s_PrintrConfig.m_HoriZoomOut = 1;//Ä¬ï¿½Ïºï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+	s_PrintrConfig.m_VertZoomOut = 1;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 
 	g_0D0AHigh = 24;//
-	g_HTCharSpace = 12;//¸ù¾Ý´òÓ¡µÄ×Ö·ûÈ·¶¨¿Õ¸ñ¿í¶È
+	g_HTCharSpace = 12;//ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½Ö·ï¿½È·ï¿½ï¿½ï¿½Õ¸ï¿½ï¿½ï¿½ï¿½
 
 	if(s_PrintrConfig.m_ChineseFont == PRINTTYPE_16)
 	{
-		s_PrintrConfig.m_HoriZoomOut = 2;//Ä¬ÈÏºáÏò·Å´ó±¶Êý
-		s_PrintrConfig.m_VertZoomOut = 2;//Ä¬ÈÏ×ÝÏò·Å´ó±¶Êý
+		s_PrintrConfig.m_HoriZoomOut = 2;//Ä¬ï¿½Ïºï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+		s_PrintrConfig.m_VertZoomOut = 2;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 		g_0D0AHigh = 16;//
  	}
 
 
 
 	#ifdef	PRINT_TYPE_48
-		s_PrintrConfig.m_HoriZoomOut = 1;//Ä¬ÈÏºáÏò·Å´ó±¶Êý
-		s_PrintrConfig.m_VertZoomOut = 2;//Ä¬ÈÏ×ÝÏò·Å´ó±¶Êý
+		s_PrintrConfig.m_HoriZoomOut = 1;//Ä¬ï¿½Ïºï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+		s_PrintrConfig.m_VertZoomOut = 2;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 
 	#endif
 
 
-	s_PrintrConfig.m_Liftpos = 0;//Ä¬ÈÏ´òÓ¡»ú×óÏÞ
-	s_PrintrConfig.m_Righttpos = PRINT_HEAD_LENGTH;//Ä¬ÈÏ´òÓ¡»úÓÒÏÞ
-	s_PrintrConfig.m_BaudRate = 0;//´®¿Ú»úÐÍ²¨ÌØÂÊ
+	s_PrintrConfig.m_Liftpos = 0;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	s_PrintrConfig.m_Righttpos = PRINT_HEAD_LENGTH;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	s_PrintrConfig.m_BaudRate = 0;//ï¿½ï¿½ï¿½Ú»ï¿½ï¿½Í²ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	s_PrintrConfig.m_BaudRate = 6;//´®¿Ú»úÐÍ²¨ÌØÂÊ
+	s_PrintrConfig.m_BaudRate = 6;//ï¿½ï¿½ï¿½Ú»ï¿½ï¿½Í²ï¿½ï¿½ï¿½ï¿½ï¿½
 	#ifdef IF_TYPE_BL
-	s_PrintrConfig.m_BaudRate = 10;//´®¿Ú»úÐÍ²¨ÌØÂÊ115200
+	s_PrintrConfig.m_BaudRate = 10;//ï¿½ï¿½ï¿½Ú»ï¿½ï¿½Í²ï¿½ï¿½ï¿½ï¿½ï¿½115200
 	#endif
 		#ifdef PRINT_BPS_150
 		s_PrintrConfig.m_BaudRate = 0x0;
@@ -1726,15 +1726,15 @@ void PrinterConfigInt(void)
 
 
 
-	//Odd ÆæÐ§Ñé
+	//Odd ï¿½ï¿½Ð§ï¿½ï¿½
 	#ifdef PRINT_SERIAL_ODD
 		s_PrintrConfig.m_BaudRate |= 0x20;
 	#endif
-	//Even Å¼Ð§Ñé
+	//Even Å¼Ð§ï¿½ï¿½
 	#ifdef PRINT_SERIAL_EVEN
 		s_PrintrConfig.m_BaudRate |= 0x10;
 	#endif
-//7Î»Å¼Ð§Ñé
+//7Î»Å¼Ð§ï¿½ï¿½
 	#ifdef PRINT_SERIAL_7_EVEN
 		s_PrintrConfig.m_BaudRate |= 0x30;
 	#endif
@@ -1742,66 +1742,66 @@ void PrinterConfigInt(void)
 
 
 
-	s_PrintrConfig.m_SoftwarePart = 2;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 2;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#ifdef PRINTER_LOW_16
-	s_PrintrConfig.m_SoftwarePart = 16;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 16;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 	#ifdef PRINTER_LOW_12
-	s_PrintrConfig.m_SoftwarePart = 12;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 12;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 	#ifdef PRINTER_LOW_10
-	s_PrintrConfig.m_SoftwarePart = 10;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 10;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 	#ifdef PRINTER_LOW_8
-	s_PrintrConfig.m_SoftwarePart = 8;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 8;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 	#ifdef PRINTER_LOW_6
-	s_PrintrConfig.m_SoftwarePart = 6;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 6;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 	#ifdef PRINTER_LOW_4
-	s_PrintrConfig.m_SoftwarePart = 4;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 4;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 	#ifdef PRINTER_LOW_2
-	s_PrintrConfig.m_SoftwarePart = 2;//Èí¼þ×î´ó·ÖÇø
+	s_PrintrConfig.m_SoftwarePart = 2;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#endif
 
 
 
-	s_PrintrConfig.m_HotDeep = 0;//¶îÍâ¸½¼Ó¼ÓÈÈÉî¶È
-	s_PrintrConfig.m_PrintSub = 3;//3;//´òÓ¡»úÏ¸·Ö¶È
+	s_PrintrConfig.m_HotDeep = 0;//ï¿½ï¿½ï¿½â¸½ï¿½Ó¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	s_PrintrConfig.m_PrintSub = 3;//3;//ï¿½ï¿½Ó¡ï¿½ï¿½Ï¸ï¿½Ö¶ï¿½
 #ifdef DEBUG   //4th Log
-	s_PrintrConfig.m_PrintLabFlage = LABEL_PR_DIS;//ÉèÖÃÎª0±íÊ¾ÎÞ±êÇ©´òÓ¡
+	s_PrintrConfig.m_PrintLabFlage = LABEL_PR_DIS;//ï¿½ï¿½ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½Þ±ï¿½Ç©ï¿½ï¿½Ó¡
 #else
-	s_PrintrConfig.m_PrintLabFlage = LABEL_PR_DIS;//ÉèÖÃÎª0±íÊ¾ÎÞ±êÇ©´òÓ¡
+	s_PrintrConfig.m_PrintLabFlage = LABEL_PR_DIS;//ï¿½ï¿½ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½Þ±ï¿½Ç©ï¿½ï¿½Ó¡
 #endif
 
-	s_PrintrConfig.m_LabelWide = 50;//±íÊ¾´òÓ¡µÄÖ½¿í,Òª¸ù¾ÝÆÕÍ¨Ö½58mmÖ½¿í´òÓ¡¿í¶È48mm 58-50 = 8mm * 8 ¿Õ64µã
+	s_PrintrConfig.m_LabelWide = 50;//ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½Ö½ï¿½ï¿½,Òªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í¨Ö½58mmÖ½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½48mm 58-50 = 8mm * 8 ï¿½ï¿½64ï¿½ï¿½
 
-	s_PrintrConfig.m_LabelLength = 200;//30mm * 32 1mm=32²½
-	s_PrintrConfig.m_BarPaGap = 2;////3mm * 32 1mm=32²½
-	//s_PrintrConfig.m_PE_LabValue_L Ö½·ìÅÐ¶ÏÖµ ¸ù¾Ý×Ô¼ì²âÊÔ×Ô¶¯¼ÆËã
+	s_PrintrConfig.m_LabelLength = 200;//30mm * 32 1mm=32ï¿½ï¿½
+	s_PrintrConfig.m_BarPaGap = 2;////3mm * 32 1mm=32ï¿½ï¿½
+	//s_PrintrConfig.m_PE_LabValue_L Ö½ï¿½ï¿½ï¿½Ð¶ï¿½Öµ ï¿½ï¿½ï¿½ï¿½ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½ï¿½Ô¶ï¿½ï¿½ï¿½ï¿½ï¿½
 	//s_PrintrConfig.m_PE_LabValue_H
 	#ifdef PRINTER_LABEL
-	s_PrintrConfig.m_PrintLabFlage = LABEL_PR_EN;//ÉèÖÃÎª±êÇ©´òÓ¡
+	s_PrintrConfig.m_PrintLabFlage = LABEL_PR_EN;//ï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½Ç©ï¿½ï¿½Ó¡
 	#endif
 
-	s_PrintrConfig.m_HotLineTOPD = 6 ; //¼ÓÈÈÏßµ½´«¸ÐÆ÷µÄÎ»ÖÃ
-	s_PrintrConfig.m_HotLineTOOUT = 9;//6;//7 ;//¼ÓÈÈÏßµ½³öÖ½¿ÚµÄÎ»ÖÃ	
+	s_PrintrConfig.m_HotLineTOPD = 6 ; //ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	s_PrintrConfig.m_HotLineTOOUT = 9;//6;//7 ;//ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½ï¿½Úµï¿½Î»ï¿½ï¿½	
 	
 	#ifdef RD_TH
-	s_PrintrConfig.m_HotLineTOOUT = 20;//¼ÓÈÈÏßµ½³öÖ½¿ÚµÄÎ»ÖÃ
+	s_PrintrConfig.m_HotLineTOOUT = 20;//ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½ï¿½Úµï¿½Î»ï¿½ï¿½
 	#endif
 
 
 	#ifdef RD_D20
-	s_PrintrConfig.m_HotLineTOPD = 13 ; //¼ÓÈÈÏßµ½´«¸ÐÆ÷µÄÎ»ÖÃ
-	s_PrintrConfig.m_HotLineTOOUT = 9;//6;//7 ;//¼ÓÈÈÏßµ½³öÖ½¿ÚµÄÎ»ÖÃ	
+	s_PrintrConfig.m_HotLineTOPD = 13 ; //ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	s_PrintrConfig.m_HotLineTOOUT = 9;//6;//7 ;//ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½ï¿½Úµï¿½Î»ï¿½ï¿½	
 	#endif
 
 
 	#ifdef RD_TYPE_D30
-	s_PrintrConfig.m_HotLineTOPD = 8 ; //¼ÓÈÈÏßµ½´«¸ÐÆ÷µÄÎ»ÖÃ
-	s_PrintrConfig.m_HotLineTOOUT = 7;//6;//7 ;//¼ÓÈÈÏßµ½³öÖ½¿ÚµÄÎ»ÖÃ	
+	s_PrintrConfig.m_HotLineTOPD = 8 ; //ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+	s_PrintrConfig.m_HotLineTOOUT = 7;//6;//7 ;//ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½ï¿½Úµï¿½Î»ï¿½ï¿½	
 	#endif
 
 	#ifdef PRINTER_BUFF_RAM
@@ -1815,12 +1815,12 @@ void PrinterConfigInt(void)
 	#ifdef PRINTER_BUFF_FLASH
 	s_PrintrConfig.m_ReceiveBuffrWor = RECEIVE_FLASH;//RECEIVE_FLASH;
 	#endif
-	s_PrintrConfig.m_CharType = TYPE_CHINESE;//Ä¬ÈÏÖÐÎÄ»úÐÍ
+	s_PrintrConfig.m_CharType = TYPE_CHINESE;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½Ä»ï¿½ï¿½ï¿½
 	#ifdef PRINTER_ENGLISH
-	s_PrintrConfig.m_CharType = TYPE_ENGLISH;//Ä¬ÈÏÓ¢ÎÄ»úÐÍ
+	s_PrintrConfig.m_CharType = TYPE_ENGLISH;//Ä¬ï¿½ï¿½Ó¢ï¿½Ä»ï¿½ï¿½ï¿½
 	#endif
-	s_PrintrConfig.m_PrintEndFeed = 0;//Ä¬ÈÏ²»×ßÖ½
-	s_PrintrConfig.m_PrintEnCode = 0;//Ä¬ÈÏ²»¼ÓÃÜ
+	s_PrintrConfig.m_PrintEndFeed = 0;//Ä¬ï¿½Ï²ï¿½ï¿½ï¿½Ö½
+	s_PrintrConfig.m_PrintEnCode = 0;//Ä¬ï¿½Ï²ï¿½ï¿½ï¿½ï¿½ï¿½
 	
 	
 	 s_PrintrConfig.m_PE_LabValue_H = 20;
@@ -1835,16 +1835,16 @@ void PrinterConfigInt(void)
 	
 }
 /****************************************************************************
-* º¯ÊýÃû£ºSavePrinterConfig()
-* ¹¦  ÄÜ£º´òÓ¡»ú²ÎÊý³õÊ¼»¯
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½SavePrinterConfig()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½
 *
-* Ëµ  Ã÷£º
+* Ëµ  ï¿½ï¿½ï¿½ï¿½
 ****************************************************************************/
 #if 0
 void SavePrinterConfig(void)
 {
 	short i;
-	Buffer_writer_I = &(s_ListParmeter_B.m_ListBuffer[700]);//ÉèÖÃÖ¸ÕëÎ»ÖÃ
+	Buffer_writer_I = &(s_ListParmeter_B.m_ListBuffer[700]);//ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½Î»ï¿½ï¿½
 	p_PrCon = &s_PrintrConfig.m_InterFace;
 
 	for(i=0;i<128;i++)
@@ -1862,7 +1862,7 @@ void SavePrinterConfig(void)
 		Buffer_writer_I[i+2] = p_PrCon[i];
 	}
 	ERASE_4K(DL_PRINTER_PAR_ADDR);
-	AT91F_DataFlashPageWrite_NE(DL_PRINTER_PAR_ADDR,Buffer_writer_I);//Ð´ÈëÊý¾Ý
+	AT91F_DataFlashPageWrite_NE(DL_PRINTER_PAR_ADDR,Buffer_writer_I);//Ð´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 
 }
@@ -1917,37 +1917,37 @@ void Before_PrinterCOnfig(void)
 {
 	MyPrintf("m_CRC=%X\r\n",s_PrintrConfig.m_CRC);
 	
-	MyPrintf("m_InterFace=%X\r\n",s_PrintrConfig.m_InterFace);//´òÓ¡»ú½øÈë´òÓ¡Èë¿Ú±êÖ¾0
+	MyPrintf("m_InterFace=%X\r\n",s_PrintrConfig.m_InterFace);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ú±ï¿½Ö¾0
 
-	MyPrintf("m_CharSpace=%X\r\n",s_PrintrConfig.m_CharSpace);//×Ö¼ä¾à1
-	MyPrintf("m_ChineseLib=%X\r\n",s_PrintrConfig.m_ChineseLib);//ºº×Ö×Ö¿âÀàÐÍ GBK GB2312  2
-	MyPrintf("m_ChineseFont=%X\r\n",s_PrintrConfig.m_ChineseFont);//ºº×Ö×ÖÌåÀàÐÍ3
-	MyPrintf("m_DefaultChar=%X\r\n",s_PrintrConfig.m_DefaultChar);;//Ä¬ÈÏ´òÓ¡×Ö·û4
-	MyPrintf("m_DefaultChinese=%X\r\n",s_PrintrConfig.m_DefaultChinese);//Ä¬ÈÏºº×Ö5
-	MyPrintf("m_PrintDir=%X\r\n",s_PrintrConfig.m_PrintDir);//´òÓ¡·½Ïò6
-	MyPrintf("m_HoriZoomOut=%X\r\n",s_PrintrConfig.m_HoriZoomOut);//ºáÏò·Å´ó±¶Êý7
-	MyPrintf("m_VertZoomOut=%X\r\n",s_PrintrConfig.m_VertZoomOut);//×ÝÏò·Å´ó±¶Êý8
-	MyPrintf("m_Liftpos=%X\r\n",s_PrintrConfig.m_Liftpos);//´òÓ¡»ú×óÏÞ9
-	MyPrintf("m_Righttpos=%X\r\n",s_PrintrConfig.m_Righttpos);//´òÓ¡»úÓÒÏÞ10 A
-	MyPrintf("m_BaudRate=%X\r\n",s_PrintrConfig.m_BaudRate);//´òÓ¡»ú´®¿Ú»úÐÍÄ¬ÈÏ²¨ÌØÂÊ11 B
-	MyPrintf("m_SoftwarePart=%X\r\n",s_PrintrConfig.m_SoftwarePart);//Èí¼þ·ÖÇø12 C
-	MyPrintf("m_HotDeep=%X\r\n",s_PrintrConfig.m_HotDeep);//¼ÓÈÈÉî¶È13 D
-	MyPrintf("m_PrintSub=%X\r\n",s_PrintrConfig.m_PrintSub);//´òÓ¡Ï¸·Ö¶È14 E
+	MyPrintf("m_CharSpace=%X\r\n",s_PrintrConfig.m_CharSpace);//ï¿½Ö¼ï¿½ï¿½1
+	MyPrintf("m_ChineseLib=%X\r\n",s_PrintrConfig.m_ChineseLib);//ï¿½ï¿½ï¿½ï¿½ï¿½Ö¿ï¿½ï¿½ï¿½ï¿½ï¿½ GBK GB2312  2
+	MyPrintf("m_ChineseFont=%X\r\n",s_PrintrConfig.m_ChineseFont);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½3
+	MyPrintf("m_DefaultChar=%X\r\n",s_PrintrConfig.m_DefaultChar);;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½4
+	MyPrintf("m_DefaultChinese=%X\r\n",s_PrintrConfig.m_DefaultChinese);//Ä¬ï¿½Ïºï¿½ï¿½ï¿½5
+	MyPrintf("m_PrintDir=%X\r\n",s_PrintrConfig.m_PrintDir);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½6
+	MyPrintf("m_HoriZoomOut=%X\r\n",s_PrintrConfig.m_HoriZoomOut);//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½7
+	MyPrintf("m_VertZoomOut=%X\r\n",s_PrintrConfig.m_VertZoomOut);//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½8
+	MyPrintf("m_Liftpos=%X\r\n",s_PrintrConfig.m_Liftpos);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½9
+	MyPrintf("m_Righttpos=%X\r\n",s_PrintrConfig.m_Righttpos);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½10 A
+	MyPrintf("m_BaudRate=%X\r\n",s_PrintrConfig.m_BaudRate);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ú»ï¿½ï¿½ï¿½Ä¬ï¿½Ï²ï¿½ï¿½ï¿½ï¿½ï¿½11 B
+	MyPrintf("m_SoftwarePart=%X\r\n",s_PrintrConfig.m_SoftwarePart);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½12 C
+	MyPrintf("m_HotDeep=%X\r\n",s_PrintrConfig.m_HotDeep);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½13 D
+	MyPrintf("m_PrintSub=%X\r\n",s_PrintrConfig.m_PrintSub);//ï¿½ï¿½Ó¡Ï¸ï¿½Ö¶ï¿½14 E
 
-	MyPrintf("m_HotLineTOPD=%X\r\n",s_PrintrConfig.m_HotLineTOPD);//15 F ¼ÓÈÈÏßµ½È±Ö½¼ì²âµÄ¾àÀë ÒÔmmÎªµ¥Î» 8mm
-	MyPrintf("m_HotLineTOOUT=%X\r\n",s_PrintrConfig.m_HotLineTOOUT);//16 10 ¼ÓÈÈÏßµ½³öÖ½¿ÚµÄ¾àÀë ÒÔmmÎªµ¥Î» 5mm
-	MyPrintf("m_PrintLabFlage=%X\r\n",s_PrintrConfig.m_PrintLabFlage);//17 11 ±êÇ©´òÓ¡±êÖ¾
-	MyPrintf("m_LabelWide=%X\r\n",s_PrintrConfig.m_LabelWide);//18 12±êÇ©Ö½¿í¶È ÒÔmmÎªµ¥Î» 56mm
-	MyPrintf("m_LabelLength=%X\r\n",s_PrintrConfig.m_LabelLength);//19 13±êÇ©Ö½³¤¶È ÒÔmmÎªµ¥Î» 30mm
-	MyPrintf("m_BarPaGap=%X\r\n",s_PrintrConfig.m_BarPaGap);//20 14 ±êÇ©Ö½·ì
-	MyPrintf("m_PE_LabValue_L=%X\r\n",s_PrintrConfig.m_PE_LabValue_L);//21 15ÇúÏßÉÏÉýÇ÷ÊÆ·§Öµ
-	MyPrintf("m_PE_LabValue_H=%X\r\n",s_PrintrConfig.m_PE_LabValue_H);//22 16ÇúÏßÏÂ½µÇ÷ÊÆ·§Öµ
-	MyPrintf("m_ReceiveBuffrWor=%X\r\n",s_PrintrConfig.m_ReceiveBuffrWor);//23 17ÉèÖÃ´òÓ¡»ú»º³åÇø±êÖ¾
-	MyPrintf("m_LineSpace=%X\r\n",s_PrintrConfig.m_LineSpace);//24 18ÉèÖÃ´òÓ¡Ä¬ÈÏÐÐ¼ä¾à
-	MyPrintf("m_CharType=%X\r\n",s_PrintrConfig.m_CharType);//25 19 »úÆ÷´òÓ¡ÀàÐÍ,ºº×Ö»úÐÍ»ò Ó¢ÎÄ»úÐÍ
-	MyPrintf("m_PrintEndFeed=%X\r\n",s_PrintrConfig.m_PrintEndFeed);//26 1A ´òÓ¡Íê³ÉºóÏòÇ°×ßÖ½
-	MyPrintf("m_PrintEnCode=%X\r\n",s_PrintrConfig.m_PrintEnCode);//27 ¼ÓÃÜ
-	MyPrintf("m_Delayms_Head=%X\r\n",s_PrintrConfig.m_Delayms_Head);//28 1CÑÓÊ±µÈ´ý
+	MyPrintf("m_HotLineTOPD=%X\r\n",s_PrintrConfig.m_HotLineTOPD);//15 F ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½È±Ö½ï¿½ï¿½ï¿½Ä¾ï¿½ï¿½ï¿½ ï¿½ï¿½mmÎªï¿½ï¿½Î» 8mm
+	MyPrintf("m_HotLineTOOUT=%X\r\n",s_PrintrConfig.m_HotLineTOOUT);//16 10 ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½ï¿½ÚµÄ¾ï¿½ï¿½ï¿½ ï¿½ï¿½mmÎªï¿½ï¿½Î» 5mm
+	MyPrintf("m_PrintLabFlage=%X\r\n",s_PrintrConfig.m_PrintLabFlage);//17 11 ï¿½ï¿½Ç©ï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
+	MyPrintf("m_LabelWide=%X\r\n",s_PrintrConfig.m_LabelWide);//18 12ï¿½ï¿½Ç©Ö½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½mmÎªï¿½ï¿½Î» 56mm
+	MyPrintf("m_LabelLength=%X\r\n",s_PrintrConfig.m_LabelLength);//19 13ï¿½ï¿½Ç©Ö½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½mmÎªï¿½ï¿½Î» 30mm
+	MyPrintf("m_BarPaGap=%X\r\n",s_PrintrConfig.m_BarPaGap);//20 14 ï¿½ï¿½Ç©Ö½ï¿½ï¿½
+	MyPrintf("m_PE_LabValue_L=%X\r\n",s_PrintrConfig.m_PE_LabValue_L);//21 15ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ·ï¿½Öµ
+	MyPrintf("m_PE_LabValue_H=%X\r\n",s_PrintrConfig.m_PE_LabValue_H);//22 16ï¿½ï¿½ï¿½ï¿½ï¿½Â½ï¿½ï¿½ï¿½ï¿½Æ·ï¿½Öµ
+	MyPrintf("m_ReceiveBuffrWor=%X\r\n",s_PrintrConfig.m_ReceiveBuffrWor);//23 17ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾
+	MyPrintf("m_LineSpace=%X\r\n",s_PrintrConfig.m_LineSpace);//24 18ï¿½ï¿½ï¿½Ã´ï¿½Ó¡Ä¬ï¿½ï¿½ï¿½Ð¼ï¿½ï¿½
+	MyPrintf("m_CharType=%X\r\n",s_PrintrConfig.m_CharType);//25 19 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½,ï¿½ï¿½ï¿½Ö»ï¿½ï¿½Í»ï¿½ Ó¢ï¿½Ä»ï¿½ï¿½ï¿½
+	MyPrintf("m_PrintEndFeed=%X\r\n",s_PrintrConfig.m_PrintEndFeed);//26 1A ï¿½ï¿½Ó¡ï¿½ï¿½Éºï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ö½
+	MyPrintf("m_PrintEnCode=%X\r\n",s_PrintrConfig.m_PrintEnCode);//27 ï¿½ï¿½ï¿½ï¿½
+	MyPrintf("m_Delayms_Head=%X\r\n",s_PrintrConfig.m_Delayms_Head);//28 1Cï¿½ï¿½Ê±ï¿½È´ï¿½
 	MyPrintf("m_Delayms_End=%X\r\n",s_PrintrConfig.m_Delayms_End);
 
 }
@@ -1958,40 +1958,40 @@ void Before_PrinterCOnfig(void)
 void BT_CONFIGURATION_DATA(void)
 {
 //	s_PrintParameters.m_PrintDir = PRINT_DIRECT_FX;   //----> This cause print reverse
-	MyPrintf("m_ReceiveBuffrWor=%X\r\n",s_PrintParameters.m_ReceiveBuffrWor);//½ÓÊÕÊý¾Ýbuffer ÅÐ¶Ï±êÖ¾
-	MyPrintf("m_InterFace=%X\r\n",s_PrintParameters.m_InterFace);//´òÓ¡»ú½øÈë´òÓ¡Èë¿Ú±êÖ¾0
-	MyPrintf("m_positions=%X\r\n",s_PrintParameters.m_positions);//´òÓ¡Í·µãÊý
-	MyPrintf("m_Score_NOR=%X\r\n",s_PrintParameters.m_Score_NOR);//ÉÏÏÂ²à»®Ïß
-	MyPrintf("m_ChiRepertoire=%X\r\n",s_PrintParameters.m_ChiRepertoire);//Ñ¡Ôñ16x16»¹ÊÇ12x12ºº×Ö¼¯
-	MyPrintf("m_PrHeadHottime=%X\r\n",s_PrintParameters.m_PrHeadHottime);//´òÓ¡Í·¼ÓÈÈÊ±¼ä
-	MyPrintf("m_CurMotoRunTime=%X\r\n",s_PrintParameters.m_CurMotoRunTime);//¸ù¾ÝµçÑ¹µÃµ½µ±Ç°µç»úÔËÐÐÊ±¼ä
-	MyPrintf("m_CurMotoPWM=%X\r\n",s_PrintParameters.m_CurMotoPWM);//µÃµ½µ±Ç°µçÑ¹µç»úPWMÖµ
-	MyPrintf("m_CurFreeTime=%X\r\n",s_PrintParameters.m_CurFreeTime);//µÃµ½µ±Ç°µçÑ¹¿Õ×ßÖ½²½½øÊ±¼ä
+	MyPrintf("m_ReceiveBuffrWor=%X\r\n",s_PrintParameters.m_ReceiveBuffrWor);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½buffer ï¿½Ð¶Ï±ï¿½Ö¾
+	MyPrintf("m_InterFace=%X\r\n",s_PrintParameters.m_InterFace);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ú±ï¿½Ö¾0
+	MyPrintf("m_positions=%X\r\n",s_PrintParameters.m_positions);//ï¿½ï¿½Ó¡Í·ï¿½ï¿½ï¿½ï¿½
+	MyPrintf("m_Score_NOR=%X\r\n",s_PrintParameters.m_Score_NOR);//ï¿½ï¿½ï¿½Â²à»®ï¿½ï¿½
+	MyPrintf("m_ChiRepertoire=%X\r\n",s_PrintParameters.m_ChiRepertoire);//Ñ¡ï¿½ï¿½16x16ï¿½ï¿½ï¿½ï¿½12x12ï¿½ï¿½ï¿½Ö¼ï¿½
+	MyPrintf("m_PrHeadHottime=%X\r\n",s_PrintParameters.m_PrHeadHottime);//ï¿½ï¿½Ó¡Í·ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+	MyPrintf("m_CurMotoRunTime=%X\r\n",s_PrintParameters.m_CurMotoRunTime);//ï¿½ï¿½ï¿½Ýµï¿½Ñ¹ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+	MyPrintf("m_CurMotoPWM=%X\r\n",s_PrintParameters.m_CurMotoPWM);//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½PWMÖµ
+	MyPrintf("m_CurFreeTime=%X\r\n",s_PrintParameters.m_CurFreeTime);//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	MyPrintf("m_VolTemAdd=%X\r\n",s_PrintParameters.m_VolTemAdd);
 	MyPrintf("m_VolTemSubb=%X\r\n",s_PrintParameters.m_VolTemSubb);
 
-	MyPrintf("m_Prstate=%X\r\n",s_PrintParameters.m_Prstate);//´òÓ¡»ú×´Ì¬ ÔÚ´òÓ¡ÖÐ/´òÓ¡Íê³É/´òÓ¡»úÈ±Ö½/´òÓ¡»úÒì³£
-	MyPrintf("m_PageLength=%X\r\n",s_PrintParameters.m_PageLength);//´òÓ¡Ò³³¤
-	MyPrintf("m_Pagecount=%X\r\n",s_PrintParameters.m_Pagecount);//´òÓ¡Ò³³¤¼ÆÊýÆ÷
-	MyPrintf("m_PrintDir=%X\r\n",s_PrintParameters.m_PrintDir);//´òÓ¡·½Ïò,ºáÏò´òÓ¡×ÝÏò´òÓ¡  *****
-	MyPrintf("m_Liftpos=%X\r\n",s_PrintParameters.m_Liftpos);//´òÓ¡»ú×óÏÞ   *****
-	MyPrintf("m_Righttpos=%X\r\n",s_PrintParameters.m_Righttpos);//´òÓ¡»úÓÒÏÞ
-	MyPrintf("m_LineSpace=%X\r\n",s_PrintParameters.m_LineSpace);//´òÓ¡»úÐÐ¼ä¾à
-	MyPrintf("m_CharSpace=%X\r\n",s_PrintParameters.m_CharSpace);//´òÓ¡»ú×Ö¼ä¾à
-	MyPrintf("m_HoriZoomOut=%X\r\n",s_PrintParameters.m_HoriZoomOut);//ºáÏò·Å´ó±¶Êý
-	MyPrintf("m_VertZoomOut=%X\r\n",s_PrintParameters.m_VertZoomOut);//×ÝÏò·Å´ó±¶Êý
-	MyPrintf("m_RotDegree=%X\r\n",s_PrintParameters.m_RotDegree);//×Ö·ûÐý×ª½Ç¶È       ***
-	MyPrintf("m_CharRepertoire=%X\r\n",s_PrintParameters.m_CharRepertoire);//×Ö·û¼¯Ñ¡Ïî 0 - 15 ×Ö·û¼¯Ñ¡Ôñ
-	MyPrintf("m_CharType=%X\r\n",s_PrintParameters.m_CharType);//×Ö·ûÀàÐÍºº×Ö ×Ö·ûÑ¡Ôñ
-	MyPrintf("m_ChineseCharType=%X\r\n",s_PrintParameters.m_ChineseCharType);//×Ö·ûÀàÐÍºº×Ö ×Ö·ûÑ¡Ôñ
-	MyPrintf("m_boldface=%X\r\n",s_PrintParameters.m_boldface);//¼Ó´Ö
+	MyPrintf("m_Prstate=%X\r\n",s_PrintParameters.m_Prstate);//ï¿½ï¿½Ó¡ï¿½ï¿½×´Ì¬ ï¿½Ú´ï¿½Ó¡ï¿½ï¿½/ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½/ï¿½ï¿½Ó¡ï¿½ï¿½È±Ö½/ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ì³£
+	MyPrintf("m_PageLength=%X\r\n",s_PrintParameters.m_PageLength);//ï¿½ï¿½Ó¡Ò³ï¿½ï¿½
+	MyPrintf("m_Pagecount=%X\r\n",s_PrintParameters.m_Pagecount);//ï¿½ï¿½Ó¡Ò³ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	MyPrintf("m_PrintDir=%X\r\n",s_PrintParameters.m_PrintDir);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½,ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡  *****
+	MyPrintf("m_Liftpos=%X\r\n",s_PrintParameters.m_Liftpos);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½   *****
+	MyPrintf("m_Righttpos=%X\r\n",s_PrintParameters.m_Righttpos);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	MyPrintf("m_LineSpace=%X\r\n",s_PrintParameters.m_LineSpace);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ð¼ï¿½ï¿½
+	MyPrintf("m_CharSpace=%X\r\n",s_PrintParameters.m_CharSpace);//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ö¼ï¿½ï¿½
+	MyPrintf("m_HoriZoomOut=%X\r\n",s_PrintParameters.m_HoriZoomOut);//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+	MyPrintf("m_VertZoomOut=%X\r\n",s_PrintParameters.m_VertZoomOut);//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+	MyPrintf("m_RotDegree=%X\r\n",s_PrintParameters.m_RotDegree);//ï¿½Ö·ï¿½ï¿½ï¿½×ªï¿½Ç¶ï¿½       ***
+	MyPrintf("m_CharRepertoire=%X\r\n",s_PrintParameters.m_CharRepertoire);//ï¿½Ö·ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½ 0 - 15 ï¿½Ö·ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½
+	MyPrintf("m_CharType=%X\r\n",s_PrintParameters.m_CharType);//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½Íºï¿½ï¿½ï¿½ ï¿½Ö·ï¿½Ñ¡ï¿½ï¿½
+	MyPrintf("m_ChineseCharType=%X\r\n",s_PrintParameters.m_ChineseCharType);//ï¿½Ö·ï¿½ï¿½ï¿½ï¿½Íºï¿½ï¿½ï¿½ ï¿½Ö·ï¿½Ñ¡ï¿½ï¿½
+	MyPrintf("m_boldface=%X\r\n",s_PrintParameters.m_boldface);//ï¿½Ó´ï¿½
 
-	MyPrintf("m_Charlist=%X\r\n",s_PrintParameters.m_Charlist);//Ð¡×Ö·û¼¯±í
-	MyPrintf("m_AlignUPDown=%X\r\n",s_PrintParameters.m_AlignUPDown);//ÉÏÏÂ¶ÔÆë ×î¸ßÎ»±íÊ¾ÉÏÏÂ¶ÔÆë.1ÏÂ¶ÔÆë 0ÉÏ¶ÔÆë   ***
-	MyPrintf("m_alignType=%X\r\n",s_PrintParameters.m_alignType);//×óÓÒÖÐ ¶ÔÆë·½Ê½
-	MyPrintf("m_Inverse=%X\r\n",s_PrintParameters.m_Inverse);//·´°×    ****
-	MyPrintf("m_TabCount=%X\r\n",s_PrintParameters.m_TabCount);//Ë®Æ½Ôì±í¼ÆÊýÆ÷
-//	MyPrintf("m_ReceiveBuffrWor=%X\r\n",m_TabPos[20]);//Ë®Æ½Ôì±íÖµ±í
+	MyPrintf("m_Charlist=%X\r\n",s_PrintParameters.m_Charlist);//Ð¡ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½
+	MyPrintf("m_AlignUPDown=%X\r\n",s_PrintParameters.m_AlignUPDown);//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Î»ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½.1ï¿½Â¶ï¿½ï¿½ï¿½ 0ï¿½Ï¶ï¿½ï¿½ï¿½   ***
+	MyPrintf("m_alignType=%X\r\n",s_PrintParameters.m_alignType);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ë·½Ê½
+	MyPrintf("m_Inverse=%X\r\n",s_PrintParameters.m_Inverse);//ï¿½ï¿½ï¿½ï¿½    ****
+	MyPrintf("m_TabCount=%X\r\n",s_PrintParameters.m_TabCount);//Ë®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+//	MyPrintf("m_ReceiveBuffrWor=%X\r\n",m_TabPos[20]);//Ë®Æ½ï¿½ï¿½ï¿½Öµï¿½ï¿½
 	MyPrintf("m_QRZoom=%X\r\n",s_PrintParameters.m_QRZoom);
 }
 
@@ -2000,44 +2000,44 @@ void BT_CONFIGURATION_DATA(void)
 
 
 /****************************************************************************
-* º¯ÊýÃû£ºConfigToPrinter()
-* ¹¦  ÄÜ£ºÅäÖÃ´òÓ¡»ú
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ConfigToPrinter()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½
 *
-* Ëµ  Ã÷£º
+* Ëµ  ï¿½ï¿½ï¿½ï¿½
 ****************************************************************************/
 void ConfigToPrinter(void)
 {
 
-	//s_PrintrConfig.m_InterFace = 0;//Èí¼þ¹Ì¶¨½Ó¿Ú·½Ê½
+	//s_PrintrConfig.m_InterFace = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½Ì¶ï¿½ï¿½Ó¿Ú·ï¿½Ê½
 
-	s_PrintParameters.m_CharSpace =	s_PrintrConfig.m_CharSpace;//×Ö¼ä¾àÄ¬ÈÏÎª0
-	//s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ÈÏ¹ú±êÒ»¶þ¼¶
+	s_PrintParameters.m_CharSpace =	s_PrintrConfig.m_CharSpace;//ï¿½Ö¼ï¿½ï¿½Ä¬ï¿½ï¿½Îª0
+	//s_PrintrConfig.m_ChineseLib = TYPE_GB2312;//Ä¬ï¿½Ï¹ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
 
-	//s_PrintrConfig.m_ChineseFont = PRINTTYPE_24;//Ä¬ÈÏ24µãÕó»úÐÍ
+	//s_PrintrConfig.m_ChineseFont = PRINTTYPE_24;//Ä¬ï¿½ï¿½24ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	s_PrintParameters.m_CharRepertoire = s_PrintrConfig.m_DefaultChar;// = TYPE_ASC12X24;//Ä¬ÈÏ´òÓ¡×Ö·û
-	s_PrintParameters.m_ChineseCharType = s_PrintrConfig.m_DefaultChinese;// = TYPE_CHIN24X24;//Ä¬ÈÏ´òÓ¡ºº×Ö
-
-
-	s_PrintParameters.m_PrintDir = s_PrintrConfig.m_PrintDir;// = PRINT_DIRECT_NOR;//´òÓ¡»ú´òÓ¡·½Ïò Ì¨Ê½ Ãæ°å
-
-	s_PrintParameters.m_HoriZoomOut = s_PrintrConfig.m_HoriZoomOut;// = 1;//Ä¬ÈÏºáÏò·Å´ó±¶Êý
-	s_PrintParameters.m_VertZoomOut = s_PrintrConfig.m_VertZoomOut;// = 1;//Ä¬ÈÏ×ÝÏò·Å´ó±¶Êý
+	s_PrintParameters.m_CharRepertoire = s_PrintrConfig.m_DefaultChar;// = TYPE_ASC12X24;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½
+	s_PrintParameters.m_ChineseCharType = s_PrintrConfig.m_DefaultChinese;// = TYPE_CHIN24X24;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 
 
-	s_PrintParameters.m_Liftpos = s_PrintrConfig.m_Liftpos;//  = 0;//Ä¬ÈÏ´òÓ¡»ú×óÏÞ
-	s_PrintParameters.m_Righttpos = s_PrintrConfig.m_Righttpos;// = 384;//Ä¬ÈÏ´òÓ¡»úÓÒÏÞ
+	s_PrintParameters.m_PrintDir = s_PrintrConfig.m_PrintDir;// = PRINT_DIRECT_NOR;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ Ì¨Ê½ ï¿½ï¿½ï¿½
 
-	//s_PrintrConfig.m_BaudRate = 0;//´®¿Ú»úÐÍ²¨ÌØÂÊ
-
-
-
-	g_ParTypeValue = PRINT_HEAD_LENGTH/s_PrintrConfig.m_SoftwarePart;//s_PrintrConfig.m_SoftwarePart = 4;//Èí¼þ×î´ó·ÖÇø
+	s_PrintParameters.m_HoriZoomOut = s_PrintrConfig.m_HoriZoomOut;// = 1;//Ä¬ï¿½Ïºï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
+	s_PrintParameters.m_VertZoomOut = s_PrintrConfig.m_VertZoomOut;// = 1;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½
 
 
-	g_THDeep = s_PrintrConfig.m_HotDeep;// = 0;//¶îÍâ¸½¼Ó¼ÓÈÈÉî¶È
+	s_PrintParameters.m_Liftpos = s_PrintrConfig.m_Liftpos;//  = 0;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	s_PrintParameters.m_Righttpos = s_PrintrConfig.m_Righttpos;// = 384;//Ä¬ï¿½Ï´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	g_PrinterDip = s_PrintrConfig.m_PrintSub;// = 3;//´òÓ¡»úÏ¸·Ö¶È
+	//s_PrintrConfig.m_BaudRate = 0;//ï¿½ï¿½ï¿½Ú»ï¿½ï¿½Í²ï¿½ï¿½ï¿½ï¿½ï¿½
+
+
+
+	g_ParTypeValue = PRINT_HEAD_LENGTH/s_PrintrConfig.m_SoftwarePart;//s_PrintrConfig.m_SoftwarePart = 4;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+
+
+	g_THDeep = s_PrintrConfig.m_HotDeep;// = 0;//ï¿½ï¿½ï¿½â¸½ï¿½Ó¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+
+	g_PrinterDip = s_PrintrConfig.m_PrintSub;// = 3;//ï¿½ï¿½Ó¡ï¿½ï¿½Ï¸ï¿½Ö¶ï¿½
 
 
 
@@ -2048,57 +2048,57 @@ void ConfigToPrinter(void)
 }
 
 /****************************************************************************
-* º¯ÊýÃû£ºPrinterParameterInt()
-* ¹¦  ÄÜ£º´òÓ¡»ú²ÎÊý³õÊ¼»¯
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½PrinterParameterInt()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½
 *
-* Ëµ  Ã÷£º
+* Ëµ  ï¿½ï¿½ï¿½ï¿½
 ****************************************************************************/
  void  PrinterParameterInt(void)
  {
 	int i;
-	s_PrintParameters.m_AlignUPDown = 0x8000;//=1±íÊ¾ÏÂ¶ÔÆë =1 means align down
+	s_PrintParameters.m_AlignUPDown = 0x8000;//=1ï¿½ï¿½Ê¾ï¿½Â¶ï¿½ï¿½ï¿½ =1 means align down
 	g_Char24_17 = 0;
 	print_head_length = PRINT_HEAD_LENGTH;  //384
-	s_PrintParameters.m_CharSpace = 0;//×Ö¼ä¾àÄ¬ÈÏÎª0  ?0 Default character spacing is 0
+	s_PrintParameters.m_CharSpace = 0;//ï¿½Ö¼ï¿½ï¿½Ä¬ï¿½ï¿½Îª0  ?0 Default character spacing is 0
 
-	s_PrintParameters.m_CharType = TYPE_CHINESE;//0x5A55///Ä¬ÈÏÎª0±íÊ¾´òÓ¡µÄÊÇºº×Ö,Ð¡ÓÚ80µÄ±íÊ¾´òÓ¡µÄÊÇ×Ö·û (The default is 0, indicating that the printed content is Chinese characters, and less than 80 indicates that the printed content is characters)
+	s_PrintParameters.m_CharType = TYPE_CHINESE;//0x5A55///Ä¬ï¿½ï¿½Îª0ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Çºï¿½ï¿½ï¿½,Ð¡ï¿½ï¿½80ï¿½Ä±ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ (The default is 0, indicating that the printed content is Chinese characters, and less than 80 indicates that the printed content is characters)
 	s_PrintParameters.m_ChineseCharType = TYPE_CHIN24X24;//0x5009
 	s_PrintParameters.m_CharRepertoire = TYPE_ASC12X24; //0x5F3A
-	s_PrintParameters.m_Charlist = 1;//Èç¹û´òÓ¡ANK×Ö·û,Ä¬ÈÏ´òÓ¡×Ö·û¼¯1
+	s_PrintParameters.m_Charlist = 1;//ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ANKï¿½Ö·ï¿½,Ä¬ï¿½Ï´ï¿½Ó¡ï¿½Ö·ï¿½ï¿½ï¿½1
 
-	s_PrintParameters.m_HoriZoomOut = 1;//ºáÏò·Å´ó±¶ÊýÎª1
-	s_PrintParameters.m_VertZoomOut = 1;//×ÝÏò´òÓ¡·Å´óÎª1
+	s_PrintParameters.m_HoriZoomOut = 1;//ï¿½ï¿½ï¿½ï¿½Å´ï¿½ï¿½ï¿½Îª1
+	s_PrintParameters.m_VertZoomOut = 1;//ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½Å´ï¿½Îª1
 
-	s_PrintParameters.m_boldface = VALUE_DISABLE;//È¡Ïû¼Ó´ÖÄ£Ê½
+	s_PrintParameters.m_boldface = VALUE_DISABLE;//È¡ï¿½ï¿½ï¿½Ó´ï¿½Ä£Ê½
 
-	s_PrintParameters.m_Inverse = 0;//·´°×Îª0²»·´°×
+	s_PrintParameters.m_Inverse = 0;//ï¿½ï¿½ï¿½ï¿½Îª0ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
  
-	s_PrintParameters.m_Liftpos = 0;//×óÏÞµÄÎ»ÖÃÄ¬ÈÏÎªÆðÊ¼Î»ÖÃ0
-	s_PrintParameters.m_Righttpos = print_head_length;//´òÓ¡»úÓÒÏÞ
+	s_PrintParameters.m_Liftpos = 0;//ï¿½ï¿½ï¿½Þµï¿½Î»ï¿½ï¿½Ä¬ï¿½ï¿½Îªï¿½ï¿½Ê¼Î»ï¿½ï¿½0
+	s_PrintParameters.m_Righttpos = print_head_length;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-	s_PrintParameters.m_LineSpace = 6;//ÐÐ¼ä¾àÄ¬ÈÏÎª3
+	s_PrintParameters.m_LineSpace = 6;//ï¿½Ð¼ï¿½ï¿½Ä¬ï¿½ï¿½Îª3
 
-	s_PrintParameters.m_PageLength = 255;//Ä¬ÈÏÎª255  modification in page length as per issue of misalignment in printing data
-	s_PrintParameters.m_Pagecount = 0;//´òÓ¡Ò³³¤¼ÆÊýÆ÷Îª0
+	s_PrintParameters.m_PageLength = 255;//Ä¬ï¿½ï¿½Îª255  modification in page length as per issue of misalignment in printing data
+	s_PrintParameters.m_Pagecount = 0;//ï¿½ï¿½Ó¡Ò³ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Îª0
 
-	s_PrintParameters.m_positions = print_head_length;//´òÓ¡»úÄÜ´òÓ¡µÄÎ»ÖÃÎª´òÓ¡Í·ÄÜ¹»´òÓ¡µÄµãÊý
+	s_PrintParameters.m_positions = print_head_length;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ü´ï¿½Ó¡ï¿½ï¿½Î»ï¿½ï¿½Îªï¿½ï¿½Ó¡Í·ï¿½Ü¹ï¿½ï¿½ï¿½Ó¡ï¿½Äµï¿½ï¿½ï¿½
 
 
-	s_PrintParameters.m_PrintDir = PRINT_DIRECT_NOR;//Õý³£Ì¨Ê½´òÓ¡»ú´òÓ¡·½Ïò
+	s_PrintParameters.m_PrintDir = PRINT_DIRECT_NOR;//ï¿½ï¿½ï¿½ï¿½Ì¨Ê½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 
-	s_PrintParameters.m_Prstate = 0;//´òÓ¡»úµ±Ç°×´Ì¬
+	s_PrintParameters.m_Prstate = 0;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ç°×´Ì¬
 
-	s_PrintParameters.m_RotDegree = 0;//Ðý×ª½Ç¶ÈÄ¬ÈÏÎª0¶È
-	s_PrintParameters.m_alignType = 0;//×ó¶ÔÆë
+	s_PrintParameters.m_RotDegree = 0;//ï¿½ï¿½×ªï¿½Ç¶ï¿½Ä¬ï¿½ï¿½Îª0ï¿½ï¿½
+	s_PrintParameters.m_alignType = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½
 	for (i=0;i<20;i++)
 	{
-		s_PrintParameters.m_TabPos[i] = 0;//Çå¿ÕË®Æ½Ôì±íÎ»ÖÃ×îÐ¡ÖµÎª1
+		s_PrintParameters.m_TabPos[i] = 0;//ï¿½ï¿½ï¿½Ë®Æ½ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½Ð¡ÖµÎª1
 	}
-	s_PrintParameters.m_TabCount = 0;//Ë®Æ½Ôì±í¼ÆÊýÆ÷Îª0
+	s_PrintParameters.m_TabCount = 0;//Ë®Æ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Îª0
 
-	s_CodeBarCon.m_BarHigh = 50;//ÌõÂë¸ß¶ÈÄ¬ÈÏ50
-	s_CodeBarCon.m_Barwide = 2;//¿í¶ÈÄ¬ÈÏ2
-	s_CodeBarCon.m_CharSpace = 2;//ÌõÂë×Ö·ûÔÚÉÏÃæ
+	s_CodeBarCon.m_BarHigh = 50;//ï¿½ï¿½ï¿½ï¿½ß¶ï¿½Ä¬ï¿½ï¿½50
+	s_CodeBarCon.m_Barwide = 2;//ï¿½ï¿½ï¿½ï¿½Ä¬ï¿½ï¿½2
+	s_CodeBarCon.m_CharSpace = 2;//ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	s_CodeBarCon.m_BarSpace = 0;
 	g_DriverAFlag = 0;
 
@@ -2107,39 +2107,39 @@ void ConfigToPrinter(void)
 	
 	
 	
-	g_THDeep = 0;//Ä¬ÈÏÔö¼Ó¼ÓÈÈÉî¶È0
-	g_ThType = 0;//¼ÓÈÈÀàÐÍ
-	g_SpeedChoice = 0;//È¡ÏûÉè¶¨ËÙ¶È
+	g_THDeep = 0;//Ä¬ï¿½ï¿½ï¿½ï¿½ï¿½Ó¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½0
+	g_ThType = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	g_SpeedChoice = 0;//È¡ï¿½ï¿½ï¿½è¶¨ï¿½Ù¶ï¿½
 
 	g_CodePage = 255;//0;
 	g_InternationChar = 0;
 
 	s_PrintParameters.m_QRZoom = 0x04;
 
-	//µÃµ½ÅäÖÃ±í
+	//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Ã±ï¿½
 	ConfigToPrinter();
 	g_0D0AHigh = 24;//
-	g_HTCharSpace = 12;//¸ù¾Ý´òÓ¡µÄ×Ö·ûÈ·¶¨¿Õ¸ñ¿í¶È
+	g_HTCharSpace = 12;//ï¿½ï¿½ï¿½Ý´ï¿½Ó¡ï¿½ï¿½ï¿½Ö·ï¿½È·ï¿½ï¿½ï¿½Õ¸ï¿½ï¿½ï¿½ï¿½
 
 	if(s_PrintrConfig.m_ChineseFont == PRINTTYPE_16)
 	{
 		g_0D0AHigh = 16;//
 	}
 
-	g_unicodeType = 0;//asc±àÂë
+	g_unicodeType = 0;//ascï¿½ï¿½ï¿½ï¿½
  }
 extern unsigned short g_PowerVol;
 /****************************************************************************
-* º¯ÊýÃû£ºmain()
-* ¹¦  ÄÜ£ºÖ÷³ÌÐò
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½main()
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 *
-* Ëµ  Ã÷£º
+* Ëµ  ï¿½ï¿½ï¿½ï¿½
 RD_USART1_EN
 ****************************************************************************/
 void LedRun(void);
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Addition
  * Date         : 30-12-2026
  *
@@ -2219,7 +2219,7 @@ int Handler_main()
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -2248,7 +2248,7 @@ int Handler_main()
 	while( PRINTER_PDL.SYS._GetKey_POW() == 0) //Scope of code optimization
 	{			
 			g_PowerVol = PRINTER_PDL.ADC._GetDriveVoltage();	
-			PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷		
+			PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½		
 	}
 	
 	g_BatDisCount= 0;
@@ -2259,7 +2259,7 @@ int Handler_main()
 	g_PowerFlag = 0xA5E3;
 			
 	
-//***********ÏµÍ³³õÊ¼»¯**********************
+//***********ÏµÍ³ï¿½ï¿½Ê¼ï¿½ï¿½**********************
 	g_ConfigRCC = 8;
 	g_CutterErr = 0;
 g_LabPrintEndF = 0;
@@ -2341,7 +2341,7 @@ MyPrintf("\r\nBefore Memset_mBufValues:\r\n");
 /*	if(i != s_PrintrConfig.m_CRC)
 	{
 		PRINTER_PDL.SYS._WDG_ReloadCounter();
-		//ÎÞ²ÎÊýÅäÖÃÐèÒª³õÊ¼»¯ÅäÖÃ
+		//ï¿½Þ²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		//printf("init\r\n");
 		PrinterConfigInt();
 		PRINTER_PDL.SYS._WDG_ReloadCounter();
@@ -2357,8 +2357,8 @@ MyPrintf("\r\nBefore Memset_mBufValues:\r\n");
 	//Manually Generate Paper Feed Issue
 #ifdef DEBUG_ProcessMotoLineData
 	MyPrintf("Manual_PF_Issue_Generated\r\n");
-//	s_PrintrConfig.m_HotLineTOPD = 0xFFFF ; //¼ÓÈÈÏßµ½´«¸ÐÆ÷µÄÎ»ÖÃ
-//	s_PrintrConfig.m_HotLineTOOUT = 0xFFFF;//6;//7 ;//¼ÓÈÈÏßµ½³öÖ½¿ÚµÄÎ»ÖÃ	
+//	s_PrintrConfig.m_HotLineTOPD = 0xFFFF ; //ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½
+//	s_PrintrConfig.m_HotLineTOOUT = 0xFFFF;//6;//7 ;//ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½ï¿½Úµï¿½Î»ï¿½ï¿½	
 //	s_PrintrConfig.m_PrintLabFlage = 0xFFFF;
 //	s_PrintrConfig.m_LabelWide = 0xFFFF;
 //	s_PrintrConfig.m_LabelLength=0xFFFF;
@@ -2376,18 +2376,18 @@ MyPrintf("\r\nBefore Memset_mBufValues:\r\n");
 	Before_PrinterCOnfig();
 #endif
 
-	//*****************ÏµÍ³ÅäÖÃ*******************************
-	g_Receive_count = 0;//Çå½ÓÊÕ»º´æ¼ÆÊýÆ÷
-	Receive_count = 0;//Çå½ÓÊÕ¼ÆÊýÆ÷
-	g_Order_count = 0;//Çå½ÓÈ¡Êý¼Ä´æÆ÷
+	//*****************ÏµÍ³ï¿½ï¿½ï¿½ï¿½*******************************
+	g_Receive_count = 0;//ï¿½ï¿½ï¿½ï¿½Õ»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	Receive_count = 0;//ï¿½ï¿½ï¿½ï¿½Õ¼ï¿½ï¿½ï¿½ï¿½ï¿½
+	g_Order_count = 0;//ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ä´ï¿½ï¿½ï¿½
 
 	PrinterCore = PrinterCore_RAM;
 #ifdef 	DEBUG_CODE_L1
 		 MyPrintf("PrntrCore=%x\r\n",PrinterCore);     
 #endif	
-	p_OcAndGDAdr = &g_Order_count ;//Êý¾Ý»º³åÇøbuffer Î»ÖÃÆ«ÒÆÁ¿ g_GetDataFromFlashAddr
-	p_REAndSAcount = &Receive_count; //½ÓÊÕÊý¾Ý¼Ä´æÆ÷g_InterFaceBufferCount
-	p_SaveDrREcount = &g_Receive_count;//±£´æÊý¾ÝµÄÆ«ÒÆÁ¿ g_SaveDataOffset
+	p_OcAndGDAdr = &g_Order_count ;//ï¿½ï¿½ï¿½Ý»ï¿½ï¿½ï¿½ï¿½ï¿½buffer Î»ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½ g_GetDataFromFlashAddr
+	p_REAndSAcount = &Receive_count; //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¼Ä´ï¿½ï¿½ï¿½g_InterFaceBufferCount
+	p_SaveDrREcount = &g_Receive_count;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Æ«ï¿½ï¿½ï¿½ï¿½ g_SaveDataOffset
 
 	g_PaperType = s_PrintrConfig.m_InterFace;
 	g_ProFuncValue = 0;
@@ -2405,7 +2405,7 @@ MyPrintf("\r\nBefore Memset_mBufValues:\r\n");
 
 	g_receiveFlage = 0;
 	#ifdef PRINTER_AND_USB
-	//USB ¹¦ÄÜÄ£¿é
+	//USB ï¿½ï¿½ï¿½ï¿½Ä£ï¿½ï¿½
 //	PRINTER_PDL.USB._Init_Fun();	
 	//Delay1ms(100);
 	#endif
@@ -2418,7 +2418,7 @@ MyPrintf("\r\nBefore Memset_mBufValues:\r\n");
 		ReadSwStatus();
 	#endif
 	FlowFlag = 0x0A;
-	//³õÊ¼»¯´®¿Ú
+	//ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	#ifdef RD_USART1_EN
 	PRINTER_PDL.RS232._Init_Fun(FlowFlag);
 	#endif
@@ -2445,14 +2445,14 @@ MyPrintf("\r\nBefore Memset_mBufValues:\r\n");
 
 gTimer_Print = 60000;
 
-	PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+	PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 
 
 
 //	WRDI();
 
- 	g_PrinterDip = 3;//Ä¬ÈÏ4²½Ò»¸öµã
- //	g_PrinterDip = 1;//Ä¬ÈÏ2²½Ò»¸öµã
+ 	g_PrinterDip = 3;//Ä¬ï¿½ï¿½4ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
+ //	g_PrinterDip = 1;//Ä¬ï¿½ï¿½2ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½
 
 
  	g_cruvefalg = 0xAAAA;
@@ -2461,77 +2461,77 @@ gTimer_Print = 60000;
  		g_cruve_arry[i] = 0;
 	}
 
-	Erase_Sector = 0x300000; // ÉèÖÃÍ¼ÐÎÏÂÔØÉÈÇø±È¶Ô³õÊ¼Öµ
+	Erase_Sector = 0x300000; // ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È¶Ô³ï¿½Ê¼Öµ
 
 	g_DetPaperValueFlag = 0xA5EF;
 	g_DetPV_Count = 0;
 
 
 //******************************************
-	g_Receive_count = 0;//Çå½ÓÊÕ»º´æ¼ÆÊýÆ÷
-	Receive_count = 0;//Çå½ÓÊÕ¼ÆÊýÆ÷
-	g_Order_count = 0;//Çå½ÓÈ¡Êý¼Ä´æÆ÷
+	g_Receive_count = 0;//ï¿½ï¿½ï¿½ï¿½Õ»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	Receive_count = 0;//ï¿½ï¿½ï¿½ï¿½Õ¼ï¿½ï¿½ï¿½ï¿½ï¿½
+	g_Order_count = 0;//ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ä´ï¿½ï¿½ï¿½
 
 	g_SaveDataToFlashAddr = ADDRPRO_OR;
 	g_GetDataFromFlashAddr = ADDRPRO_OR;
 	g_SaveDataOffset = 0;
 	g_GetDataOffset = 0;
 	g_InterFaceBufferCount = 0;
-	Order_Erase_Sector = 0x300000;// ÉèÖÃ´òÓ¡ÃüÁî´æ´¢ÉÈÇø±È¶Ô³õÊ¼Öµ
+	Order_Erase_Sector = 0x300000;// ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½È¶Ô³ï¿½Ê¼Öµ
 
 	g_DumpReceiveFlage = 0;
 
 //	g_DumpReceiveFlage = 0xAAAA;
 
-	g_BufferSwitch = 0;//³õÊ¼»¯´òÓ¡»º³åÇøÇÐ»»±êÖ¾
-	g_0D0AFlag =0;//Çå0d 0a±êÖ¾
-	g_dotSwitch = 0;//Ô¤´¦Àí
-	s_PrintOrderstr.m_DataFlag = 0;//Çå¿ÕÊÖ¶¯´òÓ¡±êÖ¾
-	s_PrintOrderstr.m_GetdataPos = 0;//Çå¿ÕÊÖ¶¯´òÓ¡¼ÆÊýÆ÷
-	//=====´òÓ¡²ÎÊý³õÊ¼»¯
+	g_BufferSwitch = 0;//ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
+	g_0D0AFlag =0;//ï¿½ï¿½0d 0aï¿½ï¿½Ö¾
+	g_dotSwitch = 0;//Ô¤ï¿½ï¿½ï¿½ï¿½
+	s_PrintOrderstr.m_DataFlag = 0;//ï¿½ï¿½ï¿½ï¿½Ö¶ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Ö¾
+	s_PrintOrderstr.m_GetdataPos = 0;//ï¿½ï¿½ï¿½ï¿½Ö¶ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	//=====ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½
 		g_TMIndex = PRINTER_PDL.SYS._GetCurTemperatureLevel();		
 
 		g_CurrentVol = PRINTER_PDL.SYS._GetCurVoltageLevel();	
 	PrinterParameterInt();
-	//»º³åÇøµÄÅäÖÃÖ»ÔÚÉÏµçÅäÖÃÒ»´Î
-	s_PrintParameters.m_ReceiveBuffrWor =  s_PrintrConfig.m_ReceiveBuffrWor;//ÉèÖÃ´òÓ¡»º³åÇø±êÖ¾
+	//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö»ï¿½ï¿½ï¿½Ïµï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½
+	s_PrintParameters.m_ReceiveBuffrWor =  s_PrintrConfig.m_ReceiveBuffrWor;//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾
 
-	s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//´òÓ¡»úÍ£»ú
-	s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ÏûÇÐ»»±êÖ¾
-	s_PrinterMOTOPar.m_StopPrint = ENABLE_VAR;//Í£Ö¹´òÓ¡½ûÖ¹
+	s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//ï¿½ï¿½Ó¡ï¿½ï¿½Í£ï¿½ï¿½
+	s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
+	s_PrinterMOTOPar.m_StopPrint = ENABLE_VAR;//Í£Ö¹ï¿½ï¿½Ó¡ï¿½ï¿½Ö¹
 #ifdef DEBUG  //2nd Log
      MyPrintf("1_m_MutualFlag=%X\r\n",s_PrinterMOTOPar.m_MutualFlag);
 		 MyPrintf("Stop_PrintEN=%X\r\n",s_PrinterMOTOPar.m_StopPrint);  
 #endif
 	g_PaperRunToOut = 8000;
 
-	g_PE_Standard = 300;//ÉèÖÃÎÞÖ½Ê±AD²ÉÑù×îµÍÖµ
+	g_PE_Standard = 300;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö½Ê±ADï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 
 	
-	//ÉèÖÃ´òÓ¡»ú¿ÕÏÐ
+	//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	PRINTER_PDL.SYS._PeripheralVcc_EN();
 	PRINTER_PDL.SERVICE._PrinterIdle();
 
 	PRINTER_PDL.SYS._LED_Stauts_OFF();
 
 
-	PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
-	//======ÉèÖÃ´òÓ¡»ú»º³åÇø=================================
+	PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+	//======ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½=================================
 //	s_PrintParameters.m_ReceiveBuffrWor = RECEIVE_RAM;//RECEIVE_FLASH;
 
 //	if(s_PrintParameters.m_ReceiveBuffrWor == RECEIVE_FLASH)
 //	{
-//		PrinterCore = PrinterCore_Flash;//µÃµ½È¡ÃüÁîº¯ÊýÖ¸Õë
+//		PrinterCore = PrinterCore_Flash;//ï¿½Ãµï¿½È¡ï¿½ï¿½ï¿½îº¯ï¿½ï¿½Ö¸ï¿½ï¿½
 //		p_OcAndGDAdr = &g_GetDataFromFlashAddr ;//g_Order_count
 //		p_REAndSAcount = &g_InterFaceBufferCount; //Receive_count
-//		p_SaveDrREcount = &g_SaveDataOffset;//±£´æÊý¾ÝµÄÆ«ÒÆÁ¿ g_Receive_count
+//		p_SaveDrREcount = &g_SaveDataOffset;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Æ«ï¿½ï¿½ï¿½ï¿½ g_Receive_count
 //	}
 //	else
 	{
 		PrinterCore = PrinterCore_RAM;
-		p_OcAndGDAdr = &g_Order_count ;//Êý¾Ý»º³åÇøbuffer Î»ÖÃÆ«ÒÆÁ¿ g_GetDataFromFlashAddr
-		p_REAndSAcount = &Receive_count; //½ÓÊÕÊý¾Ý¼Ä´æÆ÷g_InterFaceBufferCount
-		p_SaveDrREcount = &g_Receive_count;//±£´æÊý¾ÝµÄÆ«ÒÆÁ¿ g_SaveDataOffset
+		p_OcAndGDAdr = &g_Order_count ;//ï¿½ï¿½ï¿½Ý»ï¿½ï¿½ï¿½ï¿½ï¿½buffer Î»ï¿½ï¿½Æ«ï¿½ï¿½ï¿½ï¿½ g_GetDataFromFlashAddr
+		p_REAndSAcount = &Receive_count; //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¼Ä´ï¿½ï¿½ï¿½g_InterFaceBufferCount
+		p_SaveDrREcount = &g_Receive_count;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Æ«ï¿½ï¿½ï¿½ï¿½ g_SaveDataOffset
 	}
 
 		g_PowerVol = PRINTER_PDL.ADC._GetDriveVoltage();	
@@ -2541,21 +2541,21 @@ gTimer_Print = 60000;
 		g_CurrentVol = PRINTER_PDL.SYS._GetCurVoltageLevel();
 
 
-		s_PrintParameters.m_CurMotoRunTime = VolRUNTime[g_CurrentVol] - 100;//µÃµ½µ±Ç°µçÑ¹µç»úÔËÐÐÊ±¼ä
-		s_PrintParameters.m_PrHeadHottime = VolTHSTB[g_CurrentVol] - 100;//µÃµ½¼ÓÈÈÖµ
+		s_PrintParameters.m_CurMotoRunTime = VolRUNTime[g_CurrentVol] - 100;//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+		s_PrintParameters.m_PrHeadHottime = VolTHSTB[g_CurrentVol] - 100;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 		if(s_PrintrConfig.m_SoftwarePart == 2)
 		{
-			s_PrintParameters.m_PrHeadHottime = VolTHSTB_2[g_CurrentVol];//µÃµ½¼ÓÈÈÖµ
+			s_PrintParameters.m_PrHeadHottime = VolTHSTB_2[g_CurrentVol];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 		}				
-		s_PrintParameters.m_CurMotoPWM = VolRUNPWM[g_CurrentVol] - 100;//µÃµ½µ±Ç°µçÑ¹µç»úPWMÖµ
-		s_PrintParameters.m_CurFreeTime = VolFreeTime[g_CurrentVol];//µÃµ½µ±Ç°µçÑ¹¿Õ×ßÖ½²½½øÊ±¼ä	
+		s_PrintParameters.m_CurMotoPWM = VolRUNPWM[g_CurrentVol] - 100;//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½PWMÖµ
+		s_PrintParameters.m_CurFreeTime = VolFreeTime[g_CurrentVol];//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ñ¹ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½	
 		
 #ifdef DEBUG 	//To hide Data in Consol port (Kajal:14 mar 2026  16:26)		
 			printf("Vol:%d\r\n",g_PowerVol);	
 #endif		
 //// MyPrintf("ss---%d\r\n",g_TMIndex);
 
-	//======±í¸ñ´òÓ¡Ô¤´¦Àí=================================
+	//======ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Ô¤ï¿½ï¿½ï¿½ï¿½=================================
 	for(i=0;i<BUFFER_SHORT_LENGTH;i++)
 	{
 		g_ListTable[i] = 0;
@@ -2564,9 +2564,9 @@ gTimer_Print = 60000;
 	g_ListSaveToFlashCount = 0;
 	g_ListPrintFinish = 0;
 	g_ListControlFor = 0;
-	g_PrintListOrNorm = 0;//²»´òÓ¡±í¸ñ
+	g_PrintListOrNorm = 0;//ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 	//=======================================
-	g_SelfRunFlag = 0;//×Ô¼ìÔËÐÐ±êÖ¾ÇåÁã
+	g_SelfRunFlag = 0;//ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½Ð±ï¿½Ö¾ï¿½ï¿½ï¿½ï¿½
 
 
 	//g_PaperOutAD = PRINTER_PDL.ADC._GetRefPhotoelectric();
@@ -2579,8 +2579,8 @@ gTimer_Print = 60000;
 
 	
 	#ifdef RD_TYPE_PARALLEL
-	//³õÊ¼»¯²¢¿Ú
-	//ÖÃ¸ßÃ¦ÐÅºÅ,ÒÔ·ÀÍâ²¿½Ó¿ÚÁ¬½Óµ½¿Í»§Éè±¸ºó,Íâ²¿Éè±¸·¢ËÍÊý¾ÝÎó´¥·¢IRQÐÅºÅ
+	//ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	//ï¿½Ã¸ï¿½Ã¦ï¿½Åºï¿½,ï¿½Ô·ï¿½ï¿½â²¿ï¿½Ó¿ï¿½ï¿½ï¿½ï¿½Óµï¿½ï¿½Í»ï¿½ï¿½è±¸ï¿½ï¿½,ï¿½â²¿ï¿½è±¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ó´¥·ï¿½IRQï¿½Åºï¿½
 	PRINTER_PDL.PARALLEL._SetBusy();
 	PRINTER_PDL.PARALLEL._ClearOE();
 	PRINTER_PDL.PARALLEL._ClearACK();
@@ -2595,7 +2595,7 @@ gTimer_Print = 60000;
 	PRINTER_PDL.PARALLEL._SetOE();
 	PRINTER_PDL.PARALLEL._SetACK();
 	PRINTER_PDL.PARALLEL._Init_Fun();
-	PRINTER_PDL.PARALLEL._ClearPE();//ÉèÖÃµ±Ç°´òÓ¡»úÓÐÖ½
+	PRINTER_PDL.PARALLEL._ClearPE();//ï¿½ï¿½ï¿½Ãµï¿½Ç°ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ö½
 	PRINTER_PDL.PARALLEL._ClearBusy();
 	#endif	
 	
@@ -2617,10 +2617,10 @@ gTimer_Print = 60000;
 		
 //		while(PRINTER_PDL.SYS._GetKey_LF() == 0)
 //		{
-//			PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+//			PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 //		
 
-//			{//ÆÕÍ¨´òÓ¡×ßÖ½Ä£Ê½
+//			{//ï¿½ï¿½Í¨ï¿½ï¿½Ó¡ï¿½ï¿½Ö½Ä£Ê½
 //					PRINTER_PDL.SYS._Drive_Power_EN();
 //					PRINTER_PDL.MOTO._MotoRun_RW(&g_MotoAll,500);
 //					PRINTER_PDL.SYS._Drive_Power_DIS();
@@ -2646,7 +2646,7 @@ gTimer_Print = 60000;
 #endif	
 	/*
 	 * Change Annotation
-	 * Author       : jatmukesh
+	 * Author       : Mukesh Jat
 	 * Change Type  : Modification
 	 * Date         : 30-12-2026
 	 *
@@ -2671,11 +2671,11 @@ gTimer_Print = 60000;
 			PRINTER_PDL.PARALLEL._EXTInterruptIRQHandler = PARALLEL_DUMP_ReceiveNBytes;
 			#endif			
 			
-			//´òÓ¡×Ô¼ìÊ¹ÓÃFLASH´æ´¢,dunmpÄ£Ê½´æ´¢Êý¾ÝÁ¿±È½Ï´ó
+			//ï¿½ï¿½Ó¡ï¿½Ô¼ï¿½Ê¹ï¿½ï¿½FLASHï¿½æ´¢,dunmpÄ£Ê½ï¿½æ´¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È½Ï´ï¿½
 //				// MyPrintf("Star.....Selftest.....\r\n");
-			//g_PaperType = 1;//×Ô¼ì´¦ÀíÎªÁ¬ÐøÖ½
+			//g_PaperType = 1;//ï¿½Ô¼ì´¦ï¿½ï¿½Îªï¿½ï¿½ï¿½ï¿½Ö½
 		//	SysTick_Init();
-			//g_PaperType = 1;//×Ô¼ì´¦ÀíÎªÁ¬ÐøÖ½
+			//g_PaperType = 1;//ï¿½Ô¼ì´¦ï¿½ï¿½Îªï¿½ï¿½ï¿½ï¿½Ö½
 		//PRINTER_PDL.BT._ReceiveNBytes = BT_ReceiveDumpNBytes;
 			SetSelftestData();	 	
 
@@ -2690,7 +2690,7 @@ gTimer_Print = 60000;
 
 	/*
 	 * Change Annotation
-	 * Author       : jatmukesh
+	 * Author       : Mukesh Jat
 	 * Change Type  : Addition
 	 * Date         : 30-12-2026
 	 *
@@ -2709,7 +2709,7 @@ gTimer_Print = 60000;
 ProcessStart:
 		/*
 		 * Change Annotation
-		 * Author       : jatmukesh
+		 * Author       : Mukesh Jat
 		 * Change Type  : Addition
 		 * Date         : 30-12-2026
 		 *
@@ -2747,9 +2747,9 @@ ProcessStart:
 #ifdef DEBUG_ProcessMotoLineData 
 		
 #endif		
-		p_ListPrease->m_HotTime = s_PrintParameters.m_PrHeadHottime;//µÃµ½´òÓ¡Í·µÄ¼ÓÈÈÊ±¼ä
-		p_ListPrease->m_PrintDir = s_PrintParameters.m_PrintDir;//µÃµ½´òÓ¡µÄ·½Ïò
-		p_ListPrease->m_PrintLineHigh = 8;//Ä¬ÈÏÒ»ÐÐµÄ¸ß¶ÈÎª8; //Font height = 8 dots (Each printed character = 8 vertical rows)
+		p_ListPrease->m_HotTime = s_PrintParameters.m_PrHeadHottime;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡Í·ï¿½Ä¼ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+		p_ListPrease->m_PrintDir = s_PrintParameters.m_PrintDir;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½Ä·ï¿½ï¿½ï¿½
+		p_ListPrease->m_PrintLineHigh = 8;//Ä¬ï¿½ï¿½Ò»ï¿½ÐµÄ¸ß¶ï¿½Îª8; //Font height = 8 dots (Each printed character = 8 vertical rows)
 		
 			p_ListPrease->m_MapFlag = 0;
 		p_ListPrease->m_PrinterDip	= g_PrinterDip;
@@ -2760,21 +2760,21 @@ ProcessStart:
 				p_ListPrease->m_ThType = 1;
 		}
 	
-		p_ListPrease->m_MotoRunTime = g_SpeedChoice;//ÉèÖÃ´òÓ¡»úÔËÐÐËÙ¶È
-		p_ListDataDot = &(p_ListPrease->m_ListBuffer[0]);//µÃµ½Êý¾ÝÁ´±íµÄÊ×µØÖ· This array holds Raw dot data
-		p_IndexListData = &(p_ListPrease->m_ListIndex[0]);//µÃµ½Á´±íË÷ÒýµÄÊ×µØÖ· This array hold each char starts
+		p_ListPrease->m_MotoRunTime = g_SpeedChoice;//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ù¶ï¿½
+		p_ListDataDot = &(p_ListPrease->m_ListBuffer[0]);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×µï¿½Ö· This array holds Raw dot data
+		p_IndexListData = &(p_ListPrease->m_ListIndex[0]);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×µï¿½Ö· This array hold each char starts
 		if (p_ListPrease->m_PrintDir != PRINT_DIRECT_NOR)  //If printing direction not normal, mark an initial LIST_END in the index buffer
 		{
-			*p_IndexListData++= LIST_END;//Èç¹ûÎªÃæ°å·½ÏòÁ´±íÆðÊ¼Î»ÎªÕû¸öÁ´±íµÄÄ©Î²
+			*p_IndexListData++= LIST_END;//ï¿½ï¿½ï¿½Îªï¿½ï¿½å·½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼Î»Îªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä©Î²
 		}
 		//Initialize motor direction, feed flags, left/right positions using s_PrintParameters values
-		p_ListPrease->m_MotoRunDir = MOTO_CLOCKWISE;//ÉèÖÃ´òÓ¡»úÕý×ª Initialize motor direction
+		p_ListPrease->m_MotoRunDir = MOTO_CLOCKWISE;//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½×ª Initialize motor direction
 		p_ListPrease->m_LableFeedFlag = 0;   //Initialize feed flags
 		p_ListPrease->m_LeftFreeDot = s_PrintParameters.m_Liftpos;
-		g_CalcPrintPos = s_PrintParameters.m_Liftpos;//´òÓ¡Êý¾ÝµÄÆðÊ¼Î»ÖÃ //initialize left/right position
+		g_CalcPrintPos = s_PrintParameters.m_Liftpos;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ýµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½ //initialize left/right position
 		g_SavePrintPos = g_CalcPrintPos;
-		m_SaverightPos = s_PrintParameters.m_Righttpos;//µÃµ½ÓÒÏÞ
-		g_alignType = s_PrintParameters.m_alignType;//µÃµ½¶ÔÆë·½Ê½
+		m_SaverightPos = s_PrintParameters.m_Righttpos;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
+		g_alignType = s_PrintParameters.m_alignType;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ë·½Ê½
 		for(i=0;i<BUFFER_SHORT_LENGTH;i++) //Copy g_ListTable[] into p_ListPrease->m_LineProArry[]
 		{
 #ifdef DEBUG_CODE_L1
@@ -2787,7 +2787,7 @@ ProcessStart:
 		__RESETPRIMASK();			
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -2821,10 +2821,10 @@ ProcessLoop:
 #endif			
 		//m_OrderSave = g_Order_count;
 		m_OrderSave = (*p_OcAndGDAdr);  //Order count
-	//Ôö¼Ó unicodeÂëµÄ´¦Àí
+	//ï¿½ï¿½ï¿½ï¿½ unicodeï¿½ï¿½Ä´ï¿½ï¿½ï¿½
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -2843,10 +2843,10 @@ ProcessLoop:
 		}
 		m_GetData = l_printByte;
 		#else
-		m_GetData = PrinterCore();//µÃµ½´òÓ¡ÃüÁî   //IMP: fetch the next input byte from the active input source (RAM buffer / flash / USB / dump buffer).
+		m_GetData = PrinterCore();//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½   //IMP: fetch the next input byte from the active input source (RAM buffer / flash / USB / dump buffer).
 		/*
 		 * Change Annotation
-		 * Author       : jatmukesh
+		 * Author       : Mukesh Jat
 		 * Change Type  : Modification
 		 * Date         : 30-12-2026
 		 *
@@ -2875,7 +2875,7 @@ ProcessLoop:
 		
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -2899,10 +2899,10 @@ Process_In_Loop:
 #ifdef DEBUG_CODE_L1
     MyPrintf("PILm_GetData=%X\r\n",m_GetData);
 #endif		
-		m_ProcessFlag = PROCESS_CONTINUE;//Ä¬ÈÏÎª¼ÌÐøÈ¡ÃüÁî
+		m_ProcessFlag = PROCESS_CONTINUE;//Ä¬ï¿½ï¿½Îªï¿½ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½
 		/*
 		 * Change Annotation
-		 * Author       : jatmukesh
+		 * Author       : Mukesh Jat
 		 * Change Type  : Modification
 		 * Date         : 30-12-2026
 		 *
@@ -2937,28 +2937,28 @@ Process_In_Loop:
 			
 			switch(m_GetData)
 			{
-				//case 0x03:{ m_ProcessStatus = __03_Order(); }break; //Ð­Òé
-				case 0x09:{ m_ProcessStatus = __HT_Order(); }break; //Ë®Æ½Ôì±í 
+				//case 0x03:{ m_ProcessStatus = __03_Order(); }break; //Ð­ï¿½ï¿½
+				case 0x09:{ m_ProcessStatus = __HT_Order(); }break; //Ë®Æ½ï¿½ï¿½ï¿½ 
 				    //Horizontal Tab (Character '\t') ---->Move print position to next tab stop (e.g "ABC\tDEF") 
-				case 0x0A:{ m_ProcessStatus = __OAOD_Order(); }break; //»Ø³µ»»ÐÐ 
+				case 0x0A:{ m_ProcessStatus = __OAOD_Order(); }break; //ï¿½Ø³ï¿½ï¿½ï¿½ï¿½ï¿½ 
 				    //Line Feed (character '\n') ---> Finish current raster line (e.g "[Printer Info]\n")
-				case 0x0D:{ m_ProcessStatus = __OAOD_Order(); }break; //»Ø³µ»»ÐÐ
+				case 0x0D:{ m_ProcessStatus = __OAOD_Order(); }break; //ï¿½Ø³ï¿½ï¿½ï¿½ï¿½ï¿½
 			      //Carriage return (Character '\r') ---> Treated identically to LF in your firmware (e.g. "[Printer Info]\r\n")
-				//	case 0x0E:{ m_ProcessStatus = __SO_Order(); }break; //Ë«±¶¿í
-				//case 0x0C:{ m_ProcessStatus = __FF_Order(); }break; //ºÚ±ê
+				//	case 0x0E:{ m_ProcessStatus = __SO_Order(); }break; //Ë«ï¿½ï¿½ï¿½ï¿½
+				//case 0x0C:{ m_ProcessStatus = __FF_Order(); }break; //ï¿½Ú±ï¿½
 				case 0x10:{ m_ProcessStatus = __DC0_Order(); }break; //
 				    // Device control 0 ----> Cancel double width,Exit special print mode 
 				case 0x12:{ m_ProcessStatus = __DC2_Order(); }break; //
 				    //Device control 2 ---> Enable double width, Switch print mode
-				//case 0x14:{ m_ProcessStatus = __DC4_Order(); }break; //»Ö¸´±¶¿í
-				//case 0x18:{ m_ProcessStatus = __18_Order(); }break; //É¾³ýÒ»ÐÐ
-				case 0x1B:{ m_ProcessStatus = __ESC_Order(); }break; //½âÎöESCÖ¸Áî
+				//case 0x14:{ m_ProcessStatus = __DC4_Order(); }break; //ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½
+				//case 0x18:{ m_ProcessStatus = __18_Order(); }break; //É¾ï¿½ï¿½Ò»ï¿½ï¿½
+				case 0x1B:{ m_ProcessStatus = __ESC_Order(); }break; //ï¿½ï¿½ï¿½ï¿½ESCÖ¸ï¿½ï¿½
 				    //Escape ----> Start of ESC/POS-style command.Next bytes are parsed inside __ESC_Order()  
-				case 0x1C:{ m_ProcessStatus = __FS_Order(); }break; //½âÎöFSÖ¸Áî
+				case 0x1C:{ m_ProcessStatus = __FS_Order(); }break; //ï¿½ï¿½ï¿½ï¿½FSÖ¸ï¿½ï¿½
 				    //File Separator ---> Extended commands often used for Kanji mode,QR code data, Bitmap graphics
-				case 0x1D:{ m_ProcessStatus = __GS_Order(); }break; //½âÎöGSÖ¸Áî
+				case 0x1D:{ m_ProcessStatus = __GS_Order(); }break; //ï¿½ï¿½ï¿½ï¿½GSÖ¸ï¿½ï¿½
 				    //Group Separator ---> Barcode, QR code, Image printing, Advanced printer functions
-				case 0x1F:{ m_ProcessStatus = __US_Order(); }break; //½âÎöUSÖ¸Áî
+				case 0x1F:{ m_ProcessStatus = __US_Order(); }break; //ï¿½ï¿½ï¿½ï¿½USÖ¸ï¿½ï¿½
 				    //Unit Separator ---> Rarely used, Vendor specific extensions
 				default:
 				m_ProcessStatus = __OrderReceive();
@@ -2999,19 +2999,19 @@ Process_In_Loop:
 		}
 		else if (m_ProcessStatus == PROCESS_FINISH) //line finished; go to print execution block
 		{  //Actual print execution
-			//=========¼ÆËãÐèÒª¿Õ³öµÄ¿Õµã=================================
+			//=========ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½Õ³ï¿½ï¿½Ä¿Õµï¿½=================================
 #ifdef DEBUG_CHAR_PRINTING
 		// MyPrintf((char *)"*12-PF\r\n");
 #endif
-		g_BeepFlag = 0;//´òÓ¡µÄÊ±ºò²»ÈÃ·äÃùÆ÷½Ð  stop the beep
+		g_BeepFlag = 0;//ï¿½ï¿½Ó¡ï¿½ï¿½Ê±ï¿½ï¿½ï¿½Ã·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  stop the beep
 
 			if((g_THDeep & 0x8000) == 0)  //Compute m_HotTime adjusted by g_THDeep (a delta that can be +ve/-ve)
 			{//Heating time calculation. This controls DOT darkness
-				p_ListPrease->m_HotTime = s_PrintParameters.m_PrHeadHottime + g_THDeep;//µÃµ½´òÓ¡Í·µÄ¼ÓÈÈÊ±¼ä
+				p_ListPrease->m_HotTime = s_PrintParameters.m_PrHeadHottime + g_THDeep;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡Í·ï¿½Ä¼ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 			}
 			else
 			{
-				p_ListPrease->m_HotTime = s_PrintParameters.m_PrHeadHottime - (g_THDeep & 0x7FFF);//µÃµ½´òÓ¡Í·µÄ¼ÓÈÈÊ±¼ä
+				p_ListPrease->m_HotTime = s_PrintParameters.m_PrHeadHottime - (g_THDeep & 0x7FFF);//ï¿½Ãµï¿½ï¿½ï¿½Ó¡Í·ï¿½Ä¼ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 			}
 
 		if(g_PaperType == 0) //If g_PaperType == 0 (some mode), double the hot time
@@ -3020,7 +3020,7 @@ Process_In_Loop:
 			p_ListPrease->m_HotTime = p_ListPrease->m_HotTime * 2;
 			
 		}			
-		//	Compute right/left free dots and apply alignment logic (center, right align) — these set where the raster print will start.
+		//	Compute right/left free dots and apply alignment logic (center, right align) ï¿½ these set where the raster print will start.
 			
 			p_ListPrease->m_RightFreeDot = print_head_length - g_CalcPrintPos;
 
@@ -3028,13 +3028,13 @@ Process_In_Loop:
 #ifdef DEBUG_CODE_L1
     MyPrintf("g_alignType=%X\r\n",g_alignType);
 #endif			
-		 if (g_alignType  == 1)//¾ÓÖÐ
+		 if (g_alignType  == 1)//ï¿½ï¿½ï¿½ï¿½
 			{ 
 				i = p_ListPrease->m_RightFreeDot + p_ListPrease->m_LeftFreeDot;
 				p_ListPrease->m_RightFreeDot = i >> 1;
 				p_ListPrease->m_LeftFreeDot = i - p_ListPrease->m_RightFreeDot;
 			}
-			if (g_alignType  == 2)//¾ÓÖÐ
+			if (g_alignType  == 2)//ï¿½ï¿½ï¿½ï¿½
 			{
 				p_ListPrease->m_LeftFreeDot = p_ListPrease->m_RightFreeDot + p_ListPrease->m_LeftFreeDot;
 				p_ListPrease->m_RightFreeDot = 0;
@@ -3045,12 +3045,12 @@ Process_In_Loop:
 #endif			
 			if (p_ListPrease->m_PrintDir == PRINT_DIRECT_NOR)
 			{
-				p_ListPrease->m_PrintStartPos = 0;//Õý³£Ì¨Ðò·½Ïò´Ó0¿ªÊ¼
-				*p_IndexListData++= LIST_END;//¸ø½áÎ²±êÖ¾
+				p_ListPrease->m_PrintStartPos = 0;//ï¿½ï¿½ï¿½ï¿½Ì¨ï¿½ï¿½ï¿½ï¿½ï¿½0ï¿½ï¿½Ê¼
+				*p_IndexListData++= LIST_END;//ï¿½ï¿½ï¿½ï¿½Î²ï¿½ï¿½Ö¾
 			}
 			else
 			{
-				p_ListPrease->m_PrintStartPos = p_IndexListData - p_ListPrease->m_ListIndex - 1;//µÃµ½ÆðÊ¼Î»ÖÃ,Îªp_IndexListData++ ËùÒÔÒª¼õÒ»
+				p_ListPrease->m_PrintStartPos = p_IndexListData - p_ListPrease->m_ListIndex - 1;//ï¿½Ãµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½,Îªp_IndexListData++ ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ò»
 			}
 			p_ListPrease->m_FeedTime = 0;
 			#ifdef TM_ENABLE
@@ -3070,7 +3070,7 @@ Process_In_Loop:
 			
 			
 			
-			p_ListPrease->m_TMIndex = g_TMIndex ;//PRINTER_PDL.SYS._GetCurTemperatureLevel();//µÃµ½µ±Ç°µÄÎÂ¶È
+			p_ListPrease->m_TMIndex = g_TMIndex ;//PRINTER_PDL.SYS._GetCurTemperatureLevel();//ï¿½Ãµï¿½ï¿½ï¿½Ç°ï¿½ï¿½ï¿½Â¶ï¿½
 
 			
 			
@@ -3078,11 +3078,11 @@ Process_In_Loop:
 //			
 //			if(p_ListPrease->m_TMIndex > 9)
 //			{
-//				p_ListPrease->m_HotTime += ( p_ListPrease->m_TMIndex - 9) * s_PrintParameters.m_VolTemAdd*2;//¼ÓÈÈÊ±¼ä
+//				p_ListPrease->m_HotTime += ( p_ListPrease->m_TMIndex - 9) * s_PrintParameters.m_VolTemAdd*2;//ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 //			}
 //			else
 //			{
-//				p_ListPrease->m_FeedTime = (9 - (p_ListPrease->m_TMIndex)  ) * s_PrintParameters.m_VolTemSubb;//¼ÓÈÈÊ±¼ä
+//				p_ListPrease->m_FeedTime = (9 - (p_ListPrease->m_TMIndex)  ) * s_PrintParameters.m_VolTemSubb;//ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 //				p_ListPrease->m_HotTime -= p_ListPrease->m_FeedTime;
 //			}
 			
@@ -3098,15 +3098,15 @@ Process_In_Loop:
 			
 
 			//=============================================================
-			//---´¦Àí´òÓ¡»úÊý¾Ý
-			//Óë×Ö·û»ì´òÊ±£¬Èç¹ûÔÚ´Ë´¦²»Çåµô±êÖ¾£¬ÈÝÒ×³öÏÖ
-			//ÇúÏßÔ¤ÏÈ´¦ÀíÁËÁ½ÐÐ£¬¶øºó´òÓ¡±ðµÄ×Ö·û£¬
-			//µ«ÊÇ±êÖ¾»¹ÔÚ£¬ÔÙ´òÓ¡ÇúÏßÊ±»á³öÏÖ´íÎó
-			g_CurveCountFlag = 0;//ÇåÇúÏß´òÓ¡±êÖ¾£¬ //Clear curve flag
+			//---ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+			//ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ú´Ë´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾ï¿½ï¿½ï¿½ï¿½ï¿½×³ï¿½ï¿½ï¿½
+			//ï¿½ï¿½ï¿½ï¿½Ô¤ï¿½È´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½
+			//ï¿½ï¿½ï¿½Ç±ï¿½Ö¾ï¿½ï¿½ï¿½Ú£ï¿½ï¿½Ù´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½Ö´ï¿½ï¿½ï¿½
+			g_CurveCountFlag = 0;//ï¿½ï¿½ï¿½ï¿½ï¿½ß´ï¿½Ó¡ï¿½ï¿½Ö¾ï¿½ï¿½ //Clear curve flag
 			#ifdef PRINTER_AND_USB
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  *
@@ -3124,25 +3124,25 @@ Process_In_Loop:
 			g_PrintStatusReg = FINISH_PROCESS;
 			__RESETPRIMASK();
 			#ifdef RD_OEMPRINTER
-				SET_H_POWER;//´ò¿ªÇý¶¯µçÔ´
+				SET_H_POWER;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô´
 			#endif
 			
 				#ifdef RD_INDEP_CONTROL
 
-					SET_H_POWER;//´ò¿ªÇý¶¯µçÔ´
+					SET_H_POWER;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô´
 
 				#endif	
 #ifdef DEBUG  //2nd Log
      MyPrintf("2_m_MutualFlag=%X\r\n",s_PrinterMOTOPar.m_MutualFlag);
 #endif				
-			if (s_PrinterMOTOPar.m_PrintEnd == DISABLE_VAR)//±íÊ¾´òÓ¡»úÕýÔÚ¹¤×÷
+			if (s_PrinterMOTOPar.m_PrintEnd == DISABLE_VAR)//ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ú¹ï¿½ï¿½ï¿½
 			{ //If motor stopped?
-				//µÈ´ýµ±Ç°ÐÐ´òÓ¡Íê³Éºó¿ÉÒÔ¼ÌÐø´òÓ¡
-				while(s_PrinterMOTOPar.m_MutualFlag != ENABLE_VAR)//ÅÐ¶ÏÊÇ·ñÇÐ»»Êý¾Ý
+				//ï¿½È´ï¿½ï¿½ï¿½Ç°ï¿½Ð´ï¿½Ó¡ï¿½ï¿½Éºï¿½ï¿½ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡
+				while(s_PrinterMOTOPar.m_MutualFlag != ENABLE_VAR)//ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½Ð»ï¿½ï¿½ï¿½ï¿½ï¿½
 				{ //then wait until m_MutualFlag == ENABLE_VAR by repeatedly calling
 				/*
 				 * Change Annotation
-				 * Author       : jatmukesh
+				 * Author       : Mukesh Jat
 				 * Change Type  : Addition
 				 * Date         : 30-12-2026
 				 *
@@ -3164,15 +3164,15 @@ Process_In_Loop:
 					SaveDataToFlash(); //This appears to synchronize before allowing print to proceed
 				#endif
 				}
-				s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ÏûÇÐ»»±êÖ¾
+				s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
 #ifdef DEBUG  //2nd Log
      MyPrintf("3_m_MutualFlag=%X\r\n",s_PrinterMOTOPar.m_MutualFlag);
 #endif				
 			}
 			else
 			{ //else (printing enabled)
-				//´òÓ¡»úÍ£»ú
-				//ÐèÒªÖØÐÂ¿ªÊ¼´òÓ¡
+				//ï¿½ï¿½Ó¡ï¿½ï¿½Í£ï¿½ï¿½
+				//ï¿½ï¿½Òªï¿½ï¿½ï¿½Â¿ï¿½Ê¼ï¿½ï¿½Ó¡
 #ifdef DEBUG   //2nd Log
     MyPrintf("m_StopPrintDIS_chk=%X\r\n",s_PrinterMOTOPar.m_StopPrint);
 #endif				
@@ -3180,7 +3180,7 @@ Process_In_Loop:
 				{ //wait while m_stopPrint == DISABLE_VAR
 				/*
 				 * Change Annotation
-				 * Author       : jatmukesh
+				 * Author       : Mukesh Jat
 				 * Change Type  : Addition
 				 * Date         : 30-12-2026
 				 *
@@ -3214,22 +3214,22 @@ Process_In_Loop:
 					s_PrinterMOTOPar.m_InFirstPrint = ENABLE_VAR;
 
 					g_RunFlag = 0;
-					//--------------´ò¿ª²½½øµç»úÖÐ¶Ï
-					//TIM_ENABLE(TIM_Run,10);//¿ªÊ¼µÚÒ»´ÎµÄARR//ÖØÐÂ¿ªÆô¶¨Ê±Æ÷1
+					//--------------ï¿½ò¿ª²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¶ï¿½
+					//TIM_ENABLE(TIM_Run,10);//ï¿½ï¿½Ê¼ï¿½ï¿½Ò»ï¿½Îµï¿½ARR//ï¿½ï¿½ï¿½Â¿ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½1
 
 					PRINTER_PDL.SYS._SystemPrintIRQ_EN(10);  //starts the periodic interrupt that drives the motor/head timing and actual dot strobing
 #ifdef DEBUG  //2nd Log
      MyPrintf("4_m_MutualFlag=%X\r\n",s_PrinterMOTOPar.m_MutualFlag);
 #endif					
-					s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ÏûÇÐ»»±êÖ¾
+					s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
 #ifdef DEBUG  //2nd Log
      MyPrintf("5_m_MutualFlag=%X\r\n",s_PrinterMOTOPar.m_MutualFlag);
 #endif					
-					while(s_PrinterMOTOPar.m_MutualFlag != ENABLE_VAR)//ÅÐ¶ÏÊÇ·ñÇÐ»»Êý¾Ý
+					while(s_PrinterMOTOPar.m_MutualFlag != ENABLE_VAR)//ï¿½Ð¶ï¿½ï¿½Ç·ï¿½ï¿½Ð»ï¿½ï¿½ï¿½ï¿½ï¿½
 					{//wait again for m_MutualFlag handshaking to finish
 				/*
 				 * Change Annotation
-				 * Author       : jatmukesh
+				 * Author       : Mukesh Jat
 				 * Change Type  : Addition
 				 * Date         : 30-12-2026
 				 *
@@ -3251,7 +3251,7 @@ Process_In_Loop:
 						SaveDataToFlash();
 				#endif
 					}
-					s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ÏûÇÐ»»±êÖ¾
+					s_PrinterMOTOPar.m_MutualFlag = DISABLE_VAR;//È¡ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
 
 				}
 				
@@ -3269,7 +3269,7 @@ Process_In_Loop:
  	
 }
 
-//2·ÖÇø
+//2ï¿½ï¿½ï¿½ï¿½
 const unsigned short Par_STB_1[]={0xFFFF};
 const unsigned short Par_STB_2[]={0xAAAA,0x5555};
 const unsigned short Par_STB_4[]={0x1111,0x2222,0x4444,0x8888};
@@ -3347,10 +3347,10 @@ Par_STB_16,//16
 
 
 /*
-Ð¡ÓÚ90 2·ÖÇø
-´óÓÚ90 Ð¡ÓÚ 180 4·ÖÇø
-´óÓÚ 180 Ð¡ÓÚ 270  6·ÖÇø
-´óÓÚ270 8·ÖÇø
+Ð¡ï¿½ï¿½90 2ï¿½ï¿½ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½90 Ð¡ï¿½ï¿½ 180 4ï¿½ï¿½ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½ 180 Ð¡ï¿½ï¿½ 270  6ï¿½ï¿½ï¿½ï¿½
+ï¿½ï¿½ï¿½ï¿½270 8ï¿½ï¿½ï¿½ï¿½
 
 384/2 = 192 C0
 384/4 = 192 60
@@ -3380,7 +3380,7 @@ unsigned char GetPaerStb(unsigned short BitCount)
 	}
 	else if(BitCount < (g_ParTypeValue*2 + 1))
 	{
-		return 2;//2·ÖÇø
+		return 2;//2ï¿½ï¿½ï¿½ï¿½
 	}
 	else if(BitCount < (g_ParTypeValue*4 + 1))
 	{
@@ -3421,14 +3421,14 @@ unsigned char GetPaerStb(unsigned short BitCount)
 
 
 
-unsigned short g_RunCuStep,g_runLstep;//µ±Ç°ÔËÐÐµÄ²½Êý
+unsigned short g_RunCuStep,g_runLstep;//ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ÐµÄ²ï¿½ï¿½ï¿½
 const unsigned short * p_GetParSTB;//
 /****************************************************************************
-* º¯ÊýÃû£ºTimer0ControlMoto
-* ¹¦  ÄÜ£º¿ØÖÆµç»ú×ß²½£¬¿ØÖÆ´òÓ¡ÐÐÊý
+* ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Timer0ControlMoto
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½Æµï¿½ï¿½ï¿½ß²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 *
-* Ëµ  Ã÷£ºÇÐ»»´òÓ¡»º³åÇø£¬´¦Àí´òÓ¡Á´±íÍ·£¬¿ØÖÆ²½½øµç»ú×ß²½
-*			Moto_Step µç»ú×ß²½¼ÆÊýÆ÷£¬ÔÚÍâ±ß¸³Öµ
+* Ëµ  ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½Í·ï¿½ï¿½ï¿½ï¿½ï¿½Æ²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ß²ï¿½
+*			Moto_Step ï¿½ï¿½ï¿½ï¿½ß²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ß¸ï¿½Öµ
 
 
 void KeyRead( void )
@@ -3487,7 +3487,7 @@ void ProcessMotoLineData(void)
 #endif		
 		if(g_SendFlag == DATA_IN_SEND)  //If data still sending --->wait
 		{  //Prevents printing while SPI/DMA still sending data
-			//µÈ´ýÒ»ÐÐÊý¾Ý´¦ÀíÍê³É
+			//ï¿½È´ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A5\r\n");
 #endif			
@@ -3512,7 +3512,7 @@ void ProcessMotoLineData(void)
 		}
 		if((s_PrinterMOTOPar.m_MotoStep & 1) == 0)
 		{
-			SetFreValue(GetDETPaper());//ÉèÖÃ²ÉÑù¹âµçÖµ
+			SetFreValue(GetDETPaper());//ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			if(g_DetPV_Count > 1 )
 			{
 				g_CJCalfalg = 0xA565;
@@ -3524,7 +3524,7 @@ void ProcessMotoLineData(void)
 				if(a > s_PrintrConfig.m_PE_LabValue_H)
 				{
 					g_SpaceStatus |= 1;
-					g_GapProEn = 0xA537;//±íÊ¾¼ì²âµ½Ö½·ì
+					g_GapProEn = 0xA537;//ï¿½ï¿½Ê¾ï¿½ï¿½âµ½Ö½ï¿½ï¿½
 				}
 				else
 				{
@@ -3539,8 +3539,8 @@ void ProcessMotoLineData(void)
 		{
 
 
-			//±êÇ©´òÓ¡
-			//ÔÚÃ¿Ò»²½µÄ¿ªÍ·¼ÆËã
+			//ï¿½ï¿½Ç©ï¿½ï¿½Ó¡
+			//ï¿½ï¿½Ã¿Ò»ï¿½ï¿½ï¿½Ä¿ï¿½Í·ï¿½ï¿½ï¿½ï¿½
 			if(g_PaperRunToOut)
 			{
 				g_PaperRunToOut--;
@@ -3548,17 +3548,17 @@ void ProcessMotoLineData(void)
 
 			if(g_SpaceStatus == 0xA501)
 			{
-				//¼ì²âµ½±êÇ©µÄÆðÊ¼´òÓ¡Î»ÖÃ
+				//ï¿½ï¿½âµ½ï¿½ï¿½Ç©ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ó¡Î»ï¿½ï¿½
 
 				g_falg = 0x0303;
 
-				g_SpaceStatus = 0;//Çå¿Õ¼à²â×´Ì¬
-				g_DetPaperGapSpace = 0xaaa;//¼ì²âµ½±êÇ©Í·
-				//¼à²âµ½Ö½·ìºóÍùÇ°Ëù×ßµÄ²½Êý
-				//Ö»×ßµ½¼ÓÈÈÏß´¦£¬³öÖ½²¿·ÖÓÉ³¬Ê±¿ØÖÆ
+				g_SpaceStatus = 0;//ï¿½ï¿½Õ¼ï¿½ï¿½×´Ì¬
+				g_DetPaperGapSpace = 0xaaa;//ï¿½ï¿½âµ½ï¿½ï¿½Ç©Í·
+				//ï¿½ï¿½âµ½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½Ç°ï¿½ï¿½ï¿½ßµÄ²ï¿½ï¿½ï¿½
+				//Ö»ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ß´ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½É³ï¿½Ê±ï¿½ï¿½ï¿½ï¿½
 
-				//g_PaperRunToOut = s_PrintrConfig.m_HotLineTOPD * 8;//  - 8- 4;//¼à²âµ½Ö½·ìÖØÐÂÐÞÕý×ßµ½¼ÓÈÈÏßµÄ²½Êý¡¢
-				g_PaperRunToOut = g_HotLineTOPD * 8;//  - 8- 4;//¼à²âµ½Ö½·ìÖØÐÂÐÞÕý×ßµ½¼ÓÈÈÏßµÄ²½Êý¡¢
+				//g_PaperRunToOut = s_PrintrConfig.m_HotLineTOPD * 8;//  - 8- 4;//ï¿½ï¿½âµ½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµÄ²ï¿½ï¿½ï¿½ï¿½ï¿½
+				g_PaperRunToOut = g_HotLineTOPD * 8;//  - 8- 4;//ï¿½ï¿½âµ½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµÄ²ï¿½ï¿½ï¿½ï¿½ï¿½
 				if(p_ListParmeters->m_LableStopFlag == 0xA5A1)
 				{
 					if((*p_REAndSAcount) < 5)
@@ -3572,7 +3572,7 @@ void ProcessMotoLineData(void)
 //				{
 //					if((*p_REAndSAcount) < 5)
 //					{
-//						//Ã»ÓÐ½ÓÊÕµ½Êý¾Ý
+//						//Ã»ï¿½Ð½ï¿½ï¿½Õµï¿½ï¿½ï¿½ï¿½ï¿½
 //						g_PaperRunToOut +=  s_PrintrConfig.m_HotLineTOOUT * 8;
 //						g_Lab_head_Feed = 0xA537;
 //					}
@@ -3584,15 +3584,15 @@ void ProcessMotoLineData(void)
 			{
 				if(g_GapProEn == 0xA537)
 				{
-					g_GapProEn = 0;//¼ì²âµ½Ö½·ìÇÒÔËÐÐµ½0£¬ÇåµôÖ½·ì¼ì²â
+					g_GapProEn = 0;//ï¿½ï¿½âµ½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ðµï¿½0ï¿½ï¿½ï¿½ï¿½ï¿½Ö½ï¿½ï¿½ï¿½ï¿½
 				}
-				//¼ì²âµ½Ö½·ì²¢ÇÒ×ßµ½³öÖ½Î»ÖÃ
+				//ï¿½ï¿½âµ½Ö½ï¿½ì²¢ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½Ö½Î»ï¿½ï¿½
 				if(g_DetPaperGapSpace == 0xAAA)
 				{
 					if(p_ListParmeters->m_LableStopFlag == 0xA5A1)
 					{
-						//×ßµ½0µã£¬ÉèÖÃ³¤¶ÈÎªÖµµÄ³¤¶È+Ö½·ìµÄ³¤¶È
-						g_PaperRunToOut = 8000;//8000²½ 1000mm ÉèÖÃÄ¬ÈÏ×ß1Ã×³¤¶È
+						//ï¿½ßµï¿½0ï¿½ã£¬ï¿½ï¿½ï¿½Ã³ï¿½ï¿½ï¿½ÎªÖµï¿½Ä³ï¿½ï¿½ï¿½+Ö½ï¿½ï¿½Ä³ï¿½ï¿½ï¿½
+						g_PaperRunToOut = 8000;//8000ï¿½ï¿½ 1000mm ï¿½ï¿½ï¿½ï¿½Ä¬ï¿½ï¿½ï¿½ï¿½1ï¿½×³ï¿½ï¿½ï¿½
 
 						if(g_PrintStatusReg == FINISH_PROCESS)
 						{
@@ -3600,7 +3600,7 @@ void ProcessMotoLineData(void)
 						}
 						else
 						{
-							s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//´òÓ¡»úÍ£»ú;
+							s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//ï¿½ï¿½Ó¡ï¿½ï¿½Í£ï¿½ï¿½;
 							p_ListParmeters->m_LableStopFlag = 0;
 						}
 					}
@@ -3609,14 +3609,14 @@ void ProcessMotoLineData(void)
 //						if(g_SelfRunFlag != 0xAA)
 //						{
 //							g_RunToGapFlag = 0xA55A;
-//							s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//´òÓ¡»úÍ£»ú;
+//							s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//ï¿½ï¿½Ó¡ï¿½ï¿½Í£ï¿½ï¿½;
 //							p_ListParmeters->m_LableStopFlag = 0;
 //						}
 					}
 					
 					
 					
-					//ÖØÐÂ´ÓÒ»¸ö±íµ¥¿ªÊ¼´òÓ¡¼ÇÊý
+					//ï¿½ï¿½ï¿½Â´ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½
 					g_DetPaperGapSpace = 0;
 
 
@@ -3631,13 +3631,13 @@ void ProcessMotoLineData(void)
 	
 	
 //	g_MotoSTBStatus = 0;
-	if (s_PrinterMOTOPar.m_In_printing == ENABLE_VAR)//µÈÓÚENABLE_VAR ±íÊ¾µÚÒ»´Î½øÈë´òÓ¡³ÌÐòÐèÒªÔ¤´¦ÀíºÜ¶à¶«Î÷ The ENABLE_VAR variable is used to control the behavior of the program.
+	if (s_PrinterMOTOPar.m_In_printing == ENABLE_VAR)//ï¿½ï¿½ï¿½ï¿½ENABLE_VAR ï¿½ï¿½Ê¾ï¿½ï¿½Ò»ï¿½Î½ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÒªÔ¤ï¿½ï¿½ï¿½ï¿½ï¿½Ü¶à¶«ï¿½ï¿½ The ENABLE_VAR variable is used to control the behavior of the program.
 	{ //ENABLE_VAR indicates that the first time you enter the printing program, you need to preprocess a lot of things
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A6\r\n");
 #endif
 first_Pro_printDataList:
-		//µÃµ½´òÓ¡Êý¾ÝÁ´±í
+		//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("GA45\r\n");
 #endif			
@@ -3649,7 +3649,7 @@ first_Pro_printDataList:
 			goto Pro_printDataList_EX;
 		}
 		g_PrintStatusReg = 0;
-		g_BufferSwitch = ~g_BufferSwitch;//È¡·´´òÓ¡Á´±íÇÐ»»±êÖ¾
+		g_BufferSwitch = ~g_BufferSwitch;//È¡ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ð»ï¿½ï¿½ï¿½Ö¾
 		
 		if(g_BufferSwitch != 0)   //First time print setup
 		{
@@ -3666,36 +3666,36 @@ first_Pro_printDataList:
 			p_ListParmeters = &s_ListParmeter_B;
 		}
 
-		s_PrinterMOTOPar.m_MutualFlag = ENABLE_VAR;//ÊÖ¶¯±êÖ¾Ê¹ÄÜ
+		s_PrinterMOTOPar.m_MutualFlag = ENABLE_VAR;//ï¿½Ö¶ï¿½ï¿½ï¿½Ö¾Ê¹ï¿½ï¿½
 		
-		g_PrintLineCount = 0; //´òÓ¡µÚÒ»ÐÐµÄÊý¾Ý   Print the data of the first line
-		s_PrinterMOTOPar.m_PrintLSbit_f = DISABLE_VAR;//ÐÐ¼ä¾à±êÖ¾ÇåÁã Line spacing flag clear
-		s_PrinterMOTOPar.m_PrintLSbit = DISABLE_VAR;//ÎÞÐÐ¼ä¾à ±êÖ¾  No inter-row spacing
-		s_PrinterMOTOPar.m_MotoRun = ENABLE_VAR;//µç»úÔËÐÐ±êÖ¾Ê¹ÄÜ  (Enable Motor) Motor running indicator function
-		s_PrinterMOTOPar.m_StopPrint = DISABLE_VAR;//Í£Ö¹´òÓ¡½ûÖ¹  Stop shooting
-		s_PrinterMOTOPar.m_PrintEnd = DISABLE_VAR;//´òÓ¡½áÊø½ûÖ¹   Clear end of print flag
-		s_PrinterMOTOPar.m_In_printing = DISABLE_VAR;//µÈÓÚ DISABLE_VAR ±íÊ¾´òÓ¡»úÕýÔÚ´òÓ¡
+		g_PrintLineCount = 0; //ï¿½ï¿½Ó¡ï¿½ï¿½Ò»ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½   Print the data of the first line
+		s_PrinterMOTOPar.m_PrintLSbit_f = DISABLE_VAR;//ï¿½Ð¼ï¿½ï¿½ï¿½Ö¾ï¿½ï¿½ï¿½ï¿½ Line spacing flag clear
+		s_PrinterMOTOPar.m_PrintLSbit = DISABLE_VAR;//ï¿½ï¿½ï¿½Ð¼ï¿½ï¿½ ï¿½ï¿½Ö¾  No inter-row spacing
+		s_PrinterMOTOPar.m_MotoRun = ENABLE_VAR;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð±ï¿½Ö¾Ê¹ï¿½ï¿½  (Enable Motor) Motor running indicator function
+		s_PrinterMOTOPar.m_StopPrint = DISABLE_VAR;//Í£Ö¹ï¿½ï¿½Ó¡ï¿½ï¿½Ö¹  Stop shooting
+		s_PrinterMOTOPar.m_PrintEnd = DISABLE_VAR;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö¹   Clear end of print flag
+		s_PrinterMOTOPar.m_In_printing = DISABLE_VAR;//ï¿½ï¿½ï¿½ï¿½ DISABLE_VAR ï¿½ï¿½Ê¾ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ú´ï¿½Ó¡
 		if(s_PrinterMOTOPar.m_InFirstPrint == ENABLE_VAR) //Check if it is first print
 		{ //This block runs only during the very first step of printing.
-			//µÚÒ»´Î½øÈë´òÓ¡Ô¤´¦Àí
+			//ï¿½ï¿½Ò»ï¿½Î½ï¿½ï¿½ï¿½ï¿½Ó¡Ô¤ï¿½ï¿½ï¿½ï¿½
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A10\r\n");
 #endif			
-			s_PrinterMOTOPar.m_InFirstPrint = DISABLE_VAR;//Çå³ýµÚÒ»´Î´òÓ¡±êÖ¾   Clear "first print" flag
-			s_PrinterMOTOPar.m_MotoStep = 0;//¿ªÊ¼´òÓ¡motoÔËÐÐ²½ÊýÇå¿Õ  Reset motor step counter
-		//	TIM_ENABLE(TIMx,20000);//20msÆô¶¯Ê±Ðò
-		//	TIM_ENABLE(TIM3,20);//Æô¶¯¶¨Ê±Æ÷3´¦ÀíÒ»ÐÐÊý¾Ý
+			s_PrinterMOTOPar.m_InFirstPrint = DISABLE_VAR;//ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½Î´ï¿½Ó¡ï¿½ï¿½Ö¾   Clear "first print" flag
+			s_PrinterMOTOPar.m_MotoStep = 0;//ï¿½ï¿½Ê¼ï¿½ï¿½Ó¡motoï¿½ï¿½ï¿½Ð²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  Reset motor step counter
+		//	TIM_ENABLE(TIMx,20000);//20msï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
+		//	TIM_ENABLE(TIM3,20);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½3ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			
 			//First motor step starts : 
 			PRINTER_PDL.SYS._SystemPrintIRQ_EN(20000); //Enable 20 ms interrupt for print timing
 			PRINTER_PDL.SYS._SystemPrintLineDat_EN(0); //Enable line data timer2
 			PRINTER_PDL.MOTO._SetMotoOutputPWM(PrintMotoHalfStep[(g_MotoAll ) & 7],s_PrintParameters.m_CurMotoPWM); //Stepper motor half-step //Motor is stepped using half-step table PrintMotoHalfStep
-			//g_PaperOutAD = PRINTER_PDL.ADC._GetRefPhotoelectric();                                                 //(g_MotoAll & 7) ensures value is within 0–7 index. Sets PWM duty to start the motor smoothly
+			//g_PaperOutAD = PRINTER_PDL.ADC._GetRefPhotoelectric();                                                 //(g_MotoAll & 7) ensures value is within 0ï¿½7 index. Sets PWM duty to start the motor smoothly
 			g_PaperGapAD = PRINTER_PDL.SYS._PaperGapDet();			//Detect paper
 			
 			return;
 		}
-		//TIM_ENABLE(TIM3,10);//Æô¶¯¶¨Ê±Æ÷3´¦ÀíÒ»ÐÐÊý¾Ý Start the timer 3 to process a row of data
+		//TIM_ENABLE(TIM3,10);//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½3ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Start the timer 3 to process a row of data
 		PRINTER_PDL.SYS._SystemPrintLineDat_EN(0);
 		goto timer_run;
 	}
@@ -3707,7 +3707,7 @@ Pro_printDataList_EX:
 #endif		
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -3732,24 +3732,24 @@ Pro_printDataList_EX:
 		}
 #endif
 		//*********************************************
-		//ÅÐ¶ÏÍ£Ö¹´òÓ¡
+		//ï¿½Ð¶ï¿½Í£Ö¹ï¿½ï¿½Ó¡
 		if(s_PrinterMOTOPar.m_PrintEnd == ENABLE_VAR)
 		{
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A39\r\n");
 #endif			
-			s_PrinterMOTOPar.m_In_printing = DISABLE_VAR;//;;;;;Ã»ÓÐ¿ÉÒÔ´òÓ¡µÄÊý¾Ý
-			//Çå³ý¼ÓÈÈÏßºÍµç»úÇý¶¯ÐÅºÅÏß
-		//	SET_L_STB1;SET_L_STB2;//Çå¼ÓÈÈÏß
+			s_PrinterMOTOPar.m_In_printing = DISABLE_VAR;//;;;;;Ã»ï¿½Ð¿ï¿½ï¿½Ô´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+			//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßºÍµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Åºï¿½ï¿½ï¿½
+		//	SET_L_STB1;SET_L_STB2;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 			g_lindotnu = 0;
 				PRINTER_PDL.SYS._STB_ALL_CLEAR();
 		//	ClearMoto();
 				PRINTER_PDL.MOTO._MotoDisable();
 			
-			s_PrinterMOTOPar.m_MutualFlag = ENABLE_VAR;//·­×ª
+			s_PrinterMOTOPar.m_MutualFlag = ENABLE_VAR;//ï¿½ï¿½×ª
 		
-			s_PrinterMOTOPar.m_StopPrint = ENABLE_VAR;//´òÓ¡ÒÑ¾­Í£Ö¹
-			//TIM_DISABLE(TIMx);//¹Ø±Õ¶¨Ê±Æ÷//Í£Ö¹¼ÆÊýÆ÷Ê±ÖÓ
+			s_PrinterMOTOPar.m_StopPrint = ENABLE_VAR;//ï¿½ï¿½Ó¡ï¿½Ñ¾ï¿½Í£Ö¹
+			//TIM_DISABLE(TIMx);//ï¿½Ø±Õ¶ï¿½Ê±ï¿½ï¿½//Í£Ö¹ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 			PRINTER_PDL.SYS._SystemPrintIRQ_DIS();   //Disable timer 1
 			//g_PaperOutAD = PRINTER_PDL.ADC._GetRefPhotoelectric();
 			g_PaperGapAD = PRINTER_PDL.SYS._PaperGapDet();			
@@ -3764,18 +3764,18 @@ Pro_printDataList_EX:
 #endif				
 				SendBufferToSPI[temp] = SaveToBuffer[temp]; //Copies one raster line into SPI buffer 
 			}
-			g_StandbyPar = GetPaerStb(g_lineBitCount);//µÃµ½·ÖÇø±ê×¼
+			g_StandbyPar = GetPaerStb(g_lineBitCount);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½×¼
 
 		
 		g_lindotnu = g_lineBitCount; //Number of dots to print in this line
 		//*********************************************
 		s_PrinterMOTOPar.m_PrintLSbit_f = s_PrinterMOTOPar.m_PrintLSbit;
 		//*********************************************
-		//ÐÐ¼ÆÊýÆ÷¼ÓÒ»   //Line counter and spacing 
-		g_PrintLineCount++;//×¼±¸´¦ÀíÏÂÒ»ÐÐµÄÊý¾Ý£¬ÌáÇ°¼ÓÒ»
+		//ï¿½Ð¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»   //Line counter and spacing 
+		g_PrintLineCount++;//×¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½Ðµï¿½ï¿½ï¿½ï¿½Ý£ï¿½ï¿½ï¿½Ç°ï¿½ï¿½Ò»
 
 		// *********************************************
-		//´òÓ¡µ½×îºóÒ»ÐÐ,´ËÐÐ¿ªÊ¼´òÓ¡×Ö¼ä¾à
+		//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½,ï¿½ï¿½ï¿½Ð¿ï¿½Ê¼ï¿½ï¿½Ó¡ï¿½Ö¼ï¿½ï¿½
 #ifdef DEBUG_ProcessMotoLineData
 			MyPrintf("PLH:%d\r\n",p_ListParmeters->m_PrintLineHigh);
 			MyPrintf("PLC:%d\r\n",g_PrintLineCount); 
@@ -3800,7 +3800,7 @@ Pro_printDataList_EX:
 #endif				
 				p_ListParmeters->m_PrintLineSpace = 0;
 				g_PrintLineCount = 0;
-				s_PrinterMOTOPar.m_PrintLSbit = ENABLE_VAR;//Ê¹ÄÜ¼ä¾à ±êÖ¾
+				s_PrinterMOTOPar.m_PrintLSbit = ENABLE_VAR;//Ê¹ï¿½Ü¼ï¿½ï¿½ ï¿½ï¿½Ö¾
 			}
 			else
 			{
@@ -3812,7 +3812,7 @@ Pro_printDataList_EX:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A44\r\n");
 #endif						
-					//Ìí¼ÓÈ±Ö½ºÍ°´¼ü±êÖ¾
+					//ï¿½ï¿½ï¿½ï¿½È±Ö½ï¿½Í°ï¿½ï¿½ï¿½ï¿½ï¿½Ö¾
 
 					//*********************************************
 					goto first_Pro_printDataList;
@@ -3823,14 +3823,14 @@ Pro_printDataList_EX:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A46\r\n");
 #endif						
-					s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//Í£»ú;
+					s_PrinterMOTOPar.m_PrintEnd = ENABLE_VAR;//Í£ï¿½ï¿½;
 					goto timer_run;
 				}
 			}
 		}
-		//****************Ê¹ÄÜÊý¾Ý·¢ËÍ*****************************
-		 //Æô¶¯·¢ËÍ³ÌÐò
-		//¶¨Ê±Æ÷3Ê±ÖÓÊ¹ÄÜ·¢ËÍÊý¾Ý
+		//****************Ê¹ï¿½ï¿½ï¿½ï¿½ï¿½Ý·ï¿½ï¿½ï¿½*****************************
+		 //ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í³ï¿½ï¿½ï¿½
+		//ï¿½ï¿½Ê±ï¿½ï¿½3Ê±ï¿½ï¿½Ê¹ï¿½Ü·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		PRINTER_PDL.SYS._SystemPrintLineDat_EN(0);
 	}//if((Moto_Step & 0x3) == 0)
 timer_run:
@@ -3856,7 +3856,7 @@ timer_run:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A12\r\n");
 #endif		
-		g_RunLTime += g_THDeep;//µÃµ½´òÓ¡Í·µÄ¼ÓÈÈÊ±¼ä
+		g_RunLTime += g_THDeep;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡Í·ï¿½Ä¼ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	}
 	else
 	{
@@ -3868,7 +3868,7 @@ timer_run:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A14\r\n");
 #endif			
-			g_RunLTime -= (g_THDeep & 0x7FFF);//µÃµ½´òÓ¡Í·µÄ¼ÓÈÈÊ±¼ä
+			g_RunLTime -= (g_THDeep & 0x7FFF);//ï¿½Ãµï¿½ï¿½ï¿½Ó¡Í·ï¿½Ä¼ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		}
 	}		
 	
@@ -3887,14 +3887,14 @@ timer_run:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A15\r\n");
 #endif		
-		g_RunLTime += ( p_ListParmeters->m_TMIndex - 9) * s_PrintParameters.m_VolTemAdd*2;//¼ÓÈÈÊ±¼ä
+		g_RunLTime += ( p_ListParmeters->m_TMIndex - 9) * s_PrintParameters.m_VolTemAdd*2;//ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 	}
 	else
 	{
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A16\r\n");
 #endif		
-		g_runLstep = (9 - (p_ListParmeters->m_TMIndex)  ) * s_PrintParameters.m_VolTemSubb;//¼ÓÈÈÊ±¼ä
+		g_runLstep = (9 - (p_ListParmeters->m_TMIndex)  ) * s_PrintParameters.m_VolTemSubb;//ï¿½ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		g_RunLTime -= g_runLstep;
 	}	
 
@@ -3903,9 +3903,9 @@ timer_run:
 //			g_RunLTime = (g_RunLTime * 2)/3;
 //		}
 	
-	gStbProDataCon.m_StbHot = g_RunLTime;//µÃµ½¼ÓÈÈµÄÊ±¼ä  Final heating duration per strobe
-	gStbProDataCon.m_SoftwarePart = s_PrintrConfig.m_SoftwarePart;//ÏµÍ³·ÖÇø·½Ê½
-	gStbProDataCon.m_StandbyPar = 2;//µ±Ç°µÄ·ÖÇø·½Ê½
+	gStbProDataCon.m_StbHot = g_RunLTime;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Èµï¿½Ê±ï¿½ï¿½  Final heating duration per strobe
+	gStbProDataCon.m_SoftwarePart = s_PrintrConfig.m_SoftwarePart;//ÏµÍ³ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê½
+	gStbProDataCon.m_StandbyPar = 2;//ï¿½ï¿½Ç°ï¿½Ä·ï¿½ï¿½ï¿½ï¿½ï¿½Ê½
 
 	g_RunCuStep = s_PrinterMOTOPar.m_MotoStep & 1;
 	
@@ -3929,7 +3929,7 @@ timer_run:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A19\r\n");
 #endif				
-				gStbProDataCon.m_StbHot = s_PrintParameters.m_CurFreeTime;//¿Õ×ßÖ½ËÙ¶È Uses default heating time,Comment (Chinese): idle running speed / free running time
+				gStbProDataCon.m_StbHot = s_PrintParameters.m_CurFreeTime;//ï¿½ï¿½ï¿½ï¿½Ö½ï¿½Ù¶ï¿½ Uses default heating time,Comment (Chinese): idle running speed / free running time
 				gStbProDataCon.m_StatusFlag = 1;//Indicates only one strobe cycle.No multi-slice printing
 			}
 			else
@@ -3937,24 +3937,24 @@ timer_run:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A20\r\n");
 #endif				
-				g_RunLTime += 10 * g_StandbyPar;//g_RunLTime = cumulative heating time. Each standby level increases heating time by 10 × standby parameter
+				g_RunLTime += 10 * g_StandbyPar;//g_RunLTime = cumulative heating time. Each standby level increases heating time by 10 ï¿½ standby parameter
 				//g_RunLTime used by ProcessStbSingle() during _ServiceIRQ_A_EN()
-				gStbProDataCon.m_StbHot = g_RunLTime;//µÃµ½¼ÓÈÈµÄÊ±¼ä Set strobe heating time (Final heating time passed to strobe engine)
+				gStbProDataCon.m_StbHot = g_RunLTime;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Èµï¿½Ê±ï¿½ï¿½ Set strobe heating time (Final heating time passed to strobe engine)
 				gStbProDataCon.m_StandbyPar = g_StandbyPar; //Store standby level (Remembers which strobe slicing level is active)
 				//-----
-				gStbProDataCon.m_StbHot = g_RunLTime;//µÃµ½¼ÓÈÈµÄÊ±¼ä
+				gStbProDataCon.m_StbHot = g_RunLTime;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Èµï¿½Ê±ï¿½ï¿½
 				//-----g_RunFlagArry ----> Determines how many strobe passes are needed for this standby level
 				//g_RunFlag = g_RunFlagArry[g_StandbyPar];
 				gStbProDataCon.m_StatusFlag = g_RunFlagArry[g_StandbyPar] + 1; //Set number of strobe cycles (+1 because One strobe is already in progress Or lower byte is used as a counter)
 				//-----Calculate data offset (strobe slicing)
-				gStbProDataCon.m_MarkOffset = g_RunCuStep * g_ForArry[g_StandbyPar];//µÃµ½Æ«ÒÆ±¶Êý g_RunCuStep = current slice index
+				gStbProDataCon.m_MarkOffset = g_RunCuStep * g_ForArry[g_StandbyPar];//ï¿½Ãµï¿½Æ«ï¿½Æ±ï¿½ï¿½ï¿½ g_RunCuStep = current slice index
 				       //g_ForArry[] = step multiplier per standby level. This selects which part of the bitmap to send for this strobe
 				//------
 				//p_GetParSTB = bySTBExp[g_StandbyPar]; 
 				//Select strobe expansion table
-				gStbProDataCon.p_GetParSTB =  bySTBExp[g_StandbyPar];//µÃµ½·ÖÇøÑÚÂë±í Points to a strobe expansion table
+				gStbProDataCon.p_GetParSTB =  bySTBExp[g_StandbyPar];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Points to a strobe expansion table
 				
-				gStbProDataCon.m_RunStatus = 0;//µÚÒ»²½¿ªÊ¼´¦Àí Initialize strobe state machine (0 means first data transmission)
+				gStbProDataCon.m_RunStatus = 0;//ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ Initialize strobe state machine (0 means first data transmission)
 				
 				//Start strobe processing
 				ProcessStbSingle();	 //Sends first DMA block,Enables interrupts. Begins heating & latching sequence
@@ -4001,7 +4001,7 @@ timer_run:
 #ifdef DEBUG_ProcessMotoLineData   
 	     MyPrintf("A26\r\n");
 #endif				
-				g_StandbyPar = 2;//µ±Ç°µÄ·ÖÇø·½Ê½	 No meaning of this else writen here
+				g_StandbyPar = 2;//ï¿½ï¿½Ç°ï¿½Ä·ï¿½ï¿½ï¿½ï¿½ï¿½Ê½	 No meaning of this else writen here
 			}
 			
 			if(g_lindotnu)
@@ -4018,17 +4018,17 @@ timer_run:
 				}
 				gStbProDataCon.m_StandbyPar = g_StandbyPar;
 				//-----
-				gStbProDataCon.m_StbHot = g_RunLTime;//µÃµ½¼ÓÈÈµÄÊ±¼ä
+				gStbProDataCon.m_StbHot = g_RunLTime;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½Èµï¿½Ê±ï¿½ï¿½
 				//-----
 				//g_RunFlag = g_RunFlagArry[g_StandbyPar];
 				gStbProDataCon.m_StatusFlag = g_RunFlagArry[g_StandbyPar] + 1;
 				//-----
-				gStbProDataCon.m_MarkOffset = g_RunCuStep * g_ForArry[g_StandbyPar];//µÃµ½Æ«ÒÆ±¶Êý
+				gStbProDataCon.m_MarkOffset = g_RunCuStep * g_ForArry[g_StandbyPar];//ï¿½Ãµï¿½Æ«ï¿½Æ±ï¿½ï¿½ï¿½
 				//------
 				//p_GetParSTB = bySTBExp[g_StandbyPar]; 
-				gStbProDataCon.p_GetParSTB =  bySTBExp[g_StandbyPar];//µÃµ½·ÖÇøÑÚÂë±í
+				gStbProDataCon.p_GetParSTB =  bySTBExp[g_StandbyPar];//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 				
-				gStbProDataCon.m_RunStatus = 0;//µÚÒ»²½¿ªÊ¼´¦Àí
+				gStbProDataCon.m_RunStatus = 0;//ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½
 				
 
 				ProcessStbSingle();
@@ -4100,11 +4100,11 @@ timer_run:
 }
 
 /****************************************************************************
-* ÎÄ¼þÃû£ºTimer1PrintDataSend     Function Name: void SendDICLK(unsigned short u16_data)
-* ¹¦  ÄÜ£ºÏò´òÓ¡»úÍ··¢ËÍÊý¾Ý      Input Parameter: unsigned short u16_data
-* Èë¿Ú²ÎÊý£º                      Return value: void
-* Ëµ  Ã÷£ºÔÚ½øÈëtimer1ÖÐ¶Ïºó·¢ËÍÏÂÒ»ÐÐÐèÒª´òÓ¡µÄÊý¾Ý£¬PrintLineCount ´òÓ¡ÐÐÊý¼ÆÊýÆ÷
-*ÎªÁËÄÜ²»ÔÚÏò´òÓ¡Í·´®ÐÐ·¢ËÍÊý¾ÝµÄÊ±ºòµ¢ÎóCPUµÄÊ±¼ä£¬Ê¹ÓÃSSCÕâ¸öµ¥Ôª·¢ËÍÊý¾Ý
+* ï¿½Ä¼ï¿½ï¿½ï¿½ï¿½ï¿½Timer1PrintDataSend     Function Name: void SendDICLK(unsigned short u16_data)
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Í·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½      Input Parameter: unsigned short u16_data
+* ï¿½ï¿½Ú²ï¿½ï¿½ï¿½ï¿½ï¿½                      Return value: void
+* Ëµ  ï¿½ï¿½ï¿½ï¿½ï¿½Ú½ï¿½ï¿½ï¿½timer1ï¿½Ð¶Ïºï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ý£ï¿½PrintLineCount ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+*Îªï¿½ï¿½ï¿½Ü²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Í·ï¿½ï¿½ï¿½Ð·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Ê±ï¿½ï¿½ï¿½ï¿½CPUï¿½ï¿½Ê±ï¿½ä£¬Ê¹ï¿½ï¿½SSCï¿½ï¿½ï¿½ï¿½ï¿½Ôªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 Description:
 -it is actually building one print-line data word
 -combining multiple data sources
@@ -4120,7 +4120,7 @@ void SendDICLK(unsigned short u16_data)
 	unsigned short mdat; 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -4295,19 +4295,19 @@ void ProcessStbSingle(void)
 	{
 		switch(gStbProDataCon.m_RunStatus) //The function behavior depends on m_RunStatus.
 		{ //Start printing
-			case 0://µÚÒ»´Î½øÀ´ÐèÒª´òÓ¡µÚÒ»¸öÊý¾Ý³öÈ¥ (First Entry)Strat DMA (Direct Memory Access) transfer,Prepares for strobe and heating sequence, Interrupt delay (30) likely allows DMA data to settle
+			case 0://ï¿½ï¿½Ò»ï¿½Î½ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ó¡ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½Ý³ï¿½È¥ (First Entry)Strat DMA (Direct Memory Access) transfer,Prepares for strobe and heating sequence, Interrupt delay (30) likely allows DMA data to settle
 					SendDMAData(gStbProDataCon.p_GetParSTB[gStbProDataCon.m_MarkOffset++]); //Send first line of print data
 					gStbProDataCon.m_RunStatus = 1; //Move to next state
 					PRINTER_PDL.SERVICE._ServiceIRQ_A_EN(30); //Enable service interrupt
 					break;
-			case 1: //ÅÐ¶ÏµÚÒ»¸öÊý¾ÝÊÇ·ñ´ò³öÈ¥ Data strobing & heating
+			case 1: //ï¿½Ð¶Ïµï¿½Ò»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ç·ï¿½ï¿½ï¿½È¥ Data strobing & heating
 //				if(PRINTER_PDL.SDTH._IS_Send_Empty() == 0)
 //				{
-//					//µÈ´ýÊý¾Ý·¢ËÍÍê³É
+//					//ï¿½È´ï¿½ï¿½ï¿½ï¿½Ý·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 //					PRINTER_PDL.SERVICE._ServiceIRQ_A_EN(6);
 //					break;
 //				}
-				//Ê¹ÄÜ¼ÓÈÈ  //This prints the current line
+				//Ê¹ï¿½Ü¼ï¿½ï¿½ï¿½  //This prints the current line
 				PRINTER_PDL.SERVICE._ServiceIRQ_A_EN(gStbProDataCon.m_StbHot); //Enable heating delay (m_StbHot=HEating time)Controls how long the thermal head is energized
 				PRINTER_PDL.SYS._LAT_L(); //Prepare latch
 				PRINTER_PDL.SYS._STB_A_EN();//Enable strobe group A
@@ -4318,22 +4318,22 @@ void ProcessStbSingle(void)
 					gStbProDataCon.m_StatusFlag--; //Decrement remaining count
 					if((gStbProDataCon.m_StatusFlag&0xFF))
 					{
-						//²»µÈÓÚ0¿ÉÒÔ¼ÌÐø·¢ËÍÊý¾Ý
+						//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½0ï¿½ï¿½ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 						SendDMAData(gStbProDataCon.p_GetParSTB[gStbProDataCon.m_MarkOffset++]); //If more data remains then Continue sending next data block
 					}
 					else
 					{
-						//µÈ´ýÊý¾Ý¼ÓÈÈÍê³Éºó¾ÍÍ£Ö¹´¦Àí
+						//ï¿½È´ï¿½ï¿½ï¿½ï¿½Ý¼ï¿½ï¿½ï¿½ï¿½ï¿½Éºï¿½ï¿½Í£Ö¹ï¿½ï¿½ï¿½ï¿½
 						gStbProDataCon.m_RunStatus = 2; //If no data left then Move to stop / cleanup state
 					}
 				}
 				else
 				{
-					//µÈ´ýÊý¾Ý¼ÓÈÈÍê³Éºó¾ÍÍ£Ö¹´¦Àí
+					//ï¿½È´ï¿½ï¿½ï¿½ï¿½Ý¼ï¿½ï¿½ï¿½ï¿½ï¿½Éºï¿½ï¿½Í£Ö¹ï¿½ï¿½ï¿½ï¿½
 					gStbProDataCon.m_RunStatus = 2;
 				}
 				break;
-			case 2://È¡Ïû´òÓ¡ Stop printing
+			case 2://È¡ï¿½ï¿½ï¿½ï¿½Ó¡ Stop printing
 					g_EnstbFlag = 0;    //Disable strobe enable flag
 					gStbProDataCon.m_StatusFlag = 0; //Clear status
 					gStbProDataCon.m_RunStatus = 2;  //Keep state at STOP
@@ -4351,42 +4351,42 @@ void ProcessStbSingle(void)
 
 
 /****************************************************************************
-* ÎÄ¼þÃû£ºTimer1PrintDataSend
-* ¹¦  ÄÜ£ºÏò´òÓ¡»úÍ··¢ËÍÊý¾Ý
-* Èë¿Ú²ÎÊý£º
-* Ëµ  Ã÷£ºÔÚ½øÈëtimer1ÖÐ¶Ïºó·¢ËÍÏÂÒ»ÐÐÐèÒª´òÓ¡µÄÊý¾Ý£¬PrintLineCount ´òÓ¡ÐÐÊý¼ÆÊýÆ÷
-*ÎªÁËÄÜ²»ÔÚÏò´òÓ¡Í·´®ÐÐ·¢ËÍÊý¾ÝµÄÊ±ºòµ¢ÎóCPUµÄÊ±¼ä£¬Ê¹ÓÃSSCÕâ¸öµ¥Ôª·¢ËÍÊý¾Ý
+* ï¿½Ä¼ï¿½ï¿½ï¿½ï¿½ï¿½Timer1PrintDataSend
+* ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½Ó¡ï¿½ï¿½Í·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+* ï¿½ï¿½Ú²ï¿½ï¿½ï¿½ï¿½ï¿½
+* Ëµ  ï¿½ï¿½ï¿½ï¿½ï¿½Ú½ï¿½ï¿½ï¿½timer1ï¿½Ð¶Ïºï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½Ý£ï¿½PrintLineCount ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+*Îªï¿½ï¿½ï¿½Ü²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¡Í·ï¿½ï¿½ï¿½Ð·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ýµï¿½Ê±ï¿½ï¿½ï¿½ï¿½CPUï¿½ï¿½Ê±ï¿½ä£¬Ê¹ï¿½ï¿½SSCï¿½ï¿½ï¿½ï¿½ï¿½Ôªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 ****************************************************************************/
 void OneLinePrintDataSend(void)
 {	
-	p_PrintListPar			p_PrParmeters	;//Á´±í½á¹¹Ö¸Õë
-	DataCon					m_SSCdata;//SSCÊý¾Ý·¢ËÍ½á¹¹
+	p_PrintListPar			p_PrParmeters	;//ï¿½ï¿½ï¿½ï¿½ï¿½á¹¹Ö¸ï¿½ï¿½
+	DataCon					m_SSCdata;//SSCï¿½ï¿½ï¿½Ý·ï¿½ï¿½Í½á¹¹
 	int 					dummy;						// temporary
 	unsigned short mTempcount,i;
 	unsigned int			m_Dotdata;
 	unsigned int			m_Tempdata;
 //	int						m_xount;
 	unsigned short			addpar;
-	unsigned short			m_IndexCounter;//Ë÷Òý±í
-	unsigned short			*p_PrinterData;//Êý¾ÝÖ¸Õë
-	unsigned short			m_GOrder;//ÃüÁî
+	unsigned short			m_IndexCounter;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	unsigned short			*p_PrinterData;//ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½
+	unsigned short			m_GOrder;//ï¿½ï¿½ï¿½ï¿½
 
-	unsigned short			m_CharWide;//×Ö·ûµÄ¿í¶È
-	unsigned short			m_WideZoom;//¿í¶È·Å´ó
-	unsigned short			m_CharHigh;//×Ö·ûµÄ¸ß¶È
-	unsigned short			m_HighZoom;//¸ß¶È·Å´ó
-	unsigned short			m_calZe;//¼ÆËãÆ÷
-	unsigned short			m_calR0;//¼ÆËãÆ÷
-	unsigned short			m_alignSpace;//ÉÏÏÂ¶ÔÆëºÍ×Ö¼ä¾à
+	unsigned short			m_CharWide;//ï¿½Ö·ï¿½ï¿½Ä¿ï¿½ï¿½ï¿½
+	unsigned short			m_WideZoom;//ï¿½ï¿½ï¿½È·Å´ï¿½
+	unsigned short			m_CharHigh;//ï¿½Ö·ï¿½ï¿½Ä¸ß¶ï¿½
+	unsigned short			m_HighZoom;//ï¿½ß¶È·Å´ï¿½
+	unsigned short			m_calZe;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	unsigned short			m_calR0;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	unsigned short			m_alignSpace;//ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½ï¿½Ö¼ï¿½ï¿½
 
 #ifdef 	DEBUG_CODE_L1
 	   MyPrintf("\r\nEnterInOLPDS");
 	   MyPrintf("*14-QREn=%x, BREn=%x\r\n",g_QR_enable,g_BarCode_enable);
 #endif
-//---------------Çå³ýÖÐ¶Ï±êÖ¾----------------------------------------
+//---------------ï¿½ï¿½ï¿½ï¿½Ð¶Ï±ï¿½Ö¾----------------------------------------
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -4433,7 +4433,7 @@ void OneLinePrintDataSend(void)
 		}
 	}
 
-//-------------½ûÖ¹ÖÐ¶Ï------------------------------------------
+//-------------ï¿½ï¿½Ö¹ï¿½Ð¶ï¿½------------------------------------------
 
 #endif
 	SendBuffer_counter = 0;
@@ -4459,8 +4459,8 @@ void OneLinePrintDataSend(void)
 	else
 		p_PrParmeters = &s_ListParmeter_B; //Line n+1 parsing ---> Fills buffer B
     //After Line N completes -->g_BufferSwitch = !g_BufferSwitch; then printer interrupts reads new line data
-//---------------------ÏÈ´òÓ¡¿ªÍ·µÄ¿Õ°×µã------------------
-//==========================µÚÒ»²½========================================
+//---------------------ï¿½È´ï¿½Ó¡ï¿½ï¿½Í·ï¿½Ä¿Õ°×µï¿½------------------
+//==========================ï¿½ï¿½Ò»ï¿½ï¿½========================================
 
 //It calculates how many zero (blank) dots must be added
 //And in which direction data should be shifted, depending on print direction
@@ -4489,8 +4489,8 @@ void OneLinePrintDataSend(void)
 #endif	
 	while (m_GOrder != LIST_END) //This loop iterates over each print item in the current line, in order:
 	{
-		//===========¿ªÊ¼´òÓ¡Êý¾Ý m_GOrder is an index into m_ListBuffer,m_ListBuffer contains serialized print commands. First word tells what type of object this is
-		p_PrinterData = p_PrParmeters->m_ListBuffer + m_GOrder;//µÃµ½Êý¾ÝÆðÊ¼µØÖ· //Get data Start Address
+		//===========ï¿½ï¿½Ê¼ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ m_GOrder is an index into m_ListBuffer,m_ListBuffer contains serialized print commands. First word tells what type of object this is
+		p_PrinterData = p_PrParmeters->m_ListBuffer + m_GOrder;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö· //Get data Start Address
 #ifdef DEBUG_CODE_L1	
 	  MyPrintf("\r\n OLPD p_PrinterData=%X\r\n",(*p_PrinterData));
 #endif		
@@ -4509,22 +4509,22 @@ void OneLinePrintDataSend(void)
 			m_calZe = m_CharHigh * m_HighZoom;
 
 
-			//---------------ÅÐ¶Ï¿É´òÓ¡ÐÐÊý-------------------------
+			//---------------ï¿½Ð¶Ï¿É´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½-------------------------
 			if ((m_alignSpace & 0x8000) != 0)
 			{//Decide if this character contributes dots to this print row
-				//-----------ÏÂ±ê--------------------- This compares Current print row (g_PrintLineCount) & Character vertical position 
-				dummy = g_PrintLineCount + m_calZe - p_PrParmeters->m_PrintLineHigh;//´òÓ¡µÄÐÐ¸ß
+				//-----------ï¿½Â±ï¿½--------------------- This compares Current print row (g_PrintLineCount) & Character vertical position 
+				dummy = g_PrintLineCount + m_calZe - p_PrParmeters->m_PrintLineHigh;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ð¸ï¿½
 				} //Rewsult: if dummy < 0 --> character not visible on this row & if dummy >= 0 --> character has dots to print
 			else
 			{
-				//-----------ÉÏ±ê---------------------
+				//-----------ï¿½Ï±ï¿½---------------------
 				if(g_PrintLineCount < m_calZe)
 					dummy = g_PrintLineCount;
 				else
 					dummy = -1;
 			}
-			m_alignSpace &= 0x7fff;//È¥µô×î¸ßÎ»µÄÉÏÏÂ¶ÔÆë±êÖ¾
-			//---------------´òÓ¡¿Õ°×µã
+			m_alignSpace &= 0x7fff;//È¥ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½Ö¾
+			//---------------ï¿½ï¿½Ó¡ï¿½Õ°×µï¿½
 			m_calZe = m_CharWide * m_WideZoom;
 			if (dummy < 0) //if dummy<0 --->Do not fetch font bitmap Just insert:Character width worth of blank dots & Alignment space
 			{
@@ -4574,12 +4574,12 @@ void OneLinePrintDataSend(void)
 				m_GOrder = p_PrParmeters->m_ListIndex[m_IndexCounter];
 				continue;
 			}
-			//=--------------´òÓ¡Êµ¼ÊÊý¾Ý------------------------------------------
+			//=--------------ï¿½ï¿½Ó¡Êµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½------------------------------------------
 			//Calculate which font row to use
-			m_calR0 = (dummy * DiV_config[m_HighZoom]) >> 16;//µÃµ½ÐÐÊý
+			m_calR0 = (dummy * DiV_config[m_HighZoom]) >> 16;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
 			if (m_CharWide > 16)//15)//Fetch font bitmap data
 			{ //this gives you raw font bits for ONE row of ONE character.
-				p_PrinterData  +=  (m_calR0 << 1);//µÃµ½µãÕóÊý¾Ý´æ·ÅµÄÆðÊ¼Î»ÖÃ
+				p_PrinterData  +=  (m_calR0 << 1);//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý´ï¿½Åµï¿½ï¿½ï¿½Ê¼Î»ï¿½ï¿½
 				m_Dotdata = *p_PrinterData++;
 				m_Dotdata = (m_Dotdata << 16) | (*p_PrinterData++);
 
@@ -4589,7 +4589,7 @@ void OneLinePrintDataSend(void)
 				p_PrinterData  +=  m_calR0;
 				m_Dotdata = *p_PrinterData++;
 			}
-			if (m_WideZoom == 1) //Horizontal zoom handling. //This builds W0, W1, W2… like in your bitmap table.
+			if (m_WideZoom == 1) //Horizontal zoom handling. //This builds W0, W1, W2ï¿½ like in your bitmap table.
 			{//This loop Directly append bitmap bits into m_SSCdata,Shift left OR with bitmap,Flush when reaching 16 or 32 bits. 
 				if((m_SSCdata.m_len + m_calZe) <= 32) 
 				{
@@ -4671,7 +4671,7 @@ void OneLinePrintDataSend(void)
 					m_Tempdata = (m_Dotdata >> (dummy - 4)) & 0xf;
 					m_calR0 = m_WideZoom << 2;
 					m_Tempdata = m_Tempdata + ((m_WideZoom -1)<< 4);
-					m_Tempdata = Config_zoom[m_Tempdata];//µÃµ½·Å´óºóµÄÊý¾Ý
+					m_Tempdata = Config_zoom[m_Tempdata];//ï¿½Ãµï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 					if((m_SSCdata.m_len + m_calR0) <= 32)
 					{
 						m_SSCdata.m_len =  m_calR0 + m_SSCdata.m_len;
@@ -4707,9 +4707,9 @@ void OneLinePrintDataSend(void)
 				if (dummy != 0)
 				{
 					m_Tempdata = m_Dotdata  & 0xf;
-					m_calR0 = m_WideZoom * dummy;//µÃµ½ÒÆÎ»´óÐ¡
+					m_calR0 = m_WideZoom * dummy;//ï¿½Ãµï¿½ï¿½ï¿½Î»ï¿½ï¿½Ð¡
 					m_Tempdata = m_Tempdata + ((m_WideZoom -1)<< 4);
-					m_Tempdata = Config_zoom[m_Tempdata];//µÃµ½·Å´óºóµÄÊý¾Ý
+					m_Tempdata = Config_zoom[m_Tempdata];//ï¿½Ãµï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 					if((m_SSCdata.m_len + m_calR0) <= 32)
 					{
 						m_SSCdata.m_len =  m_calR0 + m_SSCdata.m_len;
@@ -4786,13 +4786,13 @@ void OneLinePrintDataSend(void)
 #ifdef DEBUG_CODE_L1
 	  MyPrintf((char *)"*14-mGO=else\r\n");
 #endif			
-			//´¦Àí ¿Õµã ºÍÍ¼ÐÎ ÇúÏß
+			//ï¿½ï¿½ï¿½ï¿½ ï¿½Õµï¿½ ï¿½ï¿½Í¼ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
 			//========================================
 //Directly sends pre-computed dot data,Typically lines, borders, separators Bypasses font logic completely
 
 			if (m_GOrder == PRINT_CURVE )
 			{
-				p_PrinterData++; //µÃµ½´òÓ¡µÄ·½Ïò
+				p_PrinterData++; //ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½Ä·ï¿½ï¿½ï¿½
 
 				dummy = BUFFER_SHORT_LENGTH;//print_head_length >> 4;
 
@@ -4806,7 +4806,7 @@ void OneLinePrintDataSend(void)
 			}
 			if (m_GOrder == PRINT_SPACE )
 			{
-				m_CharWide = *p_PrinterData;//µÃµ½´òÓ¡¿ÕµãµÄ¿í¶È
+				m_CharWide = *p_PrinterData;//ï¿½Ãµï¿½ï¿½ï¿½Ó¡ï¿½Õµï¿½Ä¿ï¿½ï¿½ï¿½
 
 				if((m_SSCdata.m_len + m_CharWide) <= 32)
 				{
@@ -4852,22 +4852,22 @@ void OneLinePrintDataSend(void)
 				m_HighZoom = (*p_PrinterData++) & 0xf;
 				m_alignSpace = *p_PrinterData++;
 				m_calZe = m_CharHigh * m_HighZoom;
-				//---------------ÅÐ¶Ï¿É´òÓ¡ÐÐÊý-------------------------
+				//---------------ï¿½Ð¶Ï¿É´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½-------------------------
 				if ((m_alignSpace & 0x8000) != 0)
 				{
-					//-----------ÏÂ±ê---------------------
-					dummy = g_PrintLineCount + m_calZe - p_PrParmeters->m_PrintLineHigh;//´òÓ¡µÄÐÐ¸ß
+					//-----------ï¿½Â±ï¿½---------------------
+					dummy = g_PrintLineCount + m_calZe - p_PrParmeters->m_PrintLineHigh;//ï¿½ï¿½Ó¡ï¿½ï¿½ï¿½Ð¸ï¿½
 				}
 				else
 				{
-					//-----------ÉÏ±ê---------------------
+					//-----------ï¿½Ï±ï¿½---------------------
 					if(g_PrintLineCount < m_calZe)
 						dummy = g_PrintLineCount;
 					else
 						dummy = -1;
 				}
-				m_alignSpace &= 0x7fff;//È¥µô×î¸ßÎ»µÄÉÏÏÂ¶ÔÆë±êÖ¾
-				//---------------´òÓ¡¿Õ°×µã
+				m_alignSpace &= 0x7fff;//È¥ï¿½ï¿½ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½Â¶ï¿½ï¿½ï¿½ï¿½Ö¾
+				//---------------ï¿½ï¿½Ó¡ï¿½Õ°×µï¿½
 				m_calZe = m_CharWide * m_WideZoom;
 				if (dummy < 0)
 				{
@@ -4916,16 +4916,16 @@ void OneLinePrintDataSend(void)
 					m_GOrder = p_PrParmeters->m_ListIndex[m_IndexCounter];
 					continue;
 				}
-				//=--------------´òÓ¡Êµ¼ÊÊý¾Ý------------------------------------------
+				//=--------------ï¿½ï¿½Ó¡Êµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½------------------------------------------
 
-				m_calR0 = (dummy * DiV_config[m_HighZoom]) >> 16;//µÃµ½ÐÐÊý
-				//---------µÃµ½Í¼ÐÎ¿í¶È×Ö½Ú
+				m_calR0 = (dummy * DiV_config[m_HighZoom]) >> 16;//ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½
+				//---------ï¿½Ãµï¿½Í¼ï¿½Î¿ï¿½ï¿½ï¿½ï¿½Ö½ï¿½
 				m_calZe = m_CharWide >> 4;
 				if ((m_CharWide & 0xf) != 0)
 				{
 					m_calZe++;
 				}
-				//Êý¾ÝÆðÊ¼µØÖ·
+				//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¼ï¿½ï¿½Ö·
 				//--------------------
 				p_PrinterData  +=  m_calR0 * m_calZe;
 				//--------------------
@@ -4939,8 +4939,8 @@ void OneLinePrintDataSend(void)
 						m_Tempdata = (m_Dotdata >> (dummy - 4)) & 0xf;
 						m_calR0 = m_WideZoom << 2;
 						m_Tempdata = m_Tempdata + ((m_WideZoom -1)<< 4);//
-						m_Tempdata = Config_zoom[m_Tempdata];//µÃµ½·Å´óºóµÄÊý¾Ý
-						//-------------·¢ËÍÊý¾Ý
+						m_Tempdata = Config_zoom[m_Tempdata];//ï¿½Ãµï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+						//-------------ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 						if((m_SSCdata.m_len + m_calR0) <= 32)
 						{
 							m_SSCdata.m_len =  m_calR0 + m_SSCdata.m_len;
@@ -4977,7 +4977,7 @@ void OneLinePrintDataSend(void)
 				}
 				if (m_CharWide > 0)
 				{
-					//´¦ÀíÊ£ÓàÊý¾Ý
+					//ï¿½ï¿½ï¿½ï¿½Ê£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 					m_Dotdata = *p_PrinterData++;
 					dummy = m_CharWide;
@@ -4996,8 +4996,8 @@ void OneLinePrintDataSend(void)
 							dummy = 0;
 						}
 						m_Tempdata = m_Tempdata + ((m_WideZoom -1)<< 4);//
-						m_Tempdata = Config_zoom[m_Tempdata];//µÃµ½·Å´óºóµÄÊý¾Ý
-						//-------------·¢ËÍÊý¾Ý
+						m_Tempdata = Config_zoom[m_Tempdata];//ï¿½Ãµï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+						//-------------ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 						if((m_SSCdata.m_len + m_calR0) <= 32)
 						{
 							m_SSCdata.m_len =  m_calR0 + m_SSCdata.m_len;
@@ -5067,7 +5067,7 @@ void OneLinePrintDataSend(void)
 		m_IndexCounter += addpar; //Move to next glyph (this is +1 so left---> right)
 		m_GOrder = p_PrParmeters->m_ListIndex[m_IndexCounter];
 	}
-	//*********************½áÊø******************************************
+	//*********************ï¿½ï¿½ï¿½ï¿½******************************************
 	if(p_PrParmeters->m_PrintDir == PRINT_DIRECT_NOR) //Decides which side needs blank dots
 	{
 		m_calR0 = p_PrParmeters->m_RightFreeDot + g_dotSwitch ; //This will print remaining empty space is on the right side
@@ -5123,7 +5123,7 @@ void OneLinePrintDataSend(void)
 
 /*
  * Change Annotation
- * Author       : jatmukesh
+ * Author       : Mukesh Jat
  * Change Type  : Modification
  * Date         : 30-12-2026
  * Logic Explanation:
@@ -5155,9 +5155,9 @@ void SetSelftestData(void)
 
 	__SETPRIMASK(); //Disable all maskable interrups
 	PrinterParameterInt();  //Load printer parameters
-	g_Receive_count = 0;//Çå½ÓÊÕ»º´æ¼ÆÊýÆ÷
-	Receive_count = 0;//Çå½ÓÊÕ¼ÆÊýÆ÷
-	g_Order_count = 0;//Çå½ÓÈ¡Êý¼Ä´æÆ÷	
+	g_Receive_count = 0;//ï¿½ï¿½ï¿½ï¿½Õ»ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+	Receive_count = 0;//ï¿½ï¿½ï¿½ï¿½Õ¼ï¿½ï¿½ï¿½ï¿½ï¿½
+	g_Order_count = 0;//ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½Ä´ï¿½ï¿½ï¿½	
 	__RESETPRIMASK();  //Enables all interrupts globally
 	g_SelfRunFlag = 0xAA;
 //	g_DumpReceiveFlage = 0xAAAA;	
@@ -5302,7 +5302,7 @@ sprintf(m_buf,"Modify:%s %s\r\n",CompileTime,	CompileDate);
 	receive_bufer[(*p_REAndSAcount)++] = 0x0D;
 	receive_bufer[(*p_REAndSAcount)++] = 0x0D;
 //	receive_bufer[(*p_REAndSAcount)++] = 0x12;
-//	receive_bufer[(*p_REAndSAcount)++] = 0xAD;//ÉèÖÃDUMPÄ£Ê½
+//	receive_bufer[(*p_REAndSAcount)++] = 0xAD;//ï¿½ï¿½ï¿½ï¿½DUMPÄ£Ê½
 	receive_bufer[(*p_REAndSAcount)++] = 0x1B;
 	receive_bufer[(*p_REAndSAcount)++] = 0x40;       //Printer Reset command 
 //	receive_bufer[(*p_REAndSAcount)++] = 0x1B;
@@ -5334,13 +5334,13 @@ void SetSerialContrl(unsigned char baudvalue)
 	i =0;
 	while(p_SetDataParity[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =p_SetDataParity[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5354,13 +5354,13 @@ void DefaultSet(void)
 	i =0;
 	while(Setresort[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =Setresort[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5377,17 +5377,17 @@ void SetSoftwarePart(unsigned char baudvalue)
 	p_SetDataParity = Setenergy;
 	while(p_SetDataParity[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =p_SetDataParity[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 
-	(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+	(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 	receive_bufer[(*p_SaveDrREcount)++] = (6 - baudvalue) + 0x30;
 	(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5416,13 +5416,13 @@ void SetPrintFont(unsigned char baudvalue)
 	i =0;
 	while(p_SetDataParity[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =p_SetDataParity[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5449,13 +5449,13 @@ void SetPrtintDir(unsigned char baudvalue)
 	i =0;
 	while(p_SetDataParity[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =p_SetDataParity[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5489,13 +5489,13 @@ void SetPrtintDataParity(unsigned char baudvalue)
 	i =0;
 	while(p_SetDataParity[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =p_SetDataParity[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5555,7 +5555,7 @@ void SetDataBaud(unsigned char baudvalue)
 	i =0;
 	while(p_SetDataBaude[i])
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] =p_SetDataBaude[i++];
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
@@ -5569,12 +5569,12 @@ void SetPrtintDataBaud(unsigned char baudvalue)
 	SetDataBaud(baudvalue);
 	for(i=0;i<4;i++)
 	{
-		(*p_REAndSAcount)++;//»º³åÇøµÃµ½µÄÊý¾Ý¸öÊý
+		(*p_REAndSAcount)++;//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ý¸ï¿½ï¿½ï¿½
 		receive_bufer[(*p_SaveDrREcount)++] = 0x0D;
 		(*p_SaveDrREcount) = (*p_SaveDrREcount) & MASK_DATA;
 	}
 }
-//¶ÔÉä¹âµç
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 #endif
 unsigned short GetDETPaper(void)
 {
@@ -5589,7 +5589,7 @@ unsigned short GetDETPaper(void)
 
 }
 
-//·´Éä¹âµç
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 unsigned short GetPaper(void)
 {
@@ -5608,8 +5608,8 @@ unsigned short GetPaper(void)
 
 }
  /****************************************************************************
- * º¯ÊýÃû£º PrinterLPS()
- * ¹¦  ÄÜ£º¼ì²âÈ±Ö½
+ * ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ PrinterLPS()
+ * ï¿½ï¿½  ï¿½Ü£ï¿½ï¿½ï¿½ï¿½È±Ö½
 
  ****************************************************************************/
  void PrinterLPS(void)   //Runs in while()
@@ -5679,7 +5679,7 @@ unsigned short GetPaper(void)
 				
 				if(DelayCount > 500)
 				{
-						//»Ö¸´Ä¬ÈÏÖµ
+						//ï¿½Ö¸ï¿½Ä¬ï¿½ï¿½Öµ
 					g_LedPFlag = 0;
 					PRINTER_PDL.SYS._LED_Stauts_ON();
 					PRINTER_PDL.SYS._LED_Stauts_ON();
@@ -5707,9 +5707,9 @@ unsigned short GetPaper(void)
 			g_LedPFlag = 0xA100;
 			if(Receive_count)
 			{
-				__SETPRIMASK();   // Ê¹ÄÜ´®¿Ú1ÖÐ¶Ï
+				__SETPRIMASK();   // Ê¹ï¿½Ü´ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 				Receive_count--;
-				__RESETPRIMASK();//½ûÖ¹´®¿Ú1ÖÐ¶Ï
+				__RESETPRIMASK();//ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 
 				data = receive_bufer[g_Order_count++];
 				g_Order_count &= MASK_DATA;
@@ -5779,9 +5779,9 @@ unsigned short GetPaper(void)
 
 		while(Receive_count)
 		{
-				__SETPRIMASK();   // Ê¹ÄÜ´®¿Ú1ÖÐ¶Ï
+				__SETPRIMASK();   // Ê¹ï¿½Ü´ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 				Receive_count--;
-				__RESETPRIMASK();//½ûÖ¹´®¿Ú1ÖÐ¶Ï
+				__RESETPRIMASK();//ï¿½ï¿½Ö¹ï¿½ï¿½ï¿½ï¿½1ï¿½Ð¶ï¿½
 
 				data = receive_bufer[g_Order_count++];
 				g_Order_count &= MASK_DATA;
@@ -5800,7 +5800,7 @@ unsigned short GetPaper(void)
 		//	SET_L_BUSY_P;
 		//}
 			g_ProFlagVelue = 0xaa00;
-	//	PrinterIdle();//ÉèÖÃ´òÓ¡»ú¿ÕÏÐ
+	//	PrinterIdle();//ï¿½ï¿½ï¿½Ã´ï¿½Ó¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 		#ifdef RD_TYPE_PARALLEL
 		#ifdef RD_PARALLEL_PE
 		SET_L_PE_P;
@@ -5847,7 +5847,7 @@ void GetLabPaperSta(void)
 		
 		PRINTER_PDL.MOTO._MotoDisable();
 		
-		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		g_MotoAll++;
 		PRINTER_PDL.MOTO._SetMotoOutputPWM(PrintMotoHalfStep[g_MotoAll  & 7],400);
 		g_Tim3ProFlag = 0;
@@ -5880,7 +5880,7 @@ void GetLabPaperSta(void)
 			{
 				Feedcont++;
 			}
-			SetFreValue(GetDETPaper());//ÉèÖÃ²ÉÑù¹âµçÖµ
+			SetFreValue(GetDETPaper());//ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			if(Feedcont > 31)
 			{
 				if(sw == 0)
@@ -5921,7 +5921,7 @@ void GetLabPaperSta(void)
 
 	if(s_PrintrConfig.m_PE_LabValue_H < 10 )
 	{
-		//Á¬ÐøÖ½
+		//ï¿½ï¿½ï¿½ï¿½Ö½
 		g_PaperType = 1;
 		s_PrintrConfig.m_InterFace = 1;
 	}
@@ -5949,7 +5949,7 @@ void RunFeedLabPaper(void)
 	unsigned short RunstarStepTime;
 	double a;
 	sw = 0;
-//	SET_H_VCC_CON;//¹Ø±Õ³äµç
+//	SET_H_VCC_CON;//ï¿½Ø±Õ³ï¿½ï¿½
 	g_DetPaperValueFlag = 0xA5EF;
 	g_DetPV_Count = 0;
 
@@ -5973,7 +5973,7 @@ void RunFeedLabPaper(void)
 	while(count--)
 	{
 
-		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		g_MotoAll++;
 		PRINTER_PDL.MOTO._SetMotoOutputPWM(PrintMotoHalfStep[g_MotoAll  & 7],400);
 		
@@ -6014,7 +6014,7 @@ void RunFeedLabPaper(void)
 			{
 				Feedcont ++;
 			}
-			SetFreValue(g_PaperOutAD);//ÉèÖÃ²ÉÑù¹âµçÖµ
+			SetFreValue(g_PaperOutAD);//ï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµ
 			if(Feedcont > 31)
 			{
 				if(sw == 0)
@@ -6044,11 +6044,11 @@ void RunFeedLabPaper(void)
 			runcount = (s_PrintrConfig.m_HotLineTOPD + 6 )*32;
 #endif				
 			#ifdef RD_D20
-			runcount = s_PrintrConfig.m_HotLineTOPD * 32  + s_PrintrConfig.m_HotLineTOOUT*32 -32;//  - 8- 4;//¼à²âµ½Ö½·ìÖØÐÂÐÞÕý×ßµ½¼ÓÈÈÏßµÄ²½Êý¡¢
+			runcount = s_PrintrConfig.m_HotLineTOPD * 32  + s_PrintrConfig.m_HotLineTOOUT*32 -32;//  - 8- 4;//ï¿½ï¿½âµ½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµÄ²ï¿½ï¿½ï¿½ï¿½ï¿½
 			#endif
 			
 			#ifdef RD_TYPE_D30
-			runcount = s_PrintrConfig.m_HotLineTOPD * 32  + s_PrintrConfig.m_HotLineTOOUT*32;//  - 8- 4;//¼à²âµ½Ö½·ìÖØÐÂÐÞÕý×ßµ½¼ÓÈÈÏßµÄ²½Êý¡¢
+			runcount = s_PrintrConfig.m_HotLineTOPD * 32  + s_PrintrConfig.m_HotLineTOOUT*32;//  - 8- 4;//ï¿½ï¿½âµ½Ö½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ßµÄ²ï¿½ï¿½ï¿½ï¿½ï¿½
 			#endif
 			
 			
@@ -6066,7 +6066,7 @@ void RunFeedLabPaper(void)
 		{
 			
 		}		
-		//--Ö½·ìÔÙ´ÎÊ¶±ð
+		//--Ö½ï¿½ï¿½ï¿½Ù´ï¿½Ê¶ï¿½ï¿½
 		PRINTER_PDL.SYS._STB_A_DIS();
 		PRINTER_PDL.SYS._STB_B_DIS();		
 	
@@ -6076,7 +6076,7 @@ void RunFeedLabPaper(void)
 #ifdef DEBUG
 		MyPrintf("RunModeC:%d ",runcount);
 #endif		
-		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ÖØ×°ÔØ¿´ÃÅ¹·¶¨Ê±Æ÷
+		PRINTER_PDL.SYS._WDG_ReloadCounter(); //reload the watchdog ï¿½ï¿½×°ï¿½Ø¿ï¿½ï¿½Å¹ï¿½ï¿½ï¿½Ê±ï¿½ï¿½
 		g_MotoAll++;
 		SetMotoPWM(PrintMotoHalfStep[g_MotoAll  & 7],300);
 		g_Tim3ProFlag = 0;
